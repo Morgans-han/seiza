@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Jaket & Outerwear — Seiza no Merch</title>
+  <meta name="description" content="Koleksi jaket streetwear, pullover hoodie, GORE-TEX snow jacket, Carhartt WIP chore coat, dan flannel overshirt original dari Volcom, Carhartt WIP, Brixton, dan Quiksilver di Seiza no Merch.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff007f'/><text x='50%' y='68%' font-size='60' font-weight='900' fill='white' text-anchor='middle'>S</text></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              pink: '#ff1493',
+              hotpink: '#ff007f',
+              darkpink: '#d6006c',
+              dark: '#0f0f11',
+              charcoal: '#18181b',
+              accent: '#facc15'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Impact', 'Haettenschweiler', 'Arial Narrow Bold', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .font-urban { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.03em; }
+    .scale-hover:hover img { transform: scale(1.06); }
+  </style>
+</head>
+<body class="bg-[#fafafa] text-neutral-900 antialiased selection:bg-brand-hotpink selection:text-white flex flex-col min-h-screen">
+
+  <!-- Header Komponen Reusable -->
+  <div id="seiza-header"></div>
+
+  <!-- Jacket & Outerwear Hero Header Banner -->
+  <section class="bg-neutral-950 text-white py-12 sm:py-16 border-b border-neutral-800 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(#ff007f_1px,transparent_1px)] [background-size:24px_24px] opacity-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+      
+      <!-- Breadcrumbs -->
+      <nav class="flex items-center gap-2 text-xs text-neutral-400 mb-4">
+        <a href="index.html" class="hover:text-white transition-colors">Home</a>
+        <span>/</span>
+        <a href="categories.html" class="hover:text-white transition-colors">Kategori</a>
+        <span>/</span>
+        <span class="text-brand-hotpink font-bold">Jacket & Outerwear</span>
+      </nav>
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="max-w-3xl space-y-3">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-1 bg-brand-hotpink text-white text-[10px] font-black uppercase tracking-wider rounded">
+              WEATHERPROOF STREETWEAR
+            </span>
+            <span class="text-xs text-neutral-400 font-semibold">• Volcom, Carhartt WIP, Brixton & Quiksilver Drops</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-6xl font-black uppercase font-urban tracking-tight text-white leading-none">
+            JACKETS & OUTERWEAR
+          </h1>
+
+          <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed max-w-2xl">
+            Koleksi GORE-TEX pullover jacket, Carhartt WIP OG Chore Coat berbahan Dearborn Canvas, pullover hoodie hidrofobik DWR, dan flannel overshirt dari katalog resmi <strong>seizanomerch.gt.tc/jacket/</strong> dengan galeri foto resmi beresolusi tinggi.
+          </p>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="flex items-center gap-4 text-neutral-300 text-xs border-t lg:border-t-0 lg:border-l border-neutral-800 pt-4 lg:pt-0 lg:pl-6">
+          <div class="flex items-center gap-2">
+            <i data-lucide="shield-check" class="w-5 h-5 text-brand-hotpink"></i>
+            <div>
+              <span class="font-bold block text-white">100% Original</span>
+              <span class="text-[10px] text-neutral-400">Garansi Autentik</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <i data-lucide="wind" class="w-5 h-5 text-cyan-400"></i>
+            <div>
+              <span class="font-bold block text-white">Wind & Rain Proof</span>
+              <span class="text-[10px] text-neutral-400">Tahan Terpaan Cuaca</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-10 w-full space-y-16">
+
+    <!-- ============================================== -->
+    <!-- SECTION 1: KATALOG UTAMA JACKET                -->
+    <!-- ============================================== -->
+    <section id="jacket-catalog">
+      
+      <!-- Top Control Bar (Filter & Sort) -->
+      <div class="bg-white p-4 sm:p-5 rounded-2xl border border-neutral-200/80 shadow-sm mb-8 space-y-4">
+        
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <!-- Total Items Info -->
+          <div>
+            <h2 class="font-urban font-black text-xl uppercase tracking-tight text-neutral-900 flex items-center gap-2">
+              <span>KOLEKSI JAKET & HOODIE</span>
+              <span id="jacket-count-badge" class="text-xs bg-neutral-900 text-white px-2 py-0.5 rounded-full font-bold">
+                Memuat...
+              </span>
+            </h2>
+            <p class="text-xs text-neutral-500 mt-0.5">
+              Pilih kategori atau brand untuk menemukan outerwear yang sesuai dengan gaya dan kebutuhan cuaca Anda.
+            </p>
+          </div>
+
+          <!-- Sort Dropdown -->
+          <div class="flex items-center gap-3">
+            <label for="sort-select" class="text-xs font-bold uppercase tracking-wider text-neutral-600 whitespace-nowrap">
+              Urutkan:
+            </label>
+            <select id="sort-select" onchange="handleSortChange(this.value)" class="text-xs font-bold bg-neutral-100 hover:bg-neutral-200 border-none rounded-xl px-3 py-2 text-neutral-800 focus:outline-none focus:ring-2 focus:ring-brand-hotpink transition-all">
+              <option value="featured">Paling Populer (Featured)</option>
+              <option value="price-asc">Harga: Rendah ke Tinggi</option>
+              <option value="price-desc">Harga: Tinggi ke Rendah</option>
+              <option value="name-asc">Nama Model: A - Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Filter Pills -->
+        <div class="pt-3 border-t border-neutral-100 flex flex-wrap items-center gap-2" id="type-filters">
+          <button onclick="filterJacketByType('all', this)" class="type-pill active px-4 py-2 rounded-xl text-xs font-bold bg-neutral-900 text-white transition-all shadow-sm">
+            Semua Outerwear (7)
+          </button>
+          <button onclick="filterJacketByType('Volcom', this)" class="type-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Volcom (4)
+          </button>
+          <button onclick="filterJacketByType('Carhartt WIP', this)" class="type-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Carhartt WIP (1)
+          </button>
+          <button onclick="filterJacketByType('Brixton', this)" class="type-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Brixton (1)
+          </button>
+          <button onclick="filterJacketByType('Quiksilver', this)" class="type-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Quiksilver (1)
+          </button>
+          <button onclick="filterJacketByType('jacket-coat', this)" class="type-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Jacket & Chore Coat
+          </button>
+          <button onclick="filterJacketByType('hoodie', this)" class="type-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Hoodie Fleece
+          </button>
+          <button onclick="filterJacketByType('shirt', this)" class="type-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Flannel Overshirt
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Responsive Product Grid (3 Kolom Desktop) -->
+      <div id="jacket-product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered dynamically from window.SEIZA_PRODUCTS -->
+      </div>
+
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 2: TECH WEATHERPROOF OUTERWEAR GUIDE   -->
+    <!-- ============================================== -->
+    <section class="bg-white rounded-3xl p-6 sm:p-10 border border-neutral-200/80 shadow-sm space-y-10">
+      
+      <div>
+        <div class="inline-flex items-center gap-1.5 bg-neutral-900 text-white text-[10px] font-black uppercase px-2.5 py-1 rounded-md mb-2">
+          <span>OUTERWEAR TECHNOLOGY GUIDE</span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-black uppercase font-urban text-neutral-900">
+          Anatomi Jaket & Outerwear Tahan Cuaca Seiza no Merch
+        </h2>
+        <p class="text-xs sm:text-sm text-neutral-500 max-w-2xl mt-1">
+          Panduan memilih jaket dan hoodie sesuai dengan iklim, mobilitas skate malam, dan ketahanan cuaca jalanan.
+        </p>
+      </div>
+
+      <!-- Feature Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- Card 1 -->
+        <div class="p-6 rounded-2xl bg-neutral-50 border border-neutral-200/80 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-700 text-[10px] font-black uppercase tracking-wider">
+              WATERPROOF 2-LAYER
+            </span>
+            <span class="text-xs text-neutral-400 font-bold">GORE-TEX • PFCec Free</span>
+          </div>
+          <h3 class="font-urban font-black text-lg uppercase text-neutral-900">1. Membran GORE-TEX 2-Layer</h3>
+          <p class="text-xs text-neutral-600 leading-relaxed">
+            Lapisan membran mikro-pori yang mampu menghalau butiran air hujan dan hembusan angin kencang sambil tetap membuang uap panas tubuh keluar. Dilengkapi insulasi termal 80/60g low loft yang menjaga kehangatan tubuh optimal tanpa terasa bulky saat meluncur di atas papan.
+          </p>
+          <ul class="text-xs text-neutral-500 space-y-1 list-disc pl-4">
+            <li>Jahitan Fully Taped Seams anti rembes air</li>
+            <li>Resleting ventilasi samping berfuring jaring untuk kontrol sirkulasi udara</li>
+          </ul>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="p-6 rounded-2xl bg-neutral-50 border border-neutral-200/80 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-md bg-pink-500/10 text-brand-hotpink text-[10px] font-black uppercase tracking-wider">
+              WATER REPELLENT FLEECE
+            </span>
+            <span class="text-xs text-neutral-400 font-bold">Hydrophobic DWR • 290GSM</span>
+          </div>
+          <h3 class="font-urban font-black text-lg uppercase text-neutral-900">2. Lapisan Hidrofobik DWR Fleece</h3>
+          <p class="text-xs text-neutral-600 leading-relaxed">
+            Kain fleece katun-poly tebal 290–330 gsm yang dilapisi senyawa hidrofobik DWR (Durable Water Repellent). Cipratan genangan aspal dan gerimis rintik akan membentuk bulir air dan langsung meluncur jatuh tanpa terserap serat kain.
+          </p>
+          <ul class="text-xs text-neutral-500 space-y-1 list-disc pl-4">
+            <li>Saku kangaroo dalam penghangat tangan saat sesi malam</li>
+            <li>Manset dan hem rib elastis yang menahan angin dingin masuk</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- 4 Pilar Material Outerwear -->
+      <div class="pt-6 border-t border-neutral-100">
+        <h3 class="font-urban font-black text-base uppercase text-neutral-900 mb-5 flex items-center gap-2">
+          <i data-lucide="layers" class="w-5 h-5 text-brand-hotpink"></i>
+          <span>Karakteristik Material Unggulan di Seiza no Merch</span>
+        </h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          
+          <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+            <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+              01
+            </div>
+            <h4 class="font-bold text-xs uppercase text-neutral-900">Brushed Flannel Overshirt</h4>
+            <p class="text-[11px] text-neutral-500 leading-relaxed">
+              Katun berbulu halus 275gsm pada Quiksilver Glenbrook dan kain anti gatal Brixton Selden yang ideal untuk luaran santai.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+            <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+              02
+            </div>
+            <h4 class="font-bold text-xs uppercase text-neutral-900">Hydrophobic & Terry Fleece</h4>
+            <p class="text-[11px] text-neutral-500 leading-relaxed">
+              Konstruksi fleece 260–290gsm anti lembap pada seri Volcom Vital Hydro dan Essential yang kokoh khas skate Amerika.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+            <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+              03
+            </div>
+            <h4 class="font-bold text-xs uppercase text-neutral-900">Dearborn Canvas & Rivets</h4>
+            <p class="text-[11px] text-neutral-500 leading-relaxed">
+              Kanvas katun organik Carhartt WIP OG Chore Coat dengan jahitan tiga rangkap, kerah korduroi, dan paku keling antikarat.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+            <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+              04
+            </div>
+            <h4 class="font-bold text-xs uppercase text-neutral-900">Loose Street Cut</h4>
+            <p class="text-[11px] text-neutral-500 leading-relaxed">
+              Potongan rileks di area pundak dan dada agar tidak mengekang gerakan lengan saat meluncur dan memutar trik papan.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 3: EDITORIAL CARE GUIDE                -->
+    <!-- ============================================== -->
+    <section class="bg-neutral-950 text-white rounded-3xl p-8 sm:p-12 border border-neutral-800 space-y-6">
+      <div class="max-w-2xl mx-auto text-center space-y-2">
+        <div class="inline-flex items-center gap-1.5 bg-brand-hotpink/20 text-brand-hotpink text-xs font-bold px-3 py-1 rounded-full">
+          <i data-lucide="sparkles" class="w-4 h-4"></i>
+          <span>OUTERWEAR MAINTENANCE</span>
+        </div>
+        <h3 class="text-2xl sm:text-3xl font-black uppercase font-urban">
+          Tips Merawat Jaket Streetwear & GORE-TEX Agar Awet
+        </h3>
+        <p class="text-xs sm:text-sm text-neutral-400 leading-relaxed">
+          Ikuti petunjuk pencucian untuk mempertahankan daya tolak air lapisan DWR dan membran GORE-TEX jaket Anda.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto text-xs">
+        <div class="p-5 rounded-2xl bg-neutral-900/80 border border-neutral-800 space-y-2">
+          <span class="text-brand-hotpink font-black text-sm">01. Cuci Air Dingin</span>
+          <p class="text-neutral-400 leading-relaxed">
+            Gunakan air dingin dengan siklus putaran lembut. Hindari deterjen dengan pemutih atau pelembut pakaian (fabric softener) yang dapat merusak pori membran anti-air.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900/80 border border-neutral-800 space-y-2">
+          <span class="text-brand-hotpink font-black text-sm">02. Keringkan Alami</span>
+          <p class="text-neutral-400 leading-relaxed">
+            Gantung jaket di tempat teduh dengan sirkulasi udara baik. Hindari paparan langsung terik matahari ekstrim atau mesin pengering bertemperatur tinggi.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900/80 border border-neutral-800 space-y-2">
+          <span class="text-brand-hotpink font-black text-sm">03. Reaktivasi Lapisan DWR</span>
+          <p class="text-neutral-400 leading-relaxed">
+            Bila butiran air mulai terserap permukaan kain, semprotkan cairan re-proofing DWR ramah lingkungan untuk mengembalikan daya tolak air seperti sedia kala.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Reusable Drawer, Floating Elements, dan Footer -->
+  <div id="seiza-cart-drawer"></div>
+  <div id="seiza-floating-actions"></div>
+  <div id="seiza-footer"></div>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/components.js"></script>
+
+  <script>
+    let currentFilter = 'all';
+    let currentSort = 'featured';
+
+    // Render daftar jaket & outerwear dengan filter & sorting dinamis
+    function renderJacketList() {
+      const container = document.getElementById('jacket-product-grid');
+      const countBadge = document.getElementById('jacket-count-badge');
+      if (!container) return;
+
+      const allProducts = (window.SEIZA_PRODUCTS && window.SEIZA_PRODUCTS.length > 0)
+        ? window.SEIZA_PRODUCTS
+        : [];
+
+      // Ambil produk kategori outerwear
+      let jackets = allProducts.filter(p => p.category === 'outerwear');
+
+      // Filter sub-tipe atau brand
+      if (currentFilter !== 'all') {
+        const query = currentFilter.toLowerCase();
+        jackets = jackets.filter(p => {
+          const text = `${p.brand} ${p.name} ${p.slug}`.toLowerCase();
+          if (query === 'jacket-coat') {
+            return text.includes('jacket') || text.includes('chore') || text.includes('coat');
+          }
+          if (query === 'shirt') {
+            return text.includes('shirt') || text.includes('overshirt') || text.includes('flannel');
+          }
+          return p.brand.toLowerCase().includes(query) || p.name.toLowerCase().includes(query) || p.slug.toLowerCase().includes(query);
+        });
+      }
+
+      // Sort
+      if (currentSort === 'price-asc') {
+        jackets.sort((a, b) => a.price - b.price);
+      } else if (currentSort === 'price-desc') {
+        jackets.sort((a, b) => b.price - a.price);
+      } else if (currentSort === 'name-asc') {
+        jackets.sort((a, b) => a.name.localeCompare(b.name));
+      } else {
+        // Featured default: order by id
+        jackets.sort((a, b) => a.id - b.id);
+      }
+
+      if (countBadge) {
+        countBadge.innerText = `${jackets.length} Model`;
+      }
+
+      if (jackets.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full py-16 text-center text-neutral-400 bg-white rounded-2xl border border-neutral-200">
+            <i data-lucide="package-open" class="w-12 h-12 mx-auto stroke-1 mb-2 text-neutral-300"></i>
+            <p class="font-bold text-neutral-700 text-sm">Tidak ada produk ditemukan untuk filter ini</p>
+            <button onclick="filterJacketByType('all')" class="mt-3 text-xs font-bold text-brand-hotpink hover:underline">
+              Tampilkan Semua Outerwear
+            </button>
+          </div>
+        `;
+      } else {
+        container.innerHTML = jackets.map(p => SeizaApp.renderProductCard(p)).join('');
+      }
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    // Filter pill button handler
+    function filterJacketByType(type, btn) {
+      currentFilter = type;
+      document.querySelectorAll('#type-filters .type-pill').forEach(el => {
+        el.classList.remove('active', 'bg-neutral-900', 'text-white', 'shadow-sm');
+        el.classList.add('bg-neutral-100', 'text-neutral-700');
+      });
+
+      if (btn) {
+        btn.classList.add('active', 'bg-neutral-900', 'text-white', 'shadow-sm');
+        btn.classList.remove('bg-neutral-100', 'text-neutral-700');
+      }
+
+      renderJacketList();
+    }
+
+    // Sort handler
+    function handleSortChange(sortVal) {
+      currentSort = sortVal;
+      renderJacketList();
+    }
+
+    // Inisialisasi saat DOM siap
+    document.addEventListener('DOMContentLoaded', () => {
+      renderJacketList();
+    });
+  </script>
+</body>
+</html>

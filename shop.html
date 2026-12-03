@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Streetwear Lengkap — Seiza no Merch</title>
+  <meta name="description" content="Jelajahi seluruh koleksi streetwear, jaket pullover, baggy jeans, hoodie skate, dan celana denim original di Seiza no Merch.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff007f'/><text x='50%' y='68%' font-size='60' font-weight='900' fill='white' text-anchor='middle'>S</text></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              pink: '#ff1493',
+              hotpink: '#ff007f',
+              darkpink: '#d6006c',
+              dark: '#0f0f11',
+              charcoal: '#18181b',
+              accent: '#facc15'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Impact', 'Haettenschweiler', 'Arial Narrow Bold', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .font-urban { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.03em; }
+  </style>
+</head>
+<body class="bg-[#fafafa] text-neutral-900 antialiased selection:bg-brand-hotpink selection:text-white flex flex-col min-h-screen">
+
+  <!-- Header Komponen Reusable -->
+  <div id="seiza-header"></div>
+
+  <!-- Breadcrumbs & Banner Page Title -->
+  <section class="bg-neutral-950 text-white py-10 border-b border-neutral-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <nav class="flex items-center gap-2 text-xs text-neutral-400 mb-3">
+        <a href="index.html" class="hover:text-white transition-colors">Home</a>
+        <span>/</span>
+        <span class="text-brand-hotpink font-semibold">Shop / Katalog</span>
+      </nav>
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink block">ALL DROPS & COLLECTIONS</span>
+          <h1 class="text-3xl sm:text-4xl font-black uppercase font-urban tracking-tight mt-1">
+            KATALOG PRODUK STREETWEAR
+          </h1>
+        </div>
+        <p class="text-neutral-400 text-xs sm:text-sm max-w-md">
+          Kurasi apparel skate berkualitas tinggi dari Volcom, Quiksilver, dan rilisan independen Seiza no Merch.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Catalog Content -->
+  <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-10 w-full">
+    <div class="flex flex-col lg:flex-row gap-8 items-start">
+      
+      <!-- ============================================== -->
+      <!-- LEFT SIDEBAR: FILTERS                          -->
+      <!-- ============================================== -->
+      <aside class="w-full lg:w-64 flex-shrink-0">
+        
+        <!-- Mobile Toggle Button -->
+        <button id="btn-toggle-filter-mobile" class="lg:hidden w-full py-3 px-4 bg-white border border-neutral-200 rounded-xl font-bold text-xs uppercase tracking-wider flex items-center justify-between mb-4 shadow-sm">
+          <span class="flex items-center gap-2">
+            <i data-lucide="sliders-horizontal" class="w-4 h-4 text-brand-hotpink"></i>
+            Filter & Cari Produk
+          </span>
+          <i data-lucide="chevron-down" class="w-4 h-4 text-neutral-400"></i>
+        </button>
+
+        <div id="filter-sidebar" class="hidden lg:block bg-white p-5 rounded-2xl border border-neutral-200/80 shadow-sm space-y-6 sticky top-24">
+          
+          <!-- Search Box -->
+          <div>
+            <label class="block text-xs font-black uppercase font-urban tracking-wider text-neutral-700 mb-2">Pencarian</label>
+            <div class="relative">
+              <input type="text" 
+                     id="shop-search-input" 
+                     placeholder="Cari jaket, jeans..." 
+                     class="w-full pl-9 pr-3 py-2 bg-neutral-100 focus:bg-white text-xs rounded-xl border border-transparent focus:border-brand-hotpink focus:outline-none transition-all">
+              <i data-lucide="search" class="w-4 h-4 text-neutral-400 absolute left-3 top-2.5"></i>
+            </div>
+          </div>
+
+          <!-- Kategori Filter -->
+          <div>
+            <div class="flex items-center justify-between mb-2.5">
+              <label class="text-xs font-black uppercase font-urban tracking-wider text-neutral-700">Kategori</label>
+            </div>
+            <div class="space-y-1">
+              <button class="cat-filter-btn w-full text-left px-3 py-2 rounded-lg text-xs font-bold transition-colors bg-neutral-900 text-white" data-cat="all">
+                Semua Kategori
+              </button>
+              <button class="cat-filter-btn w-full text-left px-3 py-2 rounded-lg text-xs font-semibold text-neutral-600 hover:bg-neutral-100 transition-colors" data-cat="outerwear">
+                Jacket & Hoodie (7)
+              </button>
+              <button class="cat-filter-btn w-full text-left px-3 py-2 rounded-lg text-xs font-semibold text-neutral-600 hover:bg-neutral-100 transition-colors" data-cat="pants">
+                Pants & Denim (9)
+              </button>
+              <button class="cat-filter-btn w-full text-left px-3 py-2 rounded-lg text-xs font-semibold text-neutral-600 hover:bg-neutral-100 transition-colors" data-cat="shorts">
+                Denim Shorts (2)
+              </button>
+              <button class="cat-filter-btn w-full text-left px-3 py-2 rounded-lg text-xs font-semibold text-neutral-600 hover:bg-neutral-100 transition-colors" data-cat="caps">
+                Caps & Headwear (6)
+              </button>
+              <button class="cat-filter-btn w-full text-left px-3 py-2 rounded-lg text-xs font-semibold text-neutral-600 hover:bg-neutral-100 transition-colors" data-cat="shoes">
+                Skate Shoes (8)
+              </button>
+            </div>
+
+            <!-- Showcase Links Khusus -->
+            <div class="pt-3 border-t border-neutral-100 space-y-1.5">
+              <span class="block text-[10px] font-bold uppercase tracking-wider text-neutral-400">Katalog Showcase:</span>
+              <a href="jacket.html" class="flex items-center justify-between px-3 py-2 rounded-lg text-xs font-bold text-neutral-700 bg-neutral-50 hover:bg-brand-hotpink hover:text-white transition-all">
+                <span>🧥 Showcase Jaket & Outerwear</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+              <a href="caps.html" class="flex items-center justify-between px-3 py-2 rounded-lg text-xs font-bold text-neutral-700 bg-neutral-50 hover:bg-brand-hotpink hover:text-white transition-all">
+                <span>🧢 Showcase Caps & Headwear</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+              <a href="pants.html" class="flex items-center justify-between px-3 py-2 rounded-lg text-xs font-bold text-neutral-700 bg-neutral-50 hover:bg-brand-hotpink hover:text-white transition-all">
+                <span>👖 Showcase Pants & Denim</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+              <a href="shoes.html" class="flex items-center justify-between px-3 py-2 rounded-lg text-xs font-bold text-neutral-700 bg-neutral-50 hover:bg-brand-hotpink hover:text-white transition-all">
+                <span>👟 Showcase Skate Shoes</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Brand Filter -->
+          <div class="pt-4 border-t border-neutral-100">
+            <label class="block text-xs font-black uppercase font-urban tracking-wider text-neutral-700 mb-2.5">Brand</label>
+            <div class="flex flex-wrap gap-1.5">
+              <button class="brand-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-bold border border-brand-hotpink bg-pink-50 text-brand-hotpink transition-all" data-brand="all">
+                Semua
+              </button>
+              <button class="brand-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-neutral-200 text-neutral-600 hover:border-neutral-400 transition-all" data-brand="volcom">
+                Volcom
+              </button>
+              <button class="brand-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-neutral-200 text-neutral-600 hover:border-neutral-400 transition-all" data-brand="quiksilver">
+                Quiksilver
+              </button>
+              <button class="brand-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-neutral-200 text-neutral-600 hover:border-neutral-400 transition-all" data-brand="vans">
+                Vans
+              </button>
+              <button class="brand-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-neutral-200 text-neutral-600 hover:border-neutral-400 transition-all" data-brand="adidas">
+                Adidas
+              </button>
+              <button class="brand-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-neutral-200 text-neutral-600 hover:border-neutral-400 transition-all" data-brand="dc">
+                DC Shoes
+              </button>
+              <button class="brand-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-neutral-200 text-neutral-600 hover:border-neutral-400 transition-all" data-brand="new balance">
+                NB Numeric
+              </button>
+              <button class="brand-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-neutral-200 text-neutral-600 hover:border-neutral-400 transition-all" data-brand="osiris">
+                Osiris
+              </button>
+              <button class="brand-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-neutral-200 text-neutral-600 hover:border-neutral-400 transition-all" data-brand="heathen">
+                Heathen
+              </button>
+              <button class="brand-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-neutral-200 text-neutral-600 hover:border-neutral-400 transition-all" data-brand="santa cruz">
+                Santa Cruz
+              </button>
+              <button class="brand-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-neutral-200 text-neutral-600 hover:border-neutral-400 transition-all" data-brand="element">
+                Element
+              </button>
+              <button class="brand-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-neutral-200 text-neutral-600 hover:border-neutral-400 transition-all" data-brand="carhartt">
+                Carhartt WIP
+              </button>
+              <button class="brand-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-neutral-200 text-neutral-600 hover:border-neutral-400 transition-all" data-brand="brixton">
+                Brixton
+              </button>
+            </div>
+          </div>
+
+          <!-- Price Range Filter -->
+          <div class="pt-4 border-t border-neutral-100">
+            <div class="flex items-center justify-between mb-2">
+              <label class="text-xs font-black uppercase font-urban tracking-wider text-neutral-700">Harga Maksimal</label>
+              <span id="price-range-label" class="text-xs font-black text-brand-hotpink">Rp 2.500.000</span>
+            </div>
+            <input type="range" 
+                   id="price-range-slider" 
+                   min="200000" 
+                   max="2500000" 
+                   step="50000" 
+                   value="2500000" 
+                   class="w-full accent-brand-hotpink cursor-pointer">
+            <div class="flex justify-between text-[10px] text-neutral-400 mt-1">
+              <span>Rp 200rb</span>
+              <span>Rp 2,5jt</span>
+            </div>
+          </div>
+
+          <!-- Reset Button -->
+          <div class="pt-4 border-t border-neutral-100">
+            <button onclick="window.SeizaShop.resetAll()" class="w-full py-2.5 rounded-xl border border-neutral-200 hover:border-neutral-900 text-neutral-700 hover:text-neutral-900 text-xs font-bold transition-colors">
+              Reset Filter
+            </button>
+          </div>
+
+        </div>
+      </aside>
+
+      <!-- ============================================== -->
+      <!-- RIGHT COLUMN: PRODUCT GRID                     -->
+      <!-- ============================================== -->
+      <section class="flex-1 w-full">
+        
+        <!-- Toolbar: Count & Sort Dropdown -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6 bg-white p-4 rounded-2xl border border-neutral-200/80 shadow-sm">
+          <div id="products-count-label" class="text-xs font-bold text-neutral-600">
+            Memuat katalog produk...
+          </div>
+          
+          <div class="flex items-center gap-2">
+            <label for="sort-select" class="text-xs font-medium text-neutral-500 whitespace-nowrap">Urutkan:</label>
+            <select id="sort-select" class="bg-neutral-100 hover:bg-neutral-200/70 text-xs font-bold py-1.5 px-3 rounded-lg border-transparent focus:border-brand-hotpink focus:outline-none cursor-pointer">
+              <option value="newest">Terbaru</option>
+              <option value="price-asc">Harga: Terendah ke Tertinggi</option>
+              <option value="price-desc">Harga: Tertinggi ke Terendah</option>
+              <option value="rating">Rating Tertinggi</option>
+              <option value="name">Nama (A - Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Active Filter Badges Container -->
+        <div id="active-filters-badges" class="hidden flex flex-wrap items-center gap-2 mb-6"></div>
+
+        <!-- Product Grid Dynamic (3 Kolom per Baris) -->
+        <div id="shop-product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <!-- Empty State -->
+        <div id="shop-empty-state" class="hidden bg-white rounded-2xl p-12 text-center border border-neutral-200/80 shadow-sm">
+          <div class="w-16 h-16 rounded-full bg-neutral-100 text-neutral-400 flex items-center justify-center mx-auto mb-4">
+            <i data-lucide="package-x" class="w-8 h-8"></i>
+          </div>
+          <h3 class="text-lg font-black uppercase font-urban text-neutral-900 mb-1">Produk Tidak Ditemukan</h3>
+          <p class="text-xs text-neutral-500 max-w-sm mx-auto mb-5">
+            Tidak ada produk yang cocok dengan kombinasi filter atau kata kunci pencarian Anda.
+          </p>
+          <button onclick="window.SeizaShop.resetAll()" class="px-6 py-2.5 bg-neutral-900 hover:bg-brand-hotpink text-white text-xs font-bold rounded-full transition-colors">
+            Kembalikan Semua Filter
+          </button>
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Reusable Footer & Drawer & Floating Elements -->
+  <div id="seiza-cart-drawer"></div>
+  <div id="seiza-floating-actions"></div>
+  <div id="seiza-footer"></div>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

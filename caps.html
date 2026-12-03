@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Caps & Headwear — Seiza no Merch</title>
+  <meta name="description" content="Koleksi topi streetwear, 5-panel nylon cap, trucker mesh hat, flexfit cap, dan dad cap original dari Heathen, Santa Cruz, Vans, DC Shoes, dan Element di Seiza no Merch.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff007f'/><text x='50%' y='68%' font-size='60' font-weight='900' fill='white' text-anchor='middle'>S</text></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              pink: '#ff1493',
+              hotpink: '#ff007f',
+              darkpink: '#d6006c',
+              dark: '#0f0f11',
+              charcoal: '#18181b',
+              accent: '#facc15'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Impact', 'Haettenschweiler', 'Arial Narrow Bold', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .font-urban { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.03em; }
+    .scale-hover:hover img { transform: scale(1.06); }
+  </style>
+</head>
+<body class="bg-[#fafafa] text-neutral-900 antialiased selection:bg-brand-hotpink selection:text-white flex flex-col min-h-screen">
+
+  <!-- Header Komponen Reusable -->
+  <div id="seiza-header"></div>
+
+  <!-- Caps & Headwear Hero Header Banner -->
+  <section class="bg-neutral-950 text-white py-12 sm:py-16 border-b border-neutral-800 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(#ff007f_1px,transparent_1px)] [background-size:24px_24px] opacity-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+
+      <!-- Breadcrumbs -->
+      <nav class="flex items-center gap-2 text-xs text-neutral-400 mb-4">
+        <a href="index.html" class="hover:text-white transition-colors">Home</a>
+        <span>/</span>
+        <a href="categories.html" class="hover:text-white transition-colors">Kategori</a>
+        <span>/</span>
+        <span class="text-brand-hotpink font-bold">Caps & Headwear</span>
+      </nav>
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="max-w-3xl space-y-3">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-1 bg-brand-hotpink text-white text-[10px] font-black uppercase tracking-wider rounded">
+              HEADWEAR ARCHIVE
+            </span>
+            <span class="text-xs text-neutral-400 font-semibold">• Heathen, Santa Cruz, Vans, DC & Element</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-6xl font-black uppercase font-urban tracking-tight text-white leading-none">
+            CAPS & HEADWEAR
+          </h1>
+
+          <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed max-w-2xl">
+            Koleksi topi skateboard dan streetwear pilihan dari katalog resmi <strong>seizanomerch.gt.tc/caps/</strong>. Mulai dari nilon quick-dry, trucker mesh berventilasi, jockey 6-panel, hingga dad cap enzyme wash yang melengkapi karakter gaya jalanan Anda.
+          </p>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="flex items-center gap-4 text-neutral-300 text-xs border-t lg:border-t-0 lg:border-l border-neutral-800 pt-4 lg:pt-0 lg:pl-6">
+          <div class="flex items-center gap-2">
+            <i data-lucide="shield-check" class="w-5 h-5 text-brand-hotpink"></i>
+            <div>
+              <span class="font-bold block text-white">100% Original</span>
+              <span class="text-[10px] text-neutral-400">Official Skate Brands</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <i data-lucide="sun" class="w-5 h-5 text-amber-400"></i>
+            <div>
+              <span class="font-bold block text-white">All-Day Comfort</span>
+              <span class="text-[10px] text-neutral-400">Strapback & Flexfit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-10 w-full space-y-16">
+
+    <!-- ============================================== -->
+    <!-- SECTION 1: KATALOG UTAMA CAPS                  -->
+    <!-- ============================================== -->
+    <section id="caps-catalog">
+
+      <!-- Top Control Bar (Filter & Sort) -->
+      <div class="bg-white p-4 sm:p-5 rounded-2xl border border-neutral-200/80 shadow-sm mb-8 space-y-4">
+
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <!-- Total Items Info -->
+          <div>
+            <h2 class="font-urban font-black text-xl uppercase tracking-tight text-neutral-900 flex items-center gap-2">
+              <span>KOLEKSI TOPI & HEADWEAR</span>
+              <span id="caps-count-badge" class="text-xs bg-neutral-900 text-white px-2 py-0.5 rounded-full font-bold">
+                Memuat...
+              </span>
+            </h2>
+            <p class="text-xs text-neutral-500 mt-0.5">
+              Pilih brand atau tipe topi untuk menemukan siluet crown dan visor yang paling pas dengan gaya Anda.
+            </p>
+          </div>
+
+          <!-- Sort Dropdown -->
+          <div class="flex items-center gap-3">
+            <label for="sort-select" class="text-xs font-bold uppercase tracking-wider text-neutral-600 whitespace-nowrap">
+              Urutkan:
+            </label>
+            <select id="sort-select" onchange="handleSortChange(this.value)" class="text-xs font-bold bg-neutral-100 hover:bg-neutral-200 border-none rounded-xl px-3 py-2 text-neutral-800 focus:outline-none focus:ring-2 focus:ring-brand-hotpink transition-all">
+              <option value="featured">Paling Populer (Featured)</option>
+              <option value="price-asc">Harga: Rendah ke Tinggi</option>
+              <option value="price-desc">Harga: Tinggi ke Rendah</option>
+              <option value="name-asc">Nama Model: A - Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Brand Filter Pills -->
+        <div class="pt-3 border-t border-neutral-100 flex flex-wrap items-center gap-2" id="brand-filters">
+          <button onclick="filterCapsByBrand('all', this)" class="brand-pill active px-4 py-2 rounded-xl text-xs font-bold bg-neutral-900 text-white transition-all shadow-sm">
+            Semua Caps (6)
+          </button>
+          <button onclick="filterCapsByBrand('Element', this)" class="brand-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Element (2)
+          </button>
+          <button onclick="filterCapsByBrand('Heathen', this)" class="brand-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Heathen (1)
+          </button>
+          <button onclick="filterCapsByBrand('Santa Cruz', this)" class="brand-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Santa Cruz (1)
+          </button>
+          <button onclick="filterCapsByBrand('Vans', this)" class="brand-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Vans (1)
+          </button>
+          <button onclick="filterCapsByBrand('DC Shoes', this)" class="brand-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            DC Shoes (1)
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Responsive Product Grid (3 Kolom Desktop) -->
+      <div id="caps-product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered dynamically from window.SEIZA_PRODUCTS -->
+      </div>
+
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 2: ANATOMI & PANDUAN JENIS TOPI        -->
+    <!-- ============================================== -->
+    <section class="bg-white rounded-3xl p-6 sm:p-10 border border-neutral-200/80 shadow-sm space-y-10">
+
+      <div class="max-w-3xl space-y-2">
+        <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink block">HEADWEAR GUIDE</span>
+        <h2 class="text-2xl sm:text-3xl font-black uppercase font-urban text-neutral-900">
+          Anatomi Topi & Jenis Siluet Populer
+        </h2>
+        <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+          Topi bukan sekadar pelindung kepala dari terik matahari dan debu jalanan, tetapi aksesori krusial yang mempertegas karakter siluet streetwear Anda. Kenali komponen utama dan perbedaan tiap model topi sebelum memilih.
+        </p>
+      </div>
+
+      <!-- 4 Komponen Utama Topi -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+          <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+            01
+          </div>
+          <h3 class="font-bold text-xs uppercase text-neutral-900">Crown (Mahkota)</h3>
+          <p class="text-[11px] text-neutral-500 leading-relaxed">
+            Bagian utama yang menutupi kepala. Bisa berstruktur kaku (structured) seperti Flexfit/Snapback atau unstructured lemas seperti Dad Cap.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+          <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+            02
+          </div>
+          <h3 class="font-bold text-xs uppercase text-neutral-900">Brim / Visor (Lidah)</h3>
+          <p class="text-[11px] text-neutral-500 leading-relaxed">
+            Penghalau silau matahari dengan variasi melengkung (curved/Permacurve) maupun datar (flat visor) sesuai karakter gaya pemakainya.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+          <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+            03
+          </div>
+          <h3 class="font-bold text-xs uppercase text-neutral-900">Sweatband</h3>
+          <p class="text-[11px] text-neutral-500 leading-relaxed">
+            Pita kain bagian dalam yang bersentuhan langsung dengan dahi untuk menyerap keringat selama aktivitas skate di luar ruangan.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+          <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+            04
+          </div>
+          <h3 class="font-bold text-xs uppercase text-neutral-900">Closure (Pengatur)</h3>
+          <p class="text-[11px] text-neutral-500 leading-relaxed">
+            Sistem pengunci kelonggaran di belakang topi, mulai dari strapback gesper kain, snapback plastik berlubang, hingga karet Flexfit.
+          </p>
+        </div>
+      </div>
+
+      <!-- 6 Tipe Topi Populer -->
+      <div class="pt-6 border-t border-neutral-100">
+        <h3 class="font-urban font-black text-base uppercase text-neutral-900 mb-5 flex items-center gap-2">
+          <i data-lucide="award" class="w-5 h-5 text-brand-hotpink"></i>
+          <span>Tipe Topi Streetwear & Skate</span>
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+          <div class="p-4 rounded-2xl bg-neutral-50 border border-neutral-200/70 space-y-1">
+            <span class="font-black text-neutral-900 uppercase block">Dad Cap & 6-Panel Jockey</span>
+            <p class="text-neutral-500 leading-relaxed">Profil rendah (low profile) dengan visor melengkung dan bahan katun sikat yang santai untuk dipakai harian.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-neutral-50 border border-neutral-200/70 space-y-1">
+            <span class="font-black text-neutral-900 uppercase block">Snapback & Flexfit</span>
+            <p class="text-neutral-500 leading-relaxed">Mahkota terstruktur kokoh yang ikonik dengan kultur hip-hop serta skena skateboard era 90s–2000s.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-neutral-50 border border-neutral-200/70 space-y-1">
+            <span class="font-black text-neutral-900 uppercase block">Trucker Mesh & 5-Panel</span>
+            <p class="text-neutral-500 leading-relaxed">Jaring belakang ekstra adem atau kain nilon quick-dry ringan untuk mobilitas tinggi di bawah terik aspal.</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 3: EDITORIAL CARE GUIDE                -->
+    <!-- ============================================== -->
+    <section class="bg-neutral-950 text-white rounded-3xl p-8 sm:p-12 border border-neutral-800 space-y-6">
+      <div class="max-w-2xl mx-auto text-center space-y-2">
+        <div class="inline-flex items-center gap-1.5 bg-brand-hotpink/20 text-brand-hotpink text-xs font-bold px-3 py-1 rounded-full">
+          <i data-lucide="sparkles" class="w-4 h-4"></i>
+          <span>CAPS MAINTENANCE</span>
+        </div>
+        <h3 class="text-2xl sm:text-3xl font-black uppercase font-urban">
+          Tips Merawat Topi Agar Bentuk & Warnanya Awet
+        </h3>
+        <p class="text-xs sm:text-sm text-neutral-400 leading-relaxed">
+          Perawatan yang tepat menjaga struktur lidah visor dan warna bordir tetap prima meski sering dipakai di lapangan.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto text-xs">
+        <div class="p-5 rounded-2xl bg-neutral-900/80 border border-neutral-800 space-y-2">
+          <span class="text-brand-hotpink font-black text-sm">01. Cuci Tangan Air Dingin</span>
+          <p class="text-neutral-400 leading-relaxed">
+            Jangan masukkan topi ke mesin cuci. Bersihkan noda keringat di sweatband dengan sikat lembut, air dingin, dan sabun cair ringan.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900/80 border border-neutral-800 space-y-2">
+          <span class="text-brand-hotpink font-black text-sm">02. Jaga Bentuk Crown</span>
+          <p class="text-neutral-400 leading-relaxed">
+            Saat menjemur, ganjal bagian dalam mahkota topi menggunakan handuk bersih yang digulung agar bentuk crown tidak penyok.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900/80 border border-neutral-800 space-y-2">
+          <span class="text-brand-hotpink font-black text-sm">03. Hindari Sinar Matahari Langsung</span>
+          <p class="text-neutral-400 leading-relaxed">
+            Keringkan di ruang teduh berangin agar warna katun hitam maupun warna cerah enzyme wash tidak cepat pudar.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Reusable Drawer, Floating Elements, dan Footer -->
+  <div id="seiza-cart-drawer"></div>
+  <div id="seiza-floating-actions"></div>
+  <div id="seiza-footer"></div>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/components.js"></script>
+
+  <script>
+    let currentBrand = 'all';
+    let currentSort = 'featured';
+
+    // Render daftar topi & headwear dengan filter & sorting dinamis
+    function renderCapsList() {
+      const container = document.getElementById('caps-product-grid');
+      const countBadge = document.getElementById('caps-count-badge');
+      if (!container) return;
+
+      const allProducts = (window.SEIZA_PRODUCTS && window.SEIZA_PRODUCTS.length > 0)
+        ? window.SEIZA_PRODUCTS
+        : [];
+
+      // Ambil produk kategori caps
+      let caps = allProducts.filter(p => p.category === 'caps');
+
+      // Filter brand
+      if (currentBrand !== 'all') {
+        const query = currentBrand.toLowerCase();
+        caps = caps.filter(p => p.brand.toLowerCase().includes(query));
+      }
+
+      // Sort
+      if (currentSort === 'price-asc') {
+        caps.sort((a, b) => a.price - b.price);
+      } else if (currentSort === 'price-desc') {
+        caps.sort((a, b) => b.price - a.price);
+      } else if (currentSort === 'name-asc') {
+        caps.sort((a, b) => a.name.localeCompare(b.name));
+      } else {
+        caps.sort((a, b) => a.id - b.id);
+      }
+
+      if (countBadge) {
+        countBadge.innerText = `${caps.length} Model`;
+      }
+
+      if (caps.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full py-16 text-center text-neutral-400 bg-white rounded-2xl border border-neutral-200">
+            <i data-lucide="package-open" class="w-12 h-12 mx-auto stroke-1 mb-2 text-neutral-300"></i>
+            <p class="font-bold text-neutral-700 text-sm">Tidak ada produk topi ditemukan untuk filter ini</p>
+            <button onclick="filterCapsByBrand('all')" class="mt-3 text-xs font-bold text-brand-hotpink hover:underline">
+              Tampilkan Semua Caps
+            </button>
+          </div>
+        `;
+      } else {
+        container.innerHTML = caps.map(p => SeizaApp.renderProductCard(p)).join('');
+      }
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    // Filter pill button handler
+    function filterCapsByBrand(brand, btn) {
+      currentBrand = brand;
+      document.querySelectorAll('#brand-filters .brand-pill').forEach(el => {
+        el.classList.remove('active', 'bg-neutral-900', 'text-white', 'shadow-sm');
+        el.classList.add('bg-neutral-100', 'text-neutral-700');
+      });
+
+      if (btn) {
+        btn.classList.add('active', 'bg-neutral-900', 'text-white', 'shadow-sm');
+        btn.classList.remove('bg-neutral-100', 'text-neutral-700');
+      }
+
+      renderCapsList();
+    }
+
+    // Sort handler
+    function handleSortChange(sortVal) {
+      currentSort = sortVal;
+      renderCapsList();
+    }
+
+    // Inisialisasi saat DOM siap
+    document.addEventListener('DOMContentLoaded', () => {
+      renderCapsList();
+    });
+  </script>
+</body>
+</html>

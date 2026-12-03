@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ & Panduan Ukuran — Seiza no Merch</title>
+  <meta name="description" content="Pusat bantuan Seiza no Merch: tanya-jawab seputar cara pemesanan WhatsApp, tabel panduan ukuran pakaian, gratis ongkir, dan garansi penukaran 30 hari.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff007f'/><text x='50%' y='68%' font-size='60' font-weight='900' fill='white' text-anchor='middle'>S</text></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              pink: '#ff1493',
+              hotpink: '#ff007f',
+              darkpink: '#d6006c',
+              dark: '#0f0f11',
+              charcoal: '#18181b',
+              accent: '#facc15'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Impact', 'Haettenschweiler', 'Arial Narrow Bold', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .font-urban { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.03em; }
+  </style>
+</head>
+<body class="bg-[#fafafa] text-neutral-900 antialiased selection:bg-brand-hotpink selection:text-white flex flex-col min-h-screen">
+
+  <!-- Header Komponen Reusable -->
+  <div id="seiza-header"></div>
+
+  <!-- Breadcrumbs & Hero Banner -->
+  <section class="bg-neutral-950 text-white py-12 border-b border-neutral-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <nav class="flex items-center gap-2 text-xs text-neutral-400 mb-3">
+        <a href="index.html" class="hover:text-white transition-colors">Home</a>
+        <span>/</span>
+        <span class="text-brand-hotpink font-semibold">FAQ & Pusat Bantuan</span>
+      </nav>
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink block">HELP & KNOWLEDGE BASE</span>
+          <h1 class="text-3xl sm:text-5xl font-black uppercase font-urban tracking-tight mt-1">
+            FAQ & PANDUAN TOKO
+          </h1>
+        </div>
+        <p class="text-neutral-400 text-xs sm:text-sm max-w-md">
+          Temukan jawaban instan seputar alur transaksi WhatsApp, panduan tabel ukuran (*size chart*), gratis ongkir, dan garansi penukaran.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main FAQ Content -->
+  <main class="flex-1 max-w-5xl mx-auto px-4 sm:px-6 py-12 w-full space-y-16">
+    
+    <!-- Topic Filter Buttons -->
+    <div class="flex items-center gap-2 overflow-x-auto pb-2 border-b border-neutral-200">
+      <button class="faq-filter-btn px-4 py-2 rounded-xl text-xs font-bold transition-all bg-neutral-900 text-white whitespace-nowrap" data-filter="all">
+        Semua Pertanyaan
+      </button>
+      <button class="faq-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-white text-neutral-700 hover:bg-neutral-100 transition-all whitespace-nowrap" data-filter="order">
+        Cara Pemesanan & Bayar
+      </button>
+      <button class="faq-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-white text-neutral-700 hover:bg-neutral-100 transition-all whitespace-nowrap" data-filter="shipping">
+        Pengiriman & Ongkir
+      </button>
+      <button class="faq-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-white text-neutral-700 hover:bg-neutral-100 transition-all whitespace-nowrap" data-filter="size">
+        Tabel Ukuran (Size Chart)
+      </button>
+      <button class="faq-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-white text-neutral-700 hover:bg-neutral-100 transition-all whitespace-nowrap" data-filter="guarantee">
+        Garansi & Retur 30 Hari
+      </button>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- SECTION 1: INTERACTIVE ACCORDIONS              -->
+    <!-- ============================================== -->
+    <div class="space-y-4" id="faq-accordions-container">
+      
+      <!-- FAQ 1: Cara Order -->
+      <div class="faq-item bg-white rounded-2xl border border-neutral-200/80 shadow-sm overflow-hidden" data-category="order">
+        <button class="faq-toggle w-full p-6 text-left flex items-center justify-between gap-4 transition-colors hover:bg-neutral-50/50">
+          <span class="font-bold text-sm sm:text-base text-neutral-900">
+            Bagaimana alur pemesanan produk di Seiza no Merch?
+          </span>
+          <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-neutral-400 transition-transform duration-300"></i>
+        </button>
+        <div class="faq-answer hidden px-6 pb-6 text-xs sm:text-sm text-neutral-600 leading-relaxed border-t border-neutral-100 pt-4 space-y-2">
+          <p>
+            Alur pemesanan di Seiza no Merch sangat mudah dan praktis tanpa perlu membuat akun pendaftaran rumit:
+          </p>
+          <ol class="list-decimal pl-5 space-y-1">
+            <li>Pilih produk streetwear favorit Anda di katalog dan klik <strong>"+ Keranjang"</strong> atau tombol <strong>"Order via WhatsApp"</strong>.</li>
+            <li>Di halaman <strong>Keranjang Belanja</strong>, periksa ukuran dan kuantitas, lalu klik <strong>"Lanjut ke Checkout"</strong>.</li>
+            <li>Lengkapi formulir nama dan alamat pengiriman, pilih metode pembayaran (BCA / Mandiri / QRIS), lalu klik <strong>"Kirim Pesanan ke WhatsApp"</strong>.</li>
+            <li>Chat WhatsApp Anda akan terbuka secara otomatis dengan draf rincian pesanan. Admin kami akan mengonfirmasi stok dan mengirimkan nomor resi setelah pembayaran diverifikasi.</li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- FAQ 2: Metode Pembayaran -->
+      <div class="faq-item bg-white rounded-2xl border border-neutral-200/80 shadow-sm overflow-hidden" data-category="order">
+        <button class="faq-toggle w-full p-6 text-left flex items-center justify-between gap-4 transition-colors hover:bg-neutral-50/50">
+          <span class="font-bold text-sm sm:text-base text-neutral-900">
+            Metode pembayaran apa saja yang diterima?
+          </span>
+          <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-neutral-400 transition-transform duration-300"></i>
+        </button>
+        <div class="faq-answer hidden px-6 pb-6 text-xs sm:text-sm text-neutral-600 leading-relaxed border-t border-neutral-100 pt-4 space-y-2">
+          <p>Kami menerima transaksi pembayaran resmi melalui:</p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li><strong>Transfer Bank BCA:</strong> No. Rekening <code>0123-456-789</code> a.n. SEIZA NO MERCH OFFICIAL.</li>
+            <li><strong>Transfer Bank Mandiri:</strong> No. Rekening <code>138-00-9876543-2</code> a.n. SEIZA NO MERCH OFFICIAL.</li>
+            <li><strong>QRIS All Payment:</strong> Dapat dipindai menggunakan seluruh aplikasi perbankan (BCA Mobile, Livin Mandiri, BRImo) dan dompet digital (GoPay, OVO, ShopeePay, DANA).</li>
+          </ul>
+          <p class="text-[11px] text-neutral-400 italic">Bukti transfer dapat langsung difoto dan dikirimkan di ruang obrolan WhatsApp kami.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 3: Gratis Ongkir -->
+      <div class="faq-item bg-white rounded-2xl border border-neutral-200/80 shadow-sm overflow-hidden" data-category="shipping">
+        <button class="faq-toggle w-full p-6 text-left flex items-center justify-between gap-4 transition-colors hover:bg-neutral-50/50">
+          <span class="font-bold text-sm sm:text-base text-neutral-900">
+            Apakah benar gratis ongkos kirim ke seluruh Indonesia?
+          </span>
+          <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-neutral-400 transition-transform duration-300"></i>
+        </button>
+        <div class="faq-answer hidden px-6 pb-6 text-xs sm:text-sm text-neutral-600 leading-relaxed border-t border-neutral-100 pt-4">
+          <p>
+            <strong>Ya, 100% Gratis Ongkir!</strong> Seluruh pesanan di Seiza no Merch bebas biaya pengiriman reguler ke seluruh kota dan kabupaten di Indonesia (Jawa, Sumatera, Bali, Kalimantan, Sulawesi, hingga Papua) tanpa syarat minimum belanja.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 4: Estimasi Pengiriman -->
+      <div class="faq-item bg-white rounded-2xl border border-neutral-200/80 shadow-sm overflow-hidden" data-category="shipping">
+        <button class="faq-toggle w-full p-6 text-left flex items-center justify-between gap-4 transition-colors hover:bg-neutral-50/50">
+          <span class="font-bold text-sm sm:text-base text-neutral-900">
+            Berapa lama estimasi pesanan sampai di alamat saya?
+          </span>
+          <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-neutral-400 transition-transform duration-300"></i>
+        </button>
+        <div class="faq-answer hidden px-6 pb-6 text-xs sm:text-sm text-neutral-600 leading-relaxed border-t border-neutral-100 pt-4 space-y-2">
+          <p>Seluruh paket dikirim langsung dari Studio Seiza no Merch di Banjarsari, Surakarta (Solo):</p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li><strong>Area Solo Raya & Jogja:</strong> 1 hari kerja (sampai keesokan harinya).</li>
+            <li><strong>Pulau Jawa & Bali:</strong> 2–3 hari kerja.</li>
+            <li><strong>Luar Pulau Jawa:</strong> 3–5 hari kerja tergantung jangkauan ekspedisi (J&T / JNE / SiCepat).</li>
+          </ul>
+          <p>Nomor resi otomatis diinfokan maksimal 1x24 jam setelah paket diserahkan ke kurir.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 5: Garansi Retur -->
+      <div class="faq-item bg-white rounded-2xl border border-neutral-200/80 shadow-sm overflow-hidden" data-category="guarantee">
+        <button class="faq-toggle w-full p-6 text-left flex items-center justify-between gap-4 transition-colors hover:bg-neutral-50/50">
+          <span class="font-bold text-sm sm:text-base text-neutral-900">
+            Bagaimana jika ukuran baju atau celana yang saya terima tidak pas?
+          </span>
+          <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-neutral-400 transition-transform duration-300"></i>
+        </button>
+        <div class="faq-answer hidden px-6 pb-6 text-xs sm:text-sm text-neutral-600 leading-relaxed border-t border-neutral-100 pt-4 space-y-2">
+          <p>
+            Kami memberikan <strong>Garansi Penukaran Ukuran 30 Hari</strong>. Jika jaket terlalu besar atau celana jeans terlalu sempit, Anda berhak menukarnya dengan ukuran yang sesuai secara gratis, dengan syarat:
+          </p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li>Barang belum pernah dicuci atau digunakan untuk berolahraga/skating.</li>
+            <li>Tag label brand dan plastik packaging masih lengkap.</li>
+            <li>Hubungi WhatsApp CS kami dengan melampirkan foto barang untuk diproses segera.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- FAQ 6: Keaslian Produk -->
+      <div class="faq-item bg-white rounded-2xl border border-neutral-200/80 shadow-sm overflow-hidden" data-category="order">
+        <button class="faq-toggle w-full p-6 text-left flex items-center justify-between gap-4 transition-colors hover:bg-neutral-50/50">
+          <span class="font-bold text-sm sm:text-base text-neutral-900">
+            Apakah seluruh produk yang dijual 100% original?
+          </span>
+          <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-neutral-400 transition-transform duration-300"></i>
+        </button>
+        <div class="faq-answer hidden px-6 pb-6 text-xs sm:text-sm text-neutral-600 leading-relaxed border-t border-neutral-100 pt-4">
+          <p>
+            <strong>Dijamin 100% Orisinal!</strong> Seluruh koleksi Volcom, Quiksilver, dan merchandise independen Seiza no Merch diperoleh melalui distributor resmi atau produksi langsung studio kami dengan standar kualitas tinggi. Kami tidak menjual produk tiruan/KW.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ============================================== -->
+    <!-- SECTION 2: PANDUAN UKURAN (SIZE CHART LENGKAP) -->
+    <!-- ============================================== -->
+    <section id="size-chart-section" class="bg-white rounded-3xl p-6 sm:p-10 border border-neutral-200/80 shadow-sm space-y-8" data-category="size">
+      <div class="space-y-2">
+        <div class="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-widest text-brand-hotpink">
+          <i data-lucide="ruler" class="w-4 h-4"></i>
+          <span>FITTING & MEASUREMENTS</span>
+        </div>
+        <h3 class="text-2xl sm:text-3xl font-black uppercase font-urban text-neutral-900">
+          TABEL PANDUAN UKURAN (SIZE CHART)
+        </h3>
+        <p class="text-xs text-neutral-500 max-w-xl">
+          Gunakan panduan pengukuran centimeter (cm) di bawah ini untuk memilih siluet yang pas di badan Anda. Siluet pakaian kami mengusung potongan *Loose / Boxy Fit* yang leluasa.
+        </p>
+      </div>
+
+      <!-- Tabel 1: Outerwear & Hoodie / T-Shirts -->
+      <div class="space-y-3">
+        <h4 class="font-bold text-xs uppercase tracking-wider text-neutral-800 flex items-center gap-2">
+          <span>1. Outerwear, Hoodie & Kemeja (Loose Fit)</span>
+        </h4>
+        <div class="overflow-x-auto rounded-2xl border border-neutral-200">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead class="bg-neutral-950 text-white font-urban uppercase text-[11px] tracking-wider">
+              <tr>
+                <th class="p-3.5">Ukuran</th>
+                <th class="p-3.5">Lebar Dada (cm)</th>
+                <th class="p-3.5">Panjang Badan (cm)</th>
+                <th class="p-3.5">Panjang Lengan (cm)</th>
+                <th class="p-3.5">Rekomendasi Tinggi (cm)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-neutral-100 text-neutral-700">
+              <tr class="hover:bg-neutral-50">
+                <td class="p-3.5 font-bold font-urban">S</td>
+                <td class="p-3.5">54</td>
+                <td class="p-3.5">68</td>
+                <td class="p-3.5">61</td>
+                <td class="p-3.5">155 – 165 cm</td>
+              </tr>
+              <tr class="hover:bg-neutral-50 bg-pink-50/30">
+                <td class="p-3.5 font-bold font-urban text-brand-hotpink">M</td>
+                <td class="p-3.5">57</td>
+                <td class="p-3.5">71</td>
+                <td class="p-3.5">63</td>
+                <td class="p-3.5">165 – 175 cm</td>
+              </tr>
+              <tr class="hover:bg-neutral-50 bg-pink-50/30">
+                <td class="p-3.5 font-bold font-urban text-brand-hotpink">L</td>
+                <td class="p-3.5">60</td>
+                <td class="p-3.5">74</td>
+                <td class="p-3.5">65</td>
+                <td class="p-3.5">173 – 182 cm</td>
+              </tr>
+              <tr class="hover:bg-neutral-50">
+                <td class="p-3.5 font-bold font-urban">XL</td>
+                <td class="p-3.5">64</td>
+                <td class="p-3.5">77</td>
+                <td class="p-3.5">67</td>
+                <td class="p-3.5">180 – 190 cm</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Tabel 2: Pants & Baggy Denim -->
+      <div class="space-y-3 pt-4 border-t border-neutral-100">
+        <h4 class="font-bold text-xs uppercase tracking-wider text-neutral-800 flex items-center gap-2">
+          <span>2. Pants & Baggy Jeans (Billow Fit 19" Leg Opening)</span>
+        </h4>
+        <div class="overflow-x-auto rounded-2xl border border-neutral-200">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead class="bg-neutral-950 text-white font-urban uppercase text-[11px] tracking-wider">
+              <tr>
+                <th class="p-3.5">Size Pinggang</th>
+                <th class="p-3.5">Lingkar Pinggang (cm)</th>
+                <th class="p-3.5">Panjang Celana (cm)</th>
+                <th class="p-3.5">Lebar Paha (cm)</th>
+                <th class="p-3.5">Leg Opening (cm)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-neutral-100 text-neutral-700">
+              <tr class="hover:bg-neutral-50">
+                <td class="p-3.5 font-bold font-urban">28</td>
+                <td class="p-3.5">76</td>
+                <td class="p-3.5">102</td>
+                <td class="p-3.5">32</td>
+                <td class="p-3.5">23</td>
+              </tr>
+              <tr class="hover:bg-neutral-50">
+                <td class="p-3.5 font-bold font-urban">30</td>
+                <td class="p-3.5">81</td>
+                <td class="p-3.5">104</td>
+                <td class="p-3.5">33</td>
+                <td class="p-3.5">24</td>
+              </tr>
+              <tr class="hover:bg-neutral-50 bg-pink-50/30">
+                <td class="p-3.5 font-bold font-urban text-brand-hotpink">32</td>
+                <td class="p-3.5">86</td>
+                <td class="p-3.5">106</td>
+                <td class="p-3.5">35</td>
+                <td class="p-3.5">25</td>
+              </tr>
+              <tr class="hover:bg-neutral-50">
+                <td class="p-3.5 font-bold font-urban">34</td>
+                <td class="p-3.5">91</td>
+                <td class="p-3.5">108</td>
+                <td class="p-3.5">36</td>
+                <td class="p-3.5">26</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Still Need Help Contact Box -->
+    <section class="bg-neutral-900 text-white rounded-3xl p-8 sm:p-10 border border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="space-y-1 text-center sm:text-left">
+        <h4 class="font-urban font-black text-xl uppercase">Pertanyaan Anda Belum Terjawab?</h4>
+        <p class="text-xs text-neutral-400">
+          Tim CS kami siap berkonsultasi seputar ukuran yang tepat atau memeriksa ketersediaan model yang Anda cari.
+        </p>
+      </div>
+      <a href="https://wa.me/6289505972455?text=Halo%20Seiza%20CS,%20saya%20ingin%20konsultasi%20pertanyaan%20produk" 
+         target="_blank" 
+         class="px-8 py-3.5 bg-green-500 hover:bg-green-600 text-white font-black text-xs uppercase tracking-wider rounded-full shadow-lg transition-transform hover:scale-105 whitespace-nowrap">
+        Chat CS via WhatsApp
+      </a>
+    </section>
+
+  </main>
+
+  <!-- Reusable Footer & Drawer & Floating Elements -->
+  <div id="seiza-cart-drawer"></div>
+  <div id="seiza-floating-actions"></div>
+  <div id="seiza-footer"></div>
+
+  <!-- Scripts -->
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/components.js"></script>
+
+  <script>
+    // Accordion Toggle Logic
+    document.querySelectorAll('.faq-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const answer = item.querySelector('.faq-answer');
+        const icon = item.querySelector('.faq-icon');
+
+        const isOpen = !answer.classList.contains('hidden');
+
+        // Tutup yang lain (opsional) atau toggle sendiri
+        if (isOpen) {
+          answer.classList.add('hidden');
+          icon.classList.remove('rotate-180');
+        } else {
+          answer.classList.remove('hidden');
+          icon.classList.add('rotate-180');
+        }
+      });
+    });
+
+    // Topic Filter Logic
+    document.querySelectorAll('.faq-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.faq-filter-btn').forEach(b => {
+          b.classList.remove('bg-neutral-900', 'text-white');
+          b.classList.add('bg-white', 'text-neutral-700', 'hover:bg-neutral-100');
+        });
+        btn.classList.add('bg-neutral-900', 'text-white');
+        btn.classList.remove('bg-white', 'text-neutral-700', 'hover:bg-neutral-100');
+
+        const filter = btn.getAttribute('data-filter');
+        const faqItems = document.querySelectorAll('.faq-item');
+        const sizeSection = document.getElementById('size-chart-section');
+
+        faqItems.forEach(item => {
+          const cat = item.getAttribute('data-category');
+          if (filter === 'all' || cat === filter) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+
+        if (sizeSection) {
+          if (filter === 'all' || filter === 'size') {
+            sizeSection.classList.remove('hidden');
+          } else {
+            sizeSection.classList.add('hidden');
+          }
+        }
+      });
+    });
+  </script>
+</body>
+</html>

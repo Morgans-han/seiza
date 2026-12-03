@@ -1,0 +1,42 @@
+[
+  {
+    "id": "outerwear",
+    "name": "JACKET & HOODIE",
+    "slug": "outerwear",
+    "description": "Pullover jacket, heavyweight hoodie, chore coat, dan flannel overshirt.",
+    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Picsart_26-10-28_20-17-48-2891.jpg",
+    "productCount": 7
+  },
+  {
+    "id": "pants",
+    "name": "PANTS & DENIM",
+    "slug": "pants",
+    "description": "Baggy jeans, loose chinos, dan cargo pants dengan fleksibilitas tinggi.",
+    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-loose-fit-jeans-bone-01L.webp",
+    "productCount": 9
+  },
+  {
+    "id": "shorts",
+    "name": "DENIM SHORTS",
+    "slug": "shorts",
+    "description": "Celana pendek denim baggy 22 inci untuk kebebasan gerak maksimal.",
+    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-22-denim-shorts-desert-dirt-indigo-01-1024x1024.webp",
+    "productCount": 2
+  },
+  {
+    "id": "caps",
+    "name": "CAPS & HEADWEAR",
+    "slug": "caps",
+    "description": "Snapback, 5-panel camp hat, trucker mesh, dan beanie skateboard.",
+    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Picsart_26-10-28_20-32-33-2451.jpg",
+    "productCount": 6
+  },
+  {
+    "id": "shoes",
+    "name": "SKATE SHOES",
+    "slug": "shoes",
+    "description": "Sepatu skate performa tinggi dengan sol karet vulkanisir cengkeram kuat.",
+    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Sepatu-Running-Nb-Rebel-V5-Urgent-Red_White-Mens.jpg",
+    "productCount": 8
+  }
+]

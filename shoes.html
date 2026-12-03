@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Skate Shoes & Footwear — Seiza no Merch</title>
+  <meta name="description" content="Koleksi sepatu skateboard original dari seizanomerch.gt.tc/shoes/ dengan galeri Rollersnakes UK: Adidas Skateboarding ADV, New Balance Numeric, Vans, DC Shoes, dan Osiris D3.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff007f'/><text x='50%' y='68%' font-size='60' font-weight='900' fill='white' text-anchor='middle'>S</text></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              pink: '#ff1493',
+              hotpink: '#ff007f',
+              darkpink: '#d6006c',
+              dark: '#0f0f11',
+              charcoal: '#18181b',
+              accent: '#facc15'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Impact', 'Haettenschweiler', 'Arial Narrow Bold', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .font-urban { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.03em; }
+    .scale-hover:hover img { transform: scale(1.06); }
+  </style>
+</head>
+<body class="bg-[#fafafa] text-neutral-900 antialiased selection:bg-brand-hotpink selection:text-white flex flex-col min-h-screen">
+
+  <!-- Header Komponen Reusable (Menu utama rapi tanpa link Shoes di navbar) -->
+  <div id="seiza-header"></div>
+
+  <!-- Rollersnakes Skate Header Banner -->
+  <section class="bg-neutral-950 text-white py-12 sm:py-16 border-b border-neutral-800 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(#ff007f_1px,transparent_1px)] [background-size:24px_24px] opacity-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+      
+      <!-- Breadcrumbs -->
+      <nav class="flex items-center gap-2 text-xs text-neutral-400 mb-4">
+        <a href="index.html" class="hover:text-white transition-colors">Home</a>
+        <span>/</span>
+        <a href="categories.html" class="hover:text-white transition-colors">Kategori</a>
+        <span>/</span>
+        <span class="text-brand-hotpink font-bold">Skate Footwear</span>
+      </nav>
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="max-w-3xl space-y-3">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-1 bg-brand-hotpink text-white text-[10px] font-black uppercase tracking-wider rounded">
+              EST. 1985 SKATE HERITAGE
+            </span>
+            <span class="text-xs text-neutral-400 font-semibold">• Inspired by Rollersnakes UK</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-6xl font-black uppercase font-urban tracking-tight text-white leading-none">
+            SKATE FOOTWEAR & SHOES
+          </h1>
+
+          <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed max-w-2xl">
+            Kurasi sepatu skateboard performa tinggi resmi dari katalog <strong>seizanomerch.gt.tc/shoes/</strong>: <strong>Vans Skate Classics</strong>, <strong>adidas Skateboarding ADV</strong>, <strong>New Balance Numeric</strong>, <strong>DC Shoes</strong>, dan <strong>Osiris D3 2001</strong>. Didesain dengan material suede tebal, insole peredam impak, dan kompon karet anti aus di atas griptape.
+          </p>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="flex items-center gap-4 text-neutral-300 text-xs border-t lg:border-t-0 lg:border-l border-neutral-800 pt-4 lg:pt-0 lg:pl-6">
+          <div class="flex items-center gap-2">
+            <i data-lucide="shield-check" class="w-5 h-5 text-brand-hotpink"></i>
+            <div>
+              <span class="font-bold block text-white">100% Original</span>
+              <span class="text-[10px] text-neutral-400">Garansi Autentik</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <i data-lucide="truck" class="w-5 h-5 text-amber-400"></i>
+            <div>
+              <span class="font-bold block text-white">Free Delivery</span>
+              <span class="text-[10px] text-neutral-400">Seluruh Indonesia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-10 w-full space-y-16">
+
+    <!-- ============================================== -->
+    <!-- SECTION 1: KATALOG UTAMA (ROLLERSNAKES STYLE)  -->
+    <!-- ============================================== -->
+    <section id="shoes-catalog">
+      
+      <!-- Top Control Bar (Filter & Sort) -->
+      <div class="bg-white p-4 sm:p-5 rounded-2xl border border-neutral-200/80 shadow-sm mb-8 space-y-4">
+        
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <!-- Total Items Info -->
+          <div>
+            <h2 class="font-urban font-black text-xl uppercase tracking-tight text-neutral-900 flex items-center gap-2">
+              <span>KOLEKSI SEPATU SKATE</span>
+              <span id="shoes-count-badge" class="text-xs bg-neutral-900 text-white px-2 py-0.5 rounded-full font-bold">
+                8 Model
+              </span>
+            </h2>
+            <p class="text-xs text-neutral-500 mt-0.5">
+              Gunakan filter brand di bawah untuk mempersempit siluet sepatu skate pilihan Anda.
+            </p>
+          </div>
+
+          <!-- Sort Dropdown -->
+          <div class="flex items-center gap-3">
+            <label for="sort-select" class="text-xs font-bold uppercase tracking-wider text-neutral-600 whitespace-nowrap">
+              Urutkan:
+            </label>
+            <select id="sort-select" onchange="handleSortChange(this.value)" class="text-xs font-bold bg-neutral-100 hover:bg-neutral-200 border-none rounded-xl px-3 py-2 text-neutral-800 focus:outline-none focus:ring-2 focus:ring-brand-hotpink transition-all">
+              <option value="featured">Paling Populer (Featured)</option>
+              <option value="price-asc">Harga: Rendah ke Tinggi</option>
+              <option value="price-desc">Harga: Tinggi ke Rendah</option>
+              <option value="name-asc">Nama Model: A - Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Brand Filter Pills (Seiza no Merch /shoes/ Catalog) -->
+        <div class="pt-3 border-t border-neutral-100 flex flex-wrap items-center gap-2" id="brand-filters">
+          <button onclick="filterShoesByBrand('all', this)" class="brand-pill active px-4 py-2 rounded-xl text-xs font-bold bg-neutral-900 text-white transition-all shadow-sm">
+            Semua Sepatu (8)
+          </button>
+          <button onclick="filterShoesByBrand('Adidas', this)" class="brand-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Adidas Skateboarding (3)
+          </button>
+          <button onclick="filterShoesByBrand('New Balance', this)" class="brand-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            New Balance Numeric (2)
+          </button>
+          <button onclick="filterShoesByBrand('Vans', this)" class="brand-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Vans (1)
+          </button>
+          <button onclick="filterShoesByBrand('DC Shoes', this)" class="brand-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            DC Shoes (1)
+          </button>
+          <button onclick="filterShoesByBrand('Osiris', this)" class="brand-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Osiris (1)
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Responsive Product Grid (3 Kolom Desktop) -->
+      <div id="shoes-product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered dynamically from window.SEIZA_PRODUCTS -->
+      </div>
+
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 2: ROLLERSNAKES TECH BUYER'S GUIDE     -->
+    <!-- ============================================== -->
+    <section class="bg-white rounded-3xl p-6 sm:p-10 border border-neutral-200/80 shadow-sm space-y-10">
+      
+      <div class="max-w-3xl space-y-2">
+        <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink block">SKATEBOARD FOOTWEAR GUIDE</span>
+        <h2 class="text-2xl sm:text-3xl font-black uppercase font-urban text-neutral-900">
+          Panduan Teknologi Sepatu Skateboard (Rollersnakes Tech Standards)
+        </h2>
+        <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+          Memilih sepatu skateboard berbeda dengan sepatu kasual biasa. Di Rollersnakes, setiap model dievaluasi berdasarkan keseimbangan antara <em>boardfeel</em> (sensasi sentuhan dengan papan), perlindungan impak benturan tumit, dan daya tahan jahitan terhadap abrasi griptape.
+        </p>
+      </div>
+
+      <!-- Comparison: Vulcanised vs Cupsole -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+        
+        <!-- Vulc Card -->
+        <div class="p-6 rounded-2xl bg-neutral-50 border border-neutral-200/80 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-md bg-amber-400/20 text-amber-800 text-[10px] font-black uppercase tracking-wider">
+              MAKSIMAL BOARDFEEL
+            </span>
+            <span class="text-xs text-neutral-400 font-bold">Vans Skate Old Skool 36+ • NB 340</span>
+          </div>
+          <h3 class="font-urban font-black text-lg uppercase text-neutral-900">1. Konstruksi Sol Vulkanisir (Vulcanised)</h3>
+          <p class="text-xs text-neutral-600 leading-relaxed">
+            Sol direkatkan dan dipanaskan dengan foxing tape karet di sekeliling sepatu. Memberikan sensasi sentuhan langsung ke papan skate yang sangat presisi, lentur sejak hari pertama tanpa perlu waktu <em>break-in</em>, dan grip lengket di atas griptape. Paling cocok untuk trik teknikal flatground, ledge, dan manual pad.
+          </p>
+          <ul class="text-xs text-neutral-500 space-y-1 list-disc pl-4">
+            <li>Lentur & langsung nyaman tanpa masa kaku</li>
+            <li>Boardfeel optimal untuk kontrol flip trick</li>
+          </ul>
+        </div>
+
+        <!-- Cupsole Card -->
+        <div class="p-6 rounded-2xl bg-neutral-50 border border-neutral-200/80 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-700 text-[10px] font-black uppercase tracking-wider">
+              PROTEKSI BENTURAN MAKSIMAL
+            </span>
+            <span class="text-xs text-neutral-400 font-bold">Tom Knox 600 • DC Court Graffik • Osiris D3</span>
+          </div>
+          <h3 class="font-urban font-black text-lg uppercase text-neutral-900">2. Konstruksi Cupsole (Molded Rubber)</h3>
+          <p class="text-xs text-neutral-600 leading-relaxed">
+            Sol dicetak secara utuh seperti mangkuk (cup) yang membungkus kaki dengan bantalan midsole tebal di dalamnya. Sangat tangguh meredam benturan keras saat melompat dari gap tinggi, menuruni undakan tangga, dan melindungi tumit dari cedera <em>heel bruise</em>.
+          </p>
+          <ul class="text-xs text-neutral-500 space-y-1 list-disc pl-4">
+            <li>Dukungan struktur kokoh & peredam benturan tinggi</li>
+            <li>Daya tahan gesekan sol jauh lebih awet</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- 4 Pilar Teknologi Sepatu Skate Modern -->
+      <div class="pt-6 border-t border-neutral-100">
+        <h3 class="font-urban font-black text-base uppercase text-neutral-900 mb-5 flex items-center gap-2">
+          <i data-lucide="cpu" class="w-5 h-5 text-brand-hotpink"></i>
+          <span>Fitur Teknologi Unggulan Sepatu Skate di Seiza no Merch</span>
+        </h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          
+          <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+            <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+              01
+            </div>
+            <h4 class="font-bold text-xs uppercase text-neutral-900">PopCush™ & FuelCell</h4>
+            <p class="text-[11px] text-neutral-500 leading-relaxed">
+              Busa insole berteknologi energy return tinggi yang menyerap kejut tanpa membuat kaki cepat lelah.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+            <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+              02
+            </div>
+            <h4 class="font-bold text-xs uppercase text-neutral-900">DURACAP™ & Adituff</h4>
+            <p class="text-[11px] text-neutral-500 leading-relaxed">
+              Lapisan underlay karet fleksibel di balik suede toe-box agar sepatu tidak bolong saat trik ollie & kickflip berulang.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+            <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+              03
+            </div>
+            <h4 class="font-bold text-xs uppercase text-neutral-900">Pill Pattern™ & N-Durance</h4>
+            <p class="text-[11px] text-neutral-500 leading-relaxed">
+              Tapak karet anti slip DC Court Graffik dan kompon N-Durance NB Numeric yang tahan kikisan griptape.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+            <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+              04
+            </div>
+            <h4 class="font-bold text-xs uppercase text-neutral-900">Tongue Centering Straps</h4>
+            <p class="text-[11px] text-neutral-500 leading-relaxed">
+              Sayap elastis di sisi lidah sepatu yang mengunci posisi kaki agar tidak bergeser saat melakukan gerakan miring.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 3: VIDEO REVIEW & WEAR TEST (EMBED)    -->
+    <!-- ============================================== -->
+    <section class="bg-neutral-950 text-white rounded-3xl p-8 sm:p-12 border border-neutral-800 space-y-6">
+      <div class="max-w-2xl mx-auto text-center space-y-2">
+        <div class="inline-flex items-center gap-1.5 bg-red-600/20 text-red-400 text-xs font-bold px-3 py-1 rounded-full">
+          <i data-lucide="play-circle" class="w-4 h-4"></i>
+          <span>SKATE FOOTWEAR WEAR TEST</span>
+        </div>
+        <h3 class="text-2xl sm:text-3xl font-black uppercase font-urban">
+          Komparasi Siluet Retro: Adidas Samba vs Gazelle Indoor vs Handball Spezial
+        </h3>
+        <p class="text-xs sm:text-sm text-neutral-400 leading-relaxed">
+          Tonton ulasan mendalam perbandingan tiga siluet retro paling diminati di skena street culture untuk membantu Anda memilih kenyamanan dan profil gaya terbaik.
+        </p>
+      </div>
+
+      <!-- Iframe Video Embed -->
+      <div class="max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-2xl aspect-video bg-neutral-900 border border-neutral-800">
+        <iframe 
+          width="100%" 
+          height="100%" 
+          src="https://www.youtube.com/embed/JJ_ojK2irFE?feature=oembed" 
+          title="Adidas Samba vs Gazelle Indoor vs Handball Spezial" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Reusable Drawer, Floating Elements, dan Footer -->
+  <div id="seiza-cart-drawer"></div>
+  <div id="seiza-floating-actions"></div>
+  <div id="seiza-footer"></div>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/components.js"></script>
+
+  <script>
+    let currentBrand = 'all';
+    let currentSort = 'featured';
+
+    // Render daftar sepatu skate dengan filter & sorting dinamis
+    function renderShoesList() {
+      const container = document.getElementById('shoes-product-grid');
+      const countBadge = document.getElementById('shoes-count-badge');
+      if (!container) return;
+
+      const allProducts = (window.SEIZA_PRODUCTS && window.SEIZA_PRODUCTS.length > 0)
+        ? window.SEIZA_PRODUCTS
+        : [];
+
+      let shoes = allProducts.filter(p => p.category === 'shoes');
+
+      // Filter Brand
+      if (currentBrand !== 'all') {
+        shoes = shoes.filter(p => p.brand.toLowerCase().includes(currentBrand.toLowerCase()));
+      }
+
+      // Sort
+      if (currentSort === 'price-asc') {
+        shoes.sort((a, b) => a.price - b.price);
+      } else if (currentSort === 'price-desc') {
+        shoes.sort((a, b) => b.price - a.price);
+      } else if (currentSort === 'name-asc') {
+        shoes.sort((a, b) => a.name.localeCompare(b.name));
+      } else {
+        // Featured default: order as defined
+        shoes.sort((a, b) => a.id - b.id);
+      }
+
+      if (countBadge) {
+        countBadge.innerText = `${shoes.length} Model`;
+      }
+
+      if (shoes.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full py-16 text-center text-neutral-400 bg-white rounded-2xl border border-neutral-200">
+            <i data-lucide="package-open" class="w-12 h-12 mx-auto stroke-1 mb-2 text-neutral-300"></i>
+            <p class="font-bold text-neutral-700 text-sm">Tidak ada sepatu ditemukan untuk brand ini</p>
+            <button onclick="filterShoesByBrand('all')" class="mt-3 text-xs font-bold text-brand-hotpink hover:underline">
+              Tampilkan Semua Sepatu
+            </button>
+          </div>
+        `;
+      } else {
+        container.innerHTML = shoes.map(p => SeizaApp.renderProductCard(p)).join('');
+      }
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    // Filter pill button handler
+    function filterShoesByBrand(brand, btn) {
+      currentBrand = brand;
+      document.querySelectorAll('#brand-filters .brand-pill').forEach(el => {
+        el.classList.remove('active', 'bg-neutral-900', 'text-white', 'shadow-sm');
+        el.classList.add('bg-neutral-100', 'text-neutral-700');
+      });
+
+      if (btn) {
+        btn.classList.add('active', 'bg-neutral-900', 'text-white', 'shadow-sm');
+        btn.classList.remove('bg-neutral-100', 'text-neutral-700');
+      }
+
+      renderShoesList();
+    }
+
+    // Sort handler
+    function handleSortChange(sortVal) {
+      currentSort = sortVal;
+      renderShoesList();
+    }
+
+    // Inisialisasi saat DOM siap
+    document.addEventListener('DOMContentLoaded', () => {
+      renderShoesList();
+    });
+  </script>
+</body>
+</html>

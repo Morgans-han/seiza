@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Pants & Baggy Denim — Seiza no Merch</title>
+  <meta name="description" content="Koleksi celana baggy jeans 90s, cargo ripstop, carpenter jeans, chino stretch, dan denim shorts original dari Volcom, DC Shoes, Santa Cruz, dan Carhartt WIP di Seiza no Merch.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff007f'/><text x='50%' y='68%' font-size='60' font-weight='900' fill='white' text-anchor='middle'>S</text></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              pink: '#ff1493',
+              hotpink: '#ff007f',
+              darkpink: '#d6006c',
+              dark: '#0f0f11',
+              charcoal: '#18181b',
+              accent: '#facc15'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Impact', 'Haettenschweiler', 'Arial Narrow Bold', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .font-urban { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.03em; }
+    .scale-hover:hover img { transform: scale(1.06); }
+  </style>
+</head>
+<body class="bg-[#fafafa] text-neutral-900 antialiased selection:bg-brand-hotpink selection:text-white flex flex-col min-h-screen">
+
+  <!-- Header Komponen Reusable -->
+  <div id="seiza-header"></div>
+
+  <!-- Pants & Bottoms Hero Header Banner -->
+  <section class="bg-neutral-950 text-white py-12 sm:py-16 border-b border-neutral-800 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(#ff007f_1px,transparent_1px)] [background-size:24px_24px] opacity-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+
+      <!-- Breadcrumbs -->
+      <nav class="flex items-center gap-2 text-xs text-neutral-400 mb-4">
+        <a href="index.html" class="hover:text-white transition-colors">Home</a>
+        <span>/</span>
+        <a href="categories.html" class="hover:text-white transition-colors">Kategori</a>
+        <span>/</span>
+        <span class="text-brand-hotpink font-bold">Pants & Baggy Denim</span>
+      </nav>
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="max-w-3xl space-y-3">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-1 bg-brand-hotpink text-white text-[10px] font-black uppercase tracking-wider rounded">
+              HEAVYWEIGHT BOTTOMS
+            </span>
+            <span class="text-xs text-neutral-400 font-semibold">• Volcom, DC Shoes, Santa Cruz & Carhartt WIP</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-6xl font-black uppercase font-urban tracking-tight text-white leading-none">
+            PANTS & BAGGY DENIM
+          </h1>
+
+          <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed max-w-2xl">
+            Kurasi celana skate & workwear dari katalog resmi <strong>seizanomerch.gt.tc/pants/</strong>. Mulai dari baggy jeans 13.5 oz ikonik era 90-an, carpenter denim tahan abrasi, kargo Columbia Ripstop double-knee, hingga chino stretch REPREVE® dengan ruang gerak maksimal di atas papan.
+          </p>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="flex items-center gap-4 text-neutral-300 text-xs border-t lg:border-t-0 lg:border-l border-neutral-800 pt-4 lg:pt-0 lg:pl-6">
+          <div class="flex items-center gap-2">
+            <i data-lucide="shield-check" class="w-5 h-5 text-brand-hotpink"></i>
+            <div>
+              <span class="font-bold block text-white">100% Original</span>
+              <span class="text-[10px] text-neutral-400">Official Skate Brands</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <i data-lucide="scissors" class="w-5 h-5 text-amber-400"></i>
+            <div>
+              <span class="font-bold block text-white">13–13.5oz Heavy</span>
+              <span class="text-[10px] text-neutral-400">Rigid & Stretch Fit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-10 w-full space-y-16">
+
+    <!-- ============================================== -->
+    <!-- SECTION 1: KATALOG UTAMA PANTS                 -->
+    <!-- ============================================== -->
+    <section id="pants-catalog">
+
+      <!-- Top Control Bar (Filter & Sort) -->
+      <div class="bg-white p-4 sm:p-5 rounded-2xl border border-neutral-200/80 shadow-sm mb-8 space-y-4">
+
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <!-- Total Items Info -->
+          <div>
+            <h2 class="font-urban font-black text-xl uppercase tracking-tight text-neutral-900 flex items-center gap-2">
+              <span>KOLEKSI CELANA & DENIM</span>
+              <span id="pants-count-badge" class="text-xs bg-neutral-900 text-white px-2 py-0.5 rounded-full font-bold">
+                Memuat...
+              </span>
+            </h2>
+            <p class="text-xs text-neutral-500 mt-0.5">
+              Filter berdasarkan brand atau potongan celana (Baggy Jeans, Cargo, Chino, dan Denim Shorts).
+            </p>
+          </div>
+
+          <!-- Sort Dropdown -->
+          <div class="flex items-center gap-3">
+            <label for="sort-select" class="text-xs font-bold uppercase tracking-wider text-neutral-600 whitespace-nowrap">
+              Urutkan:
+            </label>
+            <select id="sort-select" onchange="handleSortChange(this.value)" class="text-xs font-bold bg-neutral-100 hover:bg-neutral-200 border-none rounded-xl px-3 py-2 text-neutral-800 focus:outline-none focus:ring-2 focus:ring-brand-hotpink transition-all">
+              <option value="featured">Paling Populer (Featured)</option>
+              <option value="price-asc">Harga: Rendah ke Tinggi</option>
+              <option value="price-desc">Harga: Tinggi ke Rendah</option>
+              <option value="name-asc">Nama Model: A - Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Filter Pills -->
+        <div class="pt-3 border-t border-neutral-100 flex flex-wrap items-center gap-2" id="pants-filters">
+          <button onclick="filterPants('all', this)" class="pants-pill active px-4 py-2 rounded-xl text-xs font-bold bg-neutral-900 text-white transition-all shadow-sm">
+            Semua Pants (9)
+          </button>
+          <button onclick="filterPants('Volcom', this)" class="pants-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Volcom (5)
+          </button>
+          <button onclick="filterPants('DC Shoes', this)" class="pants-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            DC Shoes (2)
+          </button>
+          <button onclick="filterPants('Santa Cruz', this)" class="pants-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Santa Cruz (1)
+          </button>
+          <button onclick="filterPants('Carhartt WIP', this)" class="pants-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Carhartt WIP (1)
+          </button>
+          <button onclick="filterPants('jeans', this)" class="pants-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Baggy & Loose Jeans
+          </button>
+          <button onclick="filterPants('cargo-chino', this)" class="pants-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Cargo & Chino
+          </button>
+          <button onclick="filterPants('shorts', this)" class="pants-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
+            Denim Shorts (2)
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Responsive Product Grid (3 Kolom Desktop) -->
+      <div id="pants-product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered dynamically from window.SEIZA_PRODUCTS -->
+      </div>
+
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 2: SKATE PANTS FIT & DENIM GUIDE       -->
+    <!-- ============================================== -->
+    <section class="bg-white rounded-3xl p-6 sm:p-10 border border-neutral-200/80 shadow-sm space-y-10">
+
+      <div class="max-w-3xl space-y-2">
+        <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink block">DENIM & WORKWEAR ANATOMY</span>
+        <h2 class="text-2xl sm:text-3xl font-black uppercase font-urban text-neutral-900">
+          Panduan Fit & Material Celana Skateboard Seiza no Merch
+        </h2>
+        <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+          Celana skate yang baik harus tahan terhadap gesekan aspal, paku keling griptape, serta memiliki ruang lingkar paha dan lutut yang lega agar tidak membatasi tekukan kaki saat melakukan ollie maupun kickflip.
+        </p>
+      </div>
+
+      <!-- Comparison Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+
+        <!-- Baggy / Loose Jeans -->
+        <div class="p-6 rounded-2xl bg-neutral-50 border border-neutral-200/80 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-md bg-pink-500/10 text-brand-hotpink text-[10px] font-black uppercase tracking-wider">
+              18.5" – 19" LEG OPENING
+            </span>
+            <span class="text-xs text-neutral-400 font-bold">Volcom Billow • DC Baggy • Santa Cruz Big</span>
+          </div>
+          <h3 class="font-urban font-black text-lg uppercase text-neutral-900">1. Baggy & Loose Fit Rigid Denim</h3>
+          <p class="text-xs text-neutral-600 leading-relaxed">
+            Mengusung siluet celana skate ikonik era tahun 90-an dengan ruang ekstra lapang di bagian paha, pinggul, dan lutut. Bukaan kaki lebar 18,5 hingga 19 inci jatuh rapi menutupi lidah sepatu skate chunky tanpa menyentuh roda papan.
+          </p>
+          <ul class="text-xs text-neutral-500 space-y-1 list-disc pl-4">
+            <li>Material denim tebal 13 oz – 13.5 oz tahan koyak</li>
+            <li>Paku keling metal dan jahitan ganda di titik rawan gesekan</li>
+          </ul>
+        </div>
+
+        <!-- Chino & Ripstop Cargo -->
+        <div class="p-6 rounded-2xl bg-neutral-50 border border-neutral-200/80 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-md bg-amber-400/20 text-amber-800 text-[10px] font-black uppercase tracking-wider">
+              FLEXIBILITY & UTILITY
+            </span>
+            <span class="text-xs text-neutral-400 font-bold">Volcom Frickin • Carhartt WIP Cargo</span>
+          </div>
+          <h3 class="font-urban font-black text-lg uppercase text-neutral-900">2. Stretch Chino & Columbia Ripstop Cargo</h3>
+          <p class="text-xs text-neutral-600 leading-relaxed">
+            Kombinasi serat katun dan elastane / poliester daur ulang REPREVE® memberi kelenturan alami sepanjang hari, sementara kain ripstop tenunan silang Carhartt WIP mencegah sobekan kecil melebar saat terjatuh di beton kasar.
+          </p>
+          <ul class="text-xs text-neutral-500 space-y-1 list-disc pl-4">
+            <li>Double-layer knees dan multi-saku fungsional berkancing snap</li>
+            <li>Opsi Elastic Waist (EW) nyaman tanpa perlu mengencangkan ikat pinggang</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- 4 Pilar Teknologi Material -->
+      <div class="pt-6 border-t border-neutral-100">
+        <h3 class="font-urban font-black text-base uppercase text-neutral-900 mb-5 flex items-center gap-2">
+          <i data-lucide="layers" class="w-5 h-5 text-brand-hotpink"></i>
+          <span>Standar Bahan & Jahitan Celana di Seiza no Merch</span>
+        </h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+          <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+            <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+              01
+            </div>
+            <h4 class="font-bold text-xs uppercase text-neutral-900">13.5oz Rigid Denim</h4>
+            <p class="text-[11px] text-neutral-500 leading-relaxed">
+              Kerapatan serat benang tinggi yang kaku di awal lalu membentuk lekuk nyaman mengikuti gerakan pemakai.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+            <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+              02
+            </div>
+            <h4 class="font-bold text-xs uppercase text-neutral-900">REPREVE® Stretch</h4>
+            <p class="text-[11px] text-neutral-500 leading-relaxed">
+              Serat daur ulang ramah lingkungan yang memadukan ketahanan kerja keras dengan elastisitas nyaman.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+            <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+              03
+            </div>
+            <h4 class="font-bold text-xs uppercase text-neutral-900">Columbia Ripstop</h4>
+            <p class="text-[11px] text-neutral-500 leading-relaxed">
+              Pola rajutan kotak pengunci benang berdaya tahan militer khas Carhartt WIP yang anti merembet saat tergores.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-neutral-50 border border-neutral-100 space-y-1.5">
+            <div class="w-8 h-8 rounded-lg bg-pink-100 text-brand-hotpink flex items-center justify-center font-black text-xs">
+              04
+            </div>
+            <h4 class="font-bold text-xs uppercase text-neutral-900">Dropped Crotch & EW</h4>
+            <p class="text-[11px] text-neutral-500 leading-relaxed">
+              Konstruksi rise panjang dan pinggang elastis memberi kebebasan penuh saat berjongkok dalam sebelum melompat.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 3: EDITORIAL CARE GUIDE                -->
+    <!-- ============================================== -->
+    <section class="bg-neutral-950 text-white rounded-3xl p-8 sm:p-12 border border-neutral-800 space-y-6">
+      <div class="max-w-2xl mx-auto text-center space-y-2">
+        <div class="inline-flex items-center gap-1.5 bg-brand-hotpink/20 text-brand-hotpink text-xs font-bold px-3 py-1 rounded-full">
+          <i data-lucide="sparkles" class="w-4 h-4"></i>
+          <span>DENIM & BOTTOM CARE</span>
+        </div>
+        <h3 class="text-2xl sm:text-3xl font-black uppercase font-urban">
+          Tips Merawat Celana Baggy Jeans, Chino & Ripstop
+        </h3>
+        <p class="text-xs sm:text-sm text-neutral-400 leading-relaxed">
+          Rawat karakter wash dan kekuatan jahitan celana Anda agar warna serta bentuk siluetnya bertahan bertahun-tahun.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto text-xs">
+        <div class="p-5 rounded-2xl bg-neutral-900/80 border border-neutral-800 space-y-2">
+          <span class="text-brand-hotpink font-black text-sm">01. Balik Sisi Dalam</span>
+          <p class="text-neutral-400 leading-relaxed">
+            Selalu balik sisi dalam ke luar (inside-out) sebelum mencuci denim dark indigo, black wash, maupun ripstop untuk mencegah pudar berlebih.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900/80 border border-neutral-800 space-y-2">
+          <span class="text-brand-hotpink font-black text-sm">02. Hindari Air Panas</span>
+          <p class="text-neutral-400 leading-relaxed">
+            Cuci dengan air dingin di bawah 30°C agar serat katun elastane pada chino dan carpenter jeans tidak menyusut atau melonggar.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-neutral-900/80 border border-neutral-800 space-y-2">
+          <span class="text-brand-hotpink font-black text-sm">03. Jemur di Tempat Teduh</span>
+          <p class="text-neutral-400 leading-relaxed">
+            Keringkan secara alami dengan digantung terbalik di area teduh berangin dan hindari penggunaan mesin pengering bersuhu tinggi.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Reusable Drawer, Floating Elements, dan Footer -->
+  <div id="seiza-cart-drawer"></div>
+  <div id="seiza-floating-actions"></div>
+  <div id="seiza-footer"></div>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/components.js"></script>
+
+  <script>
+    let currentFilter = 'all';
+    let currentSort = 'featured';
+
+    // Render daftar celana & bottoms dengan filter & sorting dinamis
+    function renderPantsList() {
+      const container = document.getElementById('pants-product-grid');
+      const countBadge = document.getElementById('pants-count-badge');
+      if (!container) return;
+
+      const allProducts = (window.SEIZA_PRODUCTS && window.SEIZA_PRODUCTS.length > 0)
+        ? window.SEIZA_PRODUCTS
+        : [];
+
+      let items = [];
+
+      if (currentFilter === 'shorts') {
+        items = allProducts.filter(p => p.category === 'shorts');
+      } else {
+        items = allProducts.filter(p => p.category === 'pants');
+
+        if (currentFilter === 'jeans') {
+          items = items.filter(p =>
+            p.name.toLowerCase().includes('jeans') ||
+            p.slug.toLowerCase().includes('jeans')
+          );
+        } else if (currentFilter === 'cargo-chino') {
+          items = items.filter(p =>
+            p.name.toLowerCase().includes('cargo') ||
+            p.name.toLowerCase().includes('chino')
+          );
+        } else if (currentFilter !== 'all') {
+          const query = currentFilter.toLowerCase();
+          items = items.filter(p => p.brand.toLowerCase().includes(query));
+        }
+      }
+
+      // Sort
+      if (currentSort === 'price-asc') {
+        items.sort((a, b) => a.price - b.price);
+      } else if (currentSort === 'price-desc') {
+        items.sort((a, b) => b.price - a.price);
+      } else if (currentSort === 'name-asc') {
+        items.sort((a, b) => a.name.localeCompare(b.name));
+      } else {
+        items.sort((a, b) => a.id - b.id);
+      }
+
+      if (countBadge) {
+        countBadge.innerText = `${items.length} Model`;
+      }
+
+      if (items.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full py-16 text-center text-neutral-400 bg-white rounded-2xl border border-neutral-200">
+            <i data-lucide="package-open" class="w-12 h-12 mx-auto stroke-1 mb-2 text-neutral-300"></i>
+            <p class="font-bold text-neutral-700 text-sm">Tidak ada produk celana ditemukan untuk filter ini</p>
+            <button onclick="filterPants('all')" class="mt-3 text-xs font-bold text-brand-hotpink hover:underline">
+              Tampilkan Semua Pants
+            </button>
+          </div>
+        `;
+      } else {
+        container.innerHTML = items.map(p => SeizaApp.renderProductCard(p)).join('');
+      }
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    // Filter pill button handler
+    function filterPants(filterVal, btn) {
+      currentFilter = filterVal;
+      document.querySelectorAll('#pants-filters .pants-pill').forEach(el => {
+        el.classList.remove('active', 'bg-neutral-900', 'text-white', 'shadow-sm');
+        el.classList.add('bg-neutral-100', 'text-neutral-700');
+      });
+
+      if (btn) {
+        btn.classList.add('active', 'bg-neutral-900', 'text-white', 'shadow-sm');
+        btn.classList.remove('bg-neutral-100', 'text-neutral-700');
+      }
+
+      renderPantsList();
+    }
+
+    // Sort handler
+    function handleSortChange(sortVal) {
+      currentSort = sortVal;
+      renderPantsList();
+    }
+
+    // Inisialisasi saat DOM siap
+    document.addEventListener('DOMContentLoaded', () => {
+      renderPantsList();
+    });
+  </script>
+</body>
+</html>

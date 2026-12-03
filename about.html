@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — Seiza no Merch | Wear Your CHAOS</title>
+  <meta name="description" content="Cerita di balik Seiza no Merch: manifesto streetwear independen, kultur skateboard, dan dedikasi terhadap apparel tahan banting dari Surakarta.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff007f'/><text x='50%' y='68%' font-size='60' font-weight='900' fill='white' text-anchor='middle'>S</text></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              pink: '#ff1493',
+              hotpink: '#ff007f',
+              darkpink: '#d6006c',
+              dark: '#0f0f11',
+              charcoal: '#18181b',
+              accent: '#facc15'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Impact', 'Haettenschweiler', 'Arial Narrow Bold', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .font-urban { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.03em; }
+  </style>
+</head>
+<body class="bg-[#fafafa] text-neutral-900 antialiased selection:bg-brand-hotpink selection:text-white flex flex-col min-h-screen">
+
+  <!-- Header Komponen Reusable -->
+  <div id="seiza-header"></div>
+
+  <!-- Breadcrumbs & Hero Banner -->
+  <section class="bg-neutral-950 text-white py-14 border-b border-neutral-800 relative overflow-hidden">
+    <div class="absolute -right-20 -bottom-20 w-96 h-96 bg-brand-hotpink/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+      <nav class="flex items-center gap-2 text-xs text-neutral-400 mb-3">
+        <a href="index.html" class="hover:text-white transition-colors">Home</a>
+        <span>/</span>
+        <span class="text-brand-hotpink font-semibold">About Us</span>
+      </nav>
+      <div class="max-w-3xl space-y-3">
+        <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink block">MANIFESTO & IDENTITAS</span>
+        <h1 class="text-3xl sm:text-6xl font-black uppercase font-urban tracking-tight leading-none">
+          WEAR YOUR <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-hotpink via-pink-400 to-amber-300">CHAOS</span>
+        </h1>
+        <p class="text-neutral-400 text-sm sm:text-base leading-relaxed pt-2">
+          Seiza no Merch lahir dari pertemuan antara kultur skateboard jalanan, seni grafiti independen, dan kebutuhan akan pakaian berkekuatan tempur yang berani menabrak norma berpakaian biasa.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main About Content -->
+  <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-12 w-full space-y-16">
+    
+    <!-- Section 1: Cerita Brand & Filosofi -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6 relative">
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-neutral-200/80 bg-neutral-900 aspect-[4/3]">
+          <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Picsart_26-10-28_20-15-03-3741-1024x683.jpg" 
+               alt="Seiza no Merch Street Culture" 
+               class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/80 via-transparent to-transparent"></div>
+          <div class="absolute bottom-6 left-6 right-6 text-white">
+            <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink block">STUDIO SURAKARTA</span>
+            <span class="text-base font-bold">Lahir di Aspal Banjarsari, Solo</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 space-y-5">
+        <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink block">THE STORY</span>
+        <h2 class="text-3xl sm:text-4xl font-black uppercase font-urban tracking-tight text-neutral-900 leading-tight">
+          Bukan Sekadar Pakaian. Ini Pernyataan Sikap.
+        </h2>
+        <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+          Berawal dari inisiatif mandiri mahasiswa di kawasan Banjarsari, Surakarta (area Universitas Sahid Surakarta), <strong>Seiza no Merch</strong> didirikan sebagai respons terhadap pakaian streetwear komersial yang semakin kehilangan esensi aslinya.
+        </p>
+        <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+          Bagi kami, skateboard dan streetwear bukan sekadar estetika fesyen yang rapi di layar ponsel; melainkan aspal kasar, debu griptape, keringat sesi malam, dan kebebasan berekspresi tanpa kompromi. Setiap jahitan, potongan baggy, dan pemilihan material tebal ditujukan agar tahan diajak meluncur di segala medan.
+        </p>
+        <div class="pt-2 flex items-center gap-6">
+          <div>
+            <span class="block text-3xl font-black font-urban text-neutral-900">100%</span>
+            <span class="text-xs text-neutral-500 font-medium">Original Skate Apparel</span>
+          </div>
+          <div class="w-px h-10 bg-neutral-200"></div>
+          <div>
+            <span class="block text-3xl font-black font-urban text-brand-hotpink">SOLO</span>
+            <span class="text-xs text-neutral-500 font-medium">Banjarsari, Jawa Tengah</span>
+          </div>
+          <div class="w-px h-10 bg-neutral-200"></div>
+          <div>
+            <span class="block text-3xl font-black font-urban text-green-600">FREE</span>
+            <span class="text-xs text-neutral-500 font-medium">Ongkir Se-Indonesia</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 4 Pilar Nilai Brand -->
+    <section class="bg-white rounded-3xl p-8 sm:p-12 border border-neutral-200/80 shadow-sm space-y-8">
+      <div class="text-center max-w-xl mx-auto space-y-2">
+        <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink">OUR VALUES</span>
+        <h3 class="text-3xl font-black uppercase font-urban">4 PILAR SEIZA NO MERCH</h3>
+        <p class="text-xs text-neutral-500">Prinsip teguh yang melandasi setiap kurasi produk yang kami bawa ke komunitas.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl bg-neutral-50 border border-neutral-100 space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-brand-hotpink/10 text-brand-hotpink flex items-center justify-center font-bold">
+            <i data-lucide="zap" class="w-6 h-6"></i>
+          </div>
+          <h4 class="font-urban font-black text-base uppercase text-neutral-900">Autentik & Tanpa Batas</h4>
+          <p class="text-xs text-neutral-500 leading-relaxed">
+            Menolak estetika generik. Kami menyajikan grafis berani bertema grafiti monster pink yang melambangkan kekacauan kreatif anak muda.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-neutral-50 border border-neutral-100 space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-600 flex items-center justify-center font-bold">
+            <i data-lucide="shield" class="w-6 h-6"></i>
+          </div>
+          <h4 class="font-urban font-black text-base uppercase text-neutral-900">Kekuatan Tempur</h4>
+          <p class="text-xs text-neutral-500 leading-relaxed">
+            Denim tebal 13oz, kain fleece heavyweight 330gsm, dan ripstop tahan robek yang dirancang khusus untuk mobilitas tinggi pemain skateboard.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-neutral-50 border border-neutral-100 space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-600 flex items-center justify-center font-bold">
+            <i data-lucide="users" class="w-6 h-6"></i>
+          </div>
+          <h4 class="font-urban font-black text-base uppercase text-neutral-900">Didukung Komunitas</h4>
+          <p class="text-xs text-neutral-500 leading-relaxed">
+            Kami tumbuh bersama skater lokal, seniman visual, musisi hip-hop bawah tanah, dan kreator independen di kota Surakarta dan sekitarnya.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-neutral-50 border border-neutral-100 space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-green-500/10 text-green-600 flex items-center justify-center font-bold">
+            <i data-lucide="check-circle" class="w-6 h-6"></i>
+          </div>
+          <h4 class="font-urban font-black text-base uppercase text-neutral-900">Kepuasan Pelanggan</h4>
+          <p class="text-xs text-neutral-500 leading-relaxed">
+            Layanan order langsung via WhatsApp yang ramah, gratis ongkos kirim seluruh Indonesia, serta jaminan tukar ukuran selama 30 hari.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Brand Partners / Kurasi Resmi -->
+    <section class="bg-neutral-950 text-white rounded-3xl p-8 sm:p-12 border border-neutral-800 space-y-8">
+      <div class="text-center max-w-xl mx-auto space-y-2">
+        <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink">OFFICIAL CURATION</span>
+        <h3 class="text-3xl font-black uppercase font-urban">BRAND YANG KAMI KURASI</h3>
+        <p class="text-xs text-neutral-400">
+          Selain merchandise orisinal Seiza, kami mengkurasi produk-produk pilihan dari pelopor streetwear & skatewear dunia:
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
+        <div class="p-6 rounded-2xl bg-neutral-900 border border-neutral-800 flex flex-col items-center justify-center">
+          <span class="font-urban font-black text-2xl uppercase tracking-tighter">VOLCOM</span>
+          <span class="text-[10px] text-neutral-400 uppercase tracking-widest mt-1">True To This</span>
+        </div>
+        <div class="p-6 rounded-2xl bg-neutral-900 border border-neutral-800 flex flex-col items-center justify-center">
+          <span class="font-urban font-black text-2xl uppercase tracking-tighter text-blue-400">QUIKSILVER</span>
+          <span class="text-[10px] text-neutral-400 uppercase tracking-widest mt-1">Boardriders Heritage</span>
+        </div>
+        <div class="p-6 rounded-2xl bg-neutral-900 border border-neutral-800 flex flex-col items-center justify-center">
+          <span class="font-urban font-black text-2xl uppercase tracking-tighter text-red-500">VANS</span>
+          <span class="text-[10px] text-neutral-400 uppercase tracking-widest mt-1">Off The Wall</span>
+        </div>
+        <div class="p-6 rounded-2xl bg-neutral-900 border border-neutral-800 flex flex-col items-center justify-center">
+          <span class="font-urban font-black text-2xl uppercase tracking-tighter text-brand-hotpink">SEIZA ORIGINALS</span>
+          <span class="text-[10px] text-neutral-400 uppercase tracking-widest mt-1">Wear Your Chaos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: CTA Belanja -->
+    <section class="text-center py-6 space-y-4">
+      <h3 class="text-2xl sm:text-3xl font-black uppercase font-urban">Siap Menemukan Karakter FASION Anda?</h3>
+      <p class="text-xs text-neutral-500 max-w-md mx-auto">
+        Kunjungi etalase katalog lengkap kami atau konsultasikan fitting pakaian Anda langsung dengan Admin.
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+        <a href="shop.html" class="px-8 py-3.5 bg-neutral-900 hover:bg-brand-hotpink text-white font-black text-xs uppercase tracking-wider rounded-full shadow-lg transition-all hover:scale-105">
+          Jelajahi Katalog Toko
+        </a>
+        <a href="contact.html" class="px-8 py-3.5 bg-white border border-neutral-300 hover:border-neutral-900 text-neutral-800 font-bold text-xs uppercase tracking-wider rounded-full transition-colors">
+          Hubungi Studio Kami
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Reusable Footer & Drawer & Floating Elements -->
+  <div id="seiza-cart-drawer"></div>
+  <div id="seiza-floating-actions"></div>
+  <div id="seiza-footer"></div>
+
+  <!-- Scripts -->
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/components.js"></script>
+</body>
+</html>

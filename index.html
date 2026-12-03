@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seiza no Merch — Wear Your CHAOS | Skate & Urban Streetwear</title>
+  <meta name="description" content="Koleksi apparel dan merchandise independen bergaya streetwear dan skate culture. Stay Different. Stay Original.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff007f'/><text x='50%' y='68%' font-size='60' font-weight='900' fill='white' text-anchor='middle'>S</text></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              pink: '#ff1493',
+              hotpink: '#ff007f',
+              darkpink: '#d6006c',
+              dark: '#0f0f11',
+              charcoal: '#18181b',
+              accent: '#facc15'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Impact', 'Haettenschweiler', 'Arial Narrow Bold', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Styles -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap');
+    
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    
+    .font-urban {
+      font-family: 'Space Grotesk', sans-serif;
+      letter-spacing: -0.03em;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f0f11;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #333;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #ff007f;
+    }
+  </style>
+</head>
+<body class="bg-[#fafafa] text-neutral-900 antialiased selection:bg-brand-hotpink selection:text-white">
+
+  <!-- ======================================================== -->
+  <!-- 1. TOP ANNOUNCEMENT BAR                                  -->
+  <!-- ======================================================== -->
+  <header class="sticky top-0 z-50 bg-white border-b border-neutral-100 shadow-sm">
+    <div class="bg-neutral-950 text-white text-xs py-2 px-4 transition-all">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+        <!-- Lokasi & Promo Diskon -->
+        <div class="flex items-center gap-3">
+          <span class="flex items-center gap-1 text-neutral-400 font-medium">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-hotpink"></i>
+            Banjarsari, Surakarta
+          </span>
+          <span class="text-neutral-600 hidden sm:inline">•</span>
+          <a href="#popular-products" class="inline-flex items-center gap-1.5 hover:text-brand-pink transition-colors group">
+            <span class="bg-brand-hotpink text-white text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded">Promo</span>
+            <span class="font-semibold text-neutral-200 group-hover:underline">Flash Sale! Get 25% OFF – Limited Time Only!</span>
+          </a>
+        </div>
+
+        <!-- Social Media Icons -->
+        <div class="flex items-center gap-3 text-neutral-400">
+          <a href="https://www.instagram.com/seizanm" target="_blank" rel="noopener noreferrer" title="Instagram @seizanm" class="hover:text-brand-hotpink transition-colors">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+          </a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" title="TikTok" class="hover:text-white transition-colors">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1z"/></svg>
+          </a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" title="YouTube" class="hover:text-red-500 transition-colors">
+            <i data-lucide="youtube" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======================================================== -->
+    <!-- 2. MAIN NAVBAR & HEADER UTILITIES                        -->
+    <!-- ======================================================== -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5">
+      <div class="flex items-center justify-between gap-4">
+        
+        <!-- Logo Brand -->
+        <a href="index.html" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-hotpink to-pink-500 flex items-center justify-center shadow-md shadow-pink-500/20 group-hover:scale-105 transition-transform overflow-hidden">
+            <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Picsart_26-10-28_20-25-47-2911-scaled.jpg" 
+                 alt="Logo Seiza no Merch" 
+                 class="w-full h-full object-cover"
+                 onerror="this.onerror=null; this.parentElement.innerHTML='<span class=\'text-white font-black text-xl\'>S</span>';">
+          </div>
+          <div>
+            <span class="text-xl font-black tracking-tighter uppercase font-urban block leading-none">
+              SEIZA <span class="text-brand-hotpink">NO MERCH</span>
+            </span>
+            <span class="text-[10px] tracking-widest text-neutral-400 uppercase font-semibold block mt-0.5">Streetwear & Skate</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Menu (1 Menu = 1 Halaman) -->
+        <nav class="hidden md:flex items-center gap-5 lg:gap-7 text-sm font-semibold tracking-wide">
+          <a href="index.html" class="whitespace-nowrap text-brand-hotpink font-bold transition-colors">HOME</a>
+          <a href="shop.html" class="whitespace-nowrap text-neutral-700 hover:text-brand-hotpink transition-colors">SHOP / KATALOG</a>
+          <a href="categories.html" class="whitespace-nowrap text-neutral-700 hover:text-brand-hotpink transition-colors">KATEGORI</a>
+          <a href="blog.html" class="whitespace-nowrap text-neutral-700 hover:text-brand-hotpink transition-colors">EDITORIAL / NEWS</a>
+          <a href="about.html" class="whitespace-nowrap text-neutral-700 hover:text-brand-hotpink transition-colors">ABOUT US</a>
+          <a href="contact.html" class="whitespace-nowrap text-neutral-700 hover:text-brand-hotpink transition-colors">KONTAK</a>
+        </nav>
+
+        <!-- Search Bar & Actions -->
+        <div class="flex items-center gap-2.5">
+          <!-- Search Input -->
+          <div class="relative hidden lg:block w-64">
+            <input type="text" 
+                   id="search-input" 
+                   placeholder="Cari jacket, jeans, caps..." 
+                   class="w-full pl-9 pr-4 py-2 bg-neutral-100 hover:bg-neutral-200/70 focus:bg-white text-xs font-medium rounded-full border border-transparent focus:border-brand-hotpink focus:outline-none transition-all">
+            <i data-lucide="search" class="w-4 h-4 text-neutral-400 absolute left-3 top-2.5"></i>
+          </div>
+
+          <!-- Wishlist Button -->
+          <button id="btn-wishlist" class="p-2 rounded-full hover:bg-neutral-100 text-neutral-700 hover:text-brand-hotpink transition-colors relative" title="Wishlist">
+            <i data-lucide="heart" class="w-5 h-5"></i>
+            <span id="wishlist-badge" class="absolute -top-1 -right-1 bg-neutral-900 text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">0</span>
+          </button>
+
+          <!-- Shopping Cart Button (Trigger Drawer) -->
+          <button id="btn-cart" class="p-2 rounded-full hover:bg-neutral-100 text-neutral-700 hover:text-brand-hotpink transition-colors relative" title="Keranjang Belanja">
+            <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+            <span id="cart-badge" class="absolute -top-1 -right-1 bg-brand-hotpink text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center animate-pulse">0</span>
+          </button>
+
+          <!-- CTA Belanja -->
+          <a href="shop.html" 
+             class="hidden sm:inline-flex items-center gap-1.5 bg-neutral-950 hover:bg-brand-hotpink text-white text-xs font-bold px-4 py-2 rounded-full shadow-sm transition-all hover:scale-105">
+            <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+            <span>Buka Katalog</span>
+          </a>
+
+          <!-- Mobile Hamburger Menu Button -->
+          <button id="btn-mobile-menu" class="md:hidden p-2 rounded-lg text-neutral-700 hover:bg-neutral-100" aria-label="Toggle Menu">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden md:hidden pt-4 pb-2 border-t border-neutral-100 mt-3 space-y-2">
+        <div class="px-2 pb-2">
+          <input type="text" 
+                 id="mobile-search-input" 
+                 placeholder="Cari produk streetwear..." 
+                 class="w-full px-4 py-2 bg-neutral-100 text-xs rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-hotpink">
+        </div>
+        <a href="index.html" class="block px-3 py-2 text-sm font-bold text-brand-hotpink bg-pink-50 rounded-md">HOME</a>
+        <a href="shop.html" class="block px-3 py-2 text-sm font-semibold text-neutral-700 hover:bg-neutral-50 rounded-md">SHOP / KATALOG</a>
+        <a href="categories.html" class="block px-3 py-2 text-sm font-semibold text-neutral-700 hover:bg-neutral-50 rounded-md">KATEGORI</a>
+        <a href="blog.html" class="block px-3 py-2 text-sm font-semibold text-neutral-700 hover:bg-neutral-50 rounded-md">EDITORIAL / NEWS</a>
+        <a href="about.html" class="block px-3 py-2 text-sm font-semibold text-neutral-700 hover:bg-neutral-50 rounded-md">ABOUT US</a>
+        <a href="contact.html" class="block px-3 py-2 text-sm font-semibold text-neutral-700 hover:bg-neutral-50 rounded-md">KONTAK</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================== -->
+  <!-- 3. HERO BANNER SLIDER CAROUSEL                           -->
+  <!-- ======================================================== -->
+  <section class="relative bg-neutral-950 overflow-hidden text-white">
+    <div id="hero-carousel" class="relative w-full h-[520px] md:h-[620px] lg:h-[700px]">
+      
+      <!-- Slide 1 -->
+      <div class="carousel-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-100 z-10">
+        <div class="absolute inset-0 bg-cover bg-center" 
+             style="background-image: url('https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Picsart_26-10-28_20-15-03-3741-1024x683.jpg');">
+        </div>
+        <!-- Gradient Overlay untuk Keterbacaan Teks Maksimal -->
+        <div class="absolute inset-0 bg-gradient-to-r from-neutral-950/90 via-neutral-950/60 to-transparent"></div>
+        <div class="relative max-w-7xl mx-auto h-full px-6 flex items-center">
+          <div class="max-w-xl space-y-4">
+            <span class="inline-block bg-brand-hotpink text-white text-xs font-extrabold uppercase tracking-widest px-3 py-1 rounded-sm">
+              NEW DROP 2026
+            </span>
+            <h1 class="text-5xl md:text-7xl font-black uppercase font-urban leading-none tracking-tight">
+              WEAR YOUR <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-hotpink via-pink-400 to-amber-300">CHAOS</span>
+            </h1>
+            <p class="text-neutral-300 text-sm md:text-base leading-relaxed">
+              Authentic Skate & Urban Streetwear Crafted for the Streets. More than just clothing, it’s your fearless identity.
+            </p>
+            <div class="pt-2 flex flex-wrap gap-4">
+              <a href="#popular-products" class="inline-flex items-center gap-2 bg-brand-hotpink hover:bg-brand-darkpink text-white font-bold text-sm px-7 py-3.5 rounded-full shadow-lg shadow-pink-600/30 transition-all hover:scale-105">
+                <span>Shop Collections</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+              <a href="#categories" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold text-sm px-6 py-3.5 rounded-full border border-white/20 transition-all">
+                <span>Explore Kategori</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0">
+        <div class="absolute inset-0 bg-cover bg-center" 
+             style="background-image: url('https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Picsart_26-10-28_20-15-03-3741.jpg');">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-neutral-950/90 via-neutral-950/60 to-transparent"></div>
+        <div class="relative max-w-7xl mx-auto h-full px-6 flex items-center">
+          <div class="max-w-xl space-y-4">
+            <span class="inline-block bg-amber-400 text-black text-xs font-black uppercase tracking-widest px-3 py-1 rounded-sm">
+              NEVER STOP ROLLING
+            </span>
+            <h1 class="text-5xl md:text-7xl font-black uppercase font-urban leading-none tracking-tight">
+              SHOP THE <br><span class="text-brand-hotpink">HOTTEST</span> STYLES!
+            </h1>
+            <p class="text-neutral-300 text-sm md:text-base leading-relaxed">
+              T-shirt grafiti neon, baggy denim, dan oversized outerwear yang siap menemani setiap sesi skateboarding.
+            </p>
+            <div class="pt-2">
+              <a href="#popular-products" class="inline-flex items-center gap-2 bg-white text-neutral-950 hover:bg-brand-hotpink hover:text-white font-bold text-sm px-7 py-3.5 rounded-full shadow-xl transition-all">
+                <span>Lihat Produk Terbaru</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0">
+        <div class="absolute inset-0 bg-cover bg-center" 
+             style="background-image: url('https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Picsart_26-10-28_20-15-03-3741-1024x683.jpg');">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-neutral-950/90 via-neutral-950/60 to-transparent"></div>
+        <div class="relative max-w-7xl mx-auto h-full px-6 flex items-center">
+          <div class="max-w-xl space-y-4">
+            <span class="inline-block bg-white text-black text-xs font-extrabold uppercase tracking-widest px-3 py-1 rounded-sm">
+              ORIGINAL IDENTITY
+            </span>
+            <h1 class="text-5xl md:text-7xl font-black uppercase font-urban leading-none tracking-tight">
+              WEAR YOUR <br><span class="text-amber-400">CONFIDENCE</span>
+            </h1>
+            <p class="text-neutral-300 text-sm md:text-base leading-relaxed">
+              STAY DIFFERENT. STAY ORIGINAL. Temukan fitting paling pas yang memberi ruang gerak bebas di jalanan.
+            </p>
+            <div class="pt-2">
+              <a href="#popular-products" class="inline-flex items-center gap-2 bg-brand-hotpink hover:bg-brand-darkpink text-white font-bold text-sm px-7 py-3.5 rounded-full shadow-lg shadow-pink-600/30 transition-all">
+                <span>Jelajahi Sekarang</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Arrows -->
+      <button id="slider-prev" class="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-black/40 hover:bg-brand-hotpink text-white backdrop-blur-md flex items-center justify-center border border-white/10 transition-colors" aria-label="Slide Sebelumnya">
+        <i data-lucide="chevron-left" class="w-6 h-6"></i>
+      </button>
+      <button id="slider-next" class="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-black/40 hover:bg-brand-hotpink text-white backdrop-blur-md flex items-center justify-center border border-white/10 transition-colors" aria-label="Slide Berikutnya">
+        <i data-lucide="chevron-right" class="w-6 h-6"></i>
+      </button>
+
+      <!-- Slider Indicators / Dots -->
+      <div class="absolute bottom-6 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2.5">
+        <button class="slider-dot w-8 h-2 rounded-full bg-brand-hotpink transition-all" data-index="0" aria-label="Slide 1"></button>
+        <button class="slider-dot w-2.5 h-2 rounded-full bg-white/40 hover:bg-white transition-all" data-index="1" aria-label="Slide 2"></button>
+        <button class="slider-dot w-2.5 h-2 rounded-full bg-white/40 hover:bg-white transition-all" data-index="2" aria-label="Slide 3"></button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 4. SHOP BY CATEGORIES (BENTO GRID ASLI)                  -->
+  <!-- ======================================================== -->
+  <section id="categories" class="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+      <div>
+        <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink block">EXPLORE THE STREETS</span>
+        <h2 class="text-3xl sm:text-4xl font-black uppercase font-urban">SHOP BY CATEGORIES</h2>
+      </div>
+      <a href="categories.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-neutral-600 hover:text-brand-hotpink uppercase tracking-wider group">
+        <span>Explore All Categories</span>
+        <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+      </a>
+    </div>
+
+    <!-- Bento Grid Categories (Persis Layout 4 Card Asli) -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-5">
+      
+      <!-- Card 1: PANTS (Large Left Card) -->
+      <div class="md:col-span-1 md:row-span-2 relative group rounded-2xl overflow-hidden bg-neutral-900 shadow-sm min-h-[380px] md:min-h-[540px]">
+        <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-loose-fit-jeans-bone-01L.webp" 
+             alt="Kategori Pants" 
+             referrerpolicy="no-referrer"
+             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/20 to-transparent"></div>
+        <div class="absolute bottom-6 left-6 right-6">
+          <span class="text-[10px] font-bold text-brand-hotpink uppercase tracking-widest">BOTTOMS & DENIM</span>
+          <h3 class="text-2xl font-black text-white font-urban uppercase">PANTS</h3>
+          <p class="text-xs text-neutral-300 mt-1 mb-3">Baggy jeans, loose chinos & cargo shorts tahan banting.</p>
+          <a href="pants.html" class="inline-flex items-center gap-1 text-xs font-bold text-white bg-white/20 backdrop-blur-md px-3.5 py-1.5 rounded-full hover:bg-brand-hotpink transition-colors">
+            <span>Lihat Kategori</span>
+            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 2 & 3: CENTER COLUMN (CAPS & SHOES) -->
+      <div class="md:col-span-2 flex flex-col gap-5">
+        <!-- Center Top: CAPS -->
+        <div class="relative group rounded-2xl overflow-hidden bg-neutral-900 shadow-sm min-h-[240px] md:min-h-[258px]">
+          <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Picsart_26-10-28_20-32-33-2451.jpg" 
+               alt="Kategori Caps" 
+               referrerpolicy="no-referrer"
+               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+          <div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/30 to-transparent"></div>
+          <div class="absolute bottom-5 left-6 right-6 flex items-end justify-between">
+            <div>
+              <span class="text-[10px] font-bold text-brand-hotpink uppercase tracking-widest">HEADWEAR</span>
+              <h3 class="text-2xl font-black text-white font-urban uppercase">CAPS</h3>
+              <p class="text-xs text-neutral-300">Snapback, 5-Panel, & Trucker Hat.</p>
+            </div>
+            <a href="caps.html" class="text-xs font-bold text-white bg-white/20 backdrop-blur-md px-3.5 py-1.5 rounded-full hover:bg-brand-hotpink transition-colors">
+              Lihat Kategori
+            </a>
+          </div>
+        </div>
+
+        <!-- Center Bottom: SHOES -->
+        <div class="relative group rounded-2xl overflow-hidden bg-neutral-900 shadow-sm min-h-[240px] md:min-h-[258px]">
+          <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Sepatu-Running-Nb-Rebel-V5-Urgent-Red_White-Mens.jpg" 
+               alt="Kategori Shoes" 
+               referrerpolicy="no-referrer"
+               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+          <div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/30 to-transparent"></div>
+          <div class="absolute bottom-5 left-6 right-6 flex items-end justify-between">
+            <div>
+              <span class="text-[10px] font-bold text-brand-hotpink uppercase tracking-widest">FOOTWEAR</span>
+              <h3 class="text-2xl font-black text-white font-urban uppercase">SHOES</h3>
+              <p class="text-xs text-neutral-300">Vans, Adidas ADV, NB Numeric, & DC Shoes.</p>
+            </div>
+            <a href="shoes.html" class="text-xs font-bold text-white bg-white/20 backdrop-blur-md px-3.5 py-1.5 rounded-full hover:bg-brand-hotpink transition-colors">
+              Lihat Kategori
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: JACKET (Large Right Card) -->
+      <div class="md:col-span-1 md:row-span-2 relative group rounded-2xl overflow-hidden bg-neutral-900 shadow-sm min-h-[380px] md:min-h-[540px]">
+        <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Picsart_26-10-28_20-17-48-2891.jpg" 
+             alt="Kategori Jacket" 
+             referrerpolicy="no-referrer"
+             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/20 to-transparent"></div>
+        <div class="absolute bottom-6 left-6 right-6">
+          <span class="text-[10px] font-bold text-brand-hotpink uppercase tracking-widest">OUTERWEAR</span>
+          <h3 class="text-2xl font-black text-white font-urban uppercase">JACKET</h3>
+          <p class="text-xs text-neutral-300 mt-1 mb-3">Pullover hoodie, chore coat, & flannel overshirt.</p>
+          <a href="jacket.html" class="inline-flex items-center gap-1 text-xs font-bold text-white bg-white/20 backdrop-blur-md px-3.5 py-1.5 rounded-full hover:bg-brand-hotpink transition-colors">
+            <span>Lihat Kategori</span>
+            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 5. POPULAR PRODUCTS (KATALOG UTAMA + WHATSAPP ORDER)     -->
+  <!-- ======================================================== -->
+  <section id="popular-products" class="bg-white py-16 border-y border-neutral-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <!-- Section Header -->
+      <div class="max-w-2xl mx-auto text-center mb-10">
+        <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink">AUTHENTIC STREET DROPS</span>
+        <h2 class="text-3xl sm:text-4xl font-black uppercase font-urban mt-1 mb-3">POPULAR PRODUCTS</h2>
+        <p class="text-neutral-500 text-sm leading-relaxed">
+          Streetwear sangat mengandalkan audiens dan komunitas. Tiap rilis dirancang dengan material tebal, jahitan kuat, dan siluet santai yang siap diajak tempur di jalanan.
+        </p>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap items-center justify-center gap-2 mt-6">
+          <button class="filter-btn active px-4 py-2 text-xs font-bold rounded-full bg-neutral-900 text-white transition-all" data-category="all">Semua Produk</button>
+          <a href="shoes.html" class="px-4 py-2 text-xs font-bold rounded-full bg-pink-100 text-brand-hotpink hover:bg-brand-hotpink hover:text-white transition-all inline-flex items-center gap-1">
+            <span>👟 Shoes (8)</span>
+          </a>
+          <a href="jacket.html" class="px-4 py-2 text-xs font-bold rounded-full bg-neutral-100 text-neutral-700 hover:bg-brand-hotpink hover:text-white transition-all inline-flex items-center gap-1">
+            <span>🧥 Jacket (7)</span>
+          </a>
+          <a href="caps.html" class="px-4 py-2 text-xs font-bold rounded-full bg-neutral-100 text-neutral-700 hover:bg-brand-hotpink hover:text-white transition-all inline-flex items-center gap-1">
+            <span>🧢 Caps (6)</span>
+          </a>
+          <a href="pants.html" class="px-4 py-2 text-xs font-bold rounded-full bg-neutral-100 text-neutral-700 hover:bg-brand-hotpink hover:text-white transition-all inline-flex items-center gap-1">
+            <span>👖 Pants (9)</span>
+          </a>
+          <button class="filter-btn px-4 py-2 text-xs font-bold rounded-full bg-neutral-100 text-neutral-600 hover:bg-neutral-200 transition-all" data-category="outerwear">Outerwear & Hoodie</button>
+          <button class="filter-btn px-4 py-2 text-xs font-bold rounded-full bg-neutral-100 text-neutral-600 hover:bg-neutral-200 transition-all" data-category="pants">Jeans & Pants</button>
+          <button class="filter-btn px-4 py-2 text-xs font-bold rounded-full bg-neutral-100 text-neutral-600 hover:bg-neutral-200 transition-all" data-category="shorts">Shorts & Denim</button>
+        </div>
+      </div>
+
+      <!-- Product Cards Grid (3 Produk per Baris) -->
+      <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Produk 1 -->
+        <div class="product-card group bg-neutral-50 rounded-2xl p-3 border border-neutral-100 hover:border-neutral-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-category="outerwear">
+          <div class="relative bg-white rounded-xl overflow-hidden aspect-square mb-3">
+            <span class="absolute top-2.5 left-2.5 z-10 bg-neutral-900 text-white text-[10px] font-black uppercase px-2 py-0.5 rounded">VOLCOM</span>
+            <a href="product-detail.html?slug=volcom-fern-ins-gore-tex-pullover-jacket" class="block w-full h-full">
+              <img src="https://cdn.shopify.com/s/files/1/1503/7616/files/volcom-fern-ins-gore-tex-pullover-snow-jacket-crystal-blue-womens-1L_ad58f42f-5ab1-4db7-9560-95dd19a8cf55.jpg?v=1791903270" 
+                   alt="Volcom Fern Ins Gore-Tex Pullover Jacket Crystal Blue" 
+                   referrerpolicy="no-referrer"
+                   class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500">
+            </a>
+            <!-- Quick View / Add to Cart Overlay on Hover -->
+            <div class="absolute inset-0 bg-neutral-900/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 pointer-events-none group-hover:pointer-events-auto">
+              <button onclick="addToCart(1)" class="bg-brand-hotpink hover:bg-brand-darkpink text-white text-xs font-bold px-3 py-2 rounded-full shadow-md flex items-center gap-1.5 transition-transform hover:scale-105">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>+ Keranjang</span>
+              </button>
+              <a href="product-detail.html?slug=volcom-fern-ins-gore-tex-pullover-jacket" class="bg-white hover:bg-neutral-100 text-neutral-900 text-xs font-bold px-3 py-2 rounded-full shadow-md transition-transform hover:scale-105">
+                Detail
+              </a>
+            </div>
+          </div>
+          <div class="flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 mb-1 text-amber-400">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <span class="text-[11px] text-neutral-400 font-semibold ml-1">(5.0)</span>
+              </div>
+              <a href="product-detail.html?slug=volcom-fern-ins-gore-tex-pullover-jacket" class="block font-bold text-sm text-neutral-900 line-clamp-2 leading-snug group-hover:text-brand-hotpink transition-colors">
+                Volcom Fern Ins Gore-Tex Pullover Jacket Crystal Blue
+              </a>
+            </div>
+            <div class="mt-3 pt-3 border-t border-neutral-200/60 flex items-center justify-between">
+              <span class="text-base font-black text-neutral-900">Rp 569.999</span>
+              <button onclick="addToCart(1)" class="px-3 py-1.5 rounded-xl bg-neutral-900 hover:bg-brand-hotpink text-white transition-all flex items-center gap-1.5 text-xs font-bold shadow-sm hover:scale-105" title="Tambah ke Keranjang">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>Beli</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 2 -->
+        <div class="product-card group bg-neutral-50 rounded-2xl p-3 border border-neutral-100 hover:border-neutral-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-category="outerwear">
+          <div class="relative bg-white rounded-xl overflow-hidden aspect-square mb-3">
+            <span class="absolute top-2.5 left-2.5 z-10 bg-neutral-900 text-white text-[10px] font-black uppercase px-2 py-0.5 rounded">QUIKSILVER</span>
+            <a href="product-detail.html?slug=quiksilver-glenbrook-longsleeve-shirt-forest" class="block w-full h-full">
+              <img src="https://cdn.shopify.com/s/files/1/1503/7616/files/quiksilver-glenbrook-longsleeve-shirt-forest-01L.jpg?v=1792655445" 
+                   alt="Quiksilver Glenbrook Longsleeve Shirt Forest" 
+                   referrerpolicy="no-referrer"
+                   class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500">
+            </a>
+            <div class="absolute inset-0 bg-neutral-900/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 pointer-events-none group-hover:pointer-events-auto">
+              <button onclick="addToCart(2)" class="bg-brand-hotpink hover:bg-brand-darkpink text-white text-xs font-bold px-3 py-2 rounded-full shadow-md flex items-center gap-1.5 transition-transform hover:scale-105">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>+ Keranjang</span>
+              </button>
+              <a href="product-detail.html?slug=quiksilver-glenbrook-longsleeve-shirt-forest" class="bg-white hover:bg-neutral-100 text-neutral-900 text-xs font-bold px-3 py-2 rounded-full shadow-md transition-transform hover:scale-105">
+                Detail
+              </a>
+            </div>
+          </div>
+          <div class="flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 mb-1 text-amber-400">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <span class="text-[11px] text-neutral-400 font-semibold ml-1">(5.0)</span>
+              </div>
+              <a href="product-detail.html?slug=quiksilver-glenbrook-longsleeve-shirt-forest" class="block font-bold text-sm text-neutral-900 line-clamp-2 leading-snug group-hover:text-brand-hotpink transition-colors">
+                Quiksilver Glenbrook Longsleeve Shirt Forest
+              </a>
+            </div>
+            <div class="mt-3 pt-3 border-t border-neutral-200/60 flex items-center justify-between">
+              <span class="text-base font-black text-neutral-900">Rp 459.999</span>
+              <button onclick="addToCart(2)" class="px-3 py-1.5 rounded-xl bg-neutral-900 hover:bg-brand-hotpink text-white transition-all flex items-center gap-1.5 text-xs font-bold shadow-sm hover:scale-105" title="Tambah ke Keranjang">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>Beli</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 3 -->
+        <div class="product-card group bg-neutral-50 rounded-2xl p-3 border border-neutral-100 hover:border-neutral-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-category="outerwear">
+          <div class="relative bg-white rounded-xl overflow-hidden aspect-square mb-3">
+            <span class="absolute top-2.5 left-2.5 z-10 bg-neutral-900 text-white text-[10px] font-black uppercase px-2 py-0.5 rounded">VOLCOM</span>
+            <a href="product-detail.html?slug=volcom-vital-hydro-pullover-hoodie-black" class="block w-full h-full">
+              <img src="https://cdn.shopify.com/s/files/1/1503/7616/files/volcom-vital-hydro-pullover-hoodie-black3.jpg?v=1792158366" 
+                   alt="Volcom Vital Hydro Pullover Hoodie Black" 
+                   referrerpolicy="no-referrer"
+                   class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500">
+            </a>
+            <div class="absolute inset-0 bg-neutral-900/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 pointer-events-none group-hover:pointer-events-auto">
+              <button onclick="addToCart(3)" class="bg-brand-hotpink hover:bg-brand-darkpink text-white text-xs font-bold px-3 py-2 rounded-full shadow-md flex items-center gap-1.5 transition-transform hover:scale-105">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>+ Keranjang</span>
+              </button>
+              <a href="product-detail.html?slug=volcom-vital-hydro-pullover-hoodie-black" class="bg-white hover:bg-neutral-100 text-neutral-900 text-xs font-bold px-3 py-2 rounded-full shadow-md transition-transform hover:scale-105">
+                Detail
+              </a>
+            </div>
+          </div>
+          <div class="flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 mb-1 text-amber-400">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <span class="text-[11px] text-neutral-400 font-semibold ml-1">(5.0)</span>
+              </div>
+              <a href="product-detail.html?slug=volcom-vital-hydro-pullover-hoodie-black" class="block font-bold text-sm text-neutral-900 line-clamp-2 leading-snug group-hover:text-brand-hotpink transition-colors">
+                Volcom Vital Hydro Pullover Hoodie Black
+              </a>
+            </div>
+            <div class="mt-3 pt-3 border-t border-neutral-200/60 flex items-center justify-between">
+              <span class="text-base font-black text-neutral-900">Rp 599.000</span>
+              <button onclick="addToCart(3)" class="px-3 py-1.5 rounded-xl bg-neutral-900 hover:bg-brand-hotpink text-white transition-all flex items-center gap-1.5 text-xs font-bold shadow-sm hover:scale-105" title="Tambah ke Keranjang">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>Beli</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 4 -->
+        <div class="product-card group bg-neutral-50 rounded-2xl p-3 border border-neutral-100 hover:border-neutral-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-category="outerwear">
+          <div class="relative bg-white rounded-xl overflow-hidden aspect-square mb-3">
+            <span class="absolute top-2.5 left-2.5 z-10 bg-neutral-900 text-white text-[10px] font-black uppercase px-2 py-0.5 rounded">VOLCOM</span>
+            <a href="product-detail.html?slug=volcom-essential-pullover-hoodie-deep-blue" class="block w-full h-full">
+              <img src="https://cdn.shopify.com/s/files/1/1503/7616/files/volcom-essential-pullover-hoodie-deep-blue2.jpg?v=1791988881" 
+                   alt="Volcom Essential Pullover Hoodie Deep Blue" 
+                   referrerpolicy="no-referrer"
+                   class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500">
+            </a>
+            <div class="absolute inset-0 bg-neutral-900/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 pointer-events-none group-hover:pointer-events-auto">
+              <button onclick="addToCart(4)" class="bg-brand-hotpink hover:bg-brand-darkpink text-white text-xs font-bold px-3 py-2 rounded-full shadow-md flex items-center gap-1.5 transition-transform hover:scale-105">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>+ Keranjang</span>
+              </button>
+              <a href="product-detail.html?slug=volcom-essential-pullover-hoodie-deep-blue" class="bg-white hover:bg-neutral-100 text-neutral-900 text-xs font-bold px-3 py-2 rounded-full shadow-md transition-transform hover:scale-105">
+                Detail
+              </a>
+            </div>
+          </div>
+          <div class="flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 mb-1 text-amber-400">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <span class="text-[11px] text-neutral-400 font-semibold ml-1">(5.0)</span>
+              </div>
+              <a href="product-detail.html?slug=volcom-essential-pullover-hoodie-deep-blue" class="block font-bold text-sm text-neutral-900 line-clamp-2 leading-snug group-hover:text-brand-hotpink transition-colors">
+                Volcom Essential Pullover Hoodie Deep Blue
+              </a>
+            </div>
+            <div class="mt-3 pt-3 border-t border-neutral-200/60 flex items-center justify-between">
+              <span class="text-base font-black text-neutral-900">Rp 499.000</span>
+              <button onclick="addToCart(4)" class="px-3 py-1.5 rounded-xl bg-neutral-900 hover:bg-brand-hotpink text-white transition-all flex items-center gap-1.5 text-xs font-bold shadow-sm hover:scale-105" title="Tambah ke Keranjang">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>Beli</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 5 -->
+        <div class="product-card group bg-neutral-50 rounded-2xl p-3 border border-neutral-100 hover:border-neutral-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-category="pants">
+          <div class="relative bg-white rounded-xl overflow-hidden aspect-square mb-3">
+            <span class="absolute top-2.5 left-2.5 z-10 bg-neutral-900 text-white text-[10px] font-black uppercase px-2 py-0.5 rounded">VOLCOM</span>
+            <a href="product-detail.html?slug=volcom-billow-loose-fit-jeans-rinse-morre" class="block w-full h-full">
+              <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-loose-fit-jeans-rinse3-1024x1024.webp" 
+                   alt="Volcom Billow Loose Fit Jeans Rinse Morre" 
+                   referrerpolicy="no-referrer"
+                   class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500">
+            </a>
+            <div class="absolute inset-0 bg-neutral-900/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 pointer-events-none group-hover:pointer-events-auto">
+              <button onclick="addToCart(5)" class="bg-brand-hotpink hover:bg-brand-darkpink text-white text-xs font-bold px-3 py-2 rounded-full shadow-md flex items-center gap-1.5 transition-transform hover:scale-105">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>+ Keranjang</span>
+              </button>
+              <a href="product-detail.html?slug=volcom-billow-loose-fit-jeans-rinse-morre" class="bg-white hover:bg-neutral-100 text-neutral-900 text-xs font-bold px-3 py-2 rounded-full shadow-md transition-transform hover:scale-105">
+                Detail
+              </a>
+            </div>
+          </div>
+          <div class="flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 mb-1 text-amber-400">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <span class="text-[11px] text-neutral-400 font-semibold ml-1">(5.0)</span>
+              </div>
+              <a href="product-detail.html?slug=volcom-billow-loose-fit-jeans-rinse-morre" class="block font-bold text-sm text-neutral-900 line-clamp-2 leading-snug group-hover:text-brand-hotpink transition-colors">
+                Volcom Billow Loose Fit Jeans Rinse Morre
+              </a>
+            </div>
+            <div class="mt-3 pt-3 border-t border-neutral-200/60 flex items-center justify-between">
+              <span class="text-base font-black text-neutral-900">Rp 650.000</span>
+              <button onclick="addToCart(5)" class="px-3 py-1.5 rounded-xl bg-neutral-900 hover:bg-brand-hotpink text-white transition-all flex items-center gap-1.5 text-xs font-bold shadow-sm hover:scale-105" title="Tambah ke Keranjang">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>Beli</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 6 -->
+        <div class="product-card group bg-neutral-50 rounded-2xl p-3 border border-neutral-100 hover:border-neutral-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-category="pants">
+          <div class="relative bg-white rounded-xl overflow-hidden aspect-square mb-3">
+            <span class="absolute top-2.5 left-2.5 z-10 bg-neutral-900 text-white text-[10px] font-black uppercase px-2 py-0.5 rounded">VOLCOM</span>
+            <a href="product-detail.html?slug=volcom-billow-loose-fit-jeans-broken-blue" class="block w-full h-full">
+              <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-loose-fit-jeans-broken-blue-01-1024x1024.webp" 
+                   alt="Volcom Billow Loose Fit Jeans Broken Blue" 
+                   referrerpolicy="no-referrer"
+                   class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500">
+            </a>
+            <div class="absolute inset-0 bg-neutral-900/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 pointer-events-none group-hover:pointer-events-auto">
+              <button onclick="addToCart(6)" class="bg-brand-hotpink hover:bg-brand-darkpink text-white text-xs font-bold px-3 py-2 rounded-full shadow-md flex items-center gap-1.5 transition-transform hover:scale-105">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>+ Keranjang</span>
+              </button>
+              <a href="product-detail.html?slug=volcom-billow-loose-fit-jeans-broken-blue" class="bg-white hover:bg-neutral-100 text-neutral-900 text-xs font-bold px-3 py-2 rounded-full shadow-md transition-transform hover:scale-105">
+                Detail
+              </a>
+            </div>
+          </div>
+          <div class="flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 mb-1 text-amber-400">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <span class="text-[11px] text-neutral-400 font-semibold ml-1">(5.0)</span>
+              </div>
+              <a href="product-detail.html?slug=volcom-billow-loose-fit-jeans-broken-blue" class="block font-bold text-sm text-neutral-900 line-clamp-2 leading-snug group-hover:text-brand-hotpink transition-colors">
+                Volcom Billow Loose Fit Jeans Broken Blue
+              </a>
+            </div>
+            <div class="mt-3 pt-3 border-t border-neutral-200/60 flex items-center justify-between">
+              <span class="text-base font-black text-neutral-900">Rp 500.000</span>
+              <button onclick="addToCart(6)" class="px-3 py-1.5 rounded-xl bg-neutral-900 hover:bg-brand-hotpink text-white transition-all flex items-center gap-1.5 text-xs font-bold shadow-sm hover:scale-105" title="Tambah ke Keranjang">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>Beli</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 7 -->
+        <div class="product-card group bg-neutral-50 rounded-2xl p-3 border border-neutral-100 hover:border-neutral-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-category="shorts">
+          <div class="relative bg-white rounded-xl overflow-hidden aspect-square mb-3">
+            <span class="absolute top-2.5 left-2.5 z-10 bg-neutral-900 text-white text-[10px] font-black uppercase px-2 py-0.5 rounded">VOLCOM</span>
+            <a href="product-detail.html?slug=volcom-billow-22-denim-shorts-desert-dirt-indigo" class="block w-full h-full">
+              <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-22-denim-shorts-desert-dirt-indigo-01-1024x1024.webp" 
+                   alt="Volcom Billow 22″ Denim Shorts Desert Dirt Indigo" 
+                   referrerpolicy="no-referrer"
+                   class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500">
+            </a>
+            <div class="absolute inset-0 bg-neutral-900/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 pointer-events-none group-hover:pointer-events-auto">
+              <button onclick="addToCart(7)" class="bg-brand-hotpink hover:bg-brand-darkpink text-white text-xs font-bold px-3 py-2 rounded-full shadow-md flex items-center gap-1.5 transition-transform hover:scale-105">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>+ Keranjang</span>
+              </button>
+              <a href="product-detail.html?slug=volcom-billow-22-denim-shorts-desert-dirt-indigo" class="bg-white hover:bg-neutral-100 text-neutral-900 text-xs font-bold px-3 py-2 rounded-full shadow-md transition-transform hover:scale-105">
+                Detail
+              </a>
+            </div>
+          </div>
+          <div class="flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 mb-1 text-amber-400">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <span class="text-[11px] text-neutral-400 font-semibold ml-1">(5.0)</span>
+              </div>
+              <a href="product-detail.html?slug=volcom-billow-22-denim-shorts-desert-dirt-indigo" class="block font-bold text-sm text-neutral-900 line-clamp-2 leading-snug group-hover:text-brand-hotpink transition-colors">
+                Volcom Billow 22″ Denim Shorts Desert Dirt Indigo
+              </a>
+            </div>
+            <div class="mt-3 pt-3 border-t border-neutral-200/60 flex items-center justify-between">
+              <span class="text-base font-black text-neutral-900">Rp 300.000</span>
+              <button onclick="addToCart(7)" class="px-3 py-1.5 rounded-xl bg-neutral-900 hover:bg-brand-hotpink text-white transition-all flex items-center gap-1.5 text-xs font-bold shadow-sm hover:scale-105" title="Tambah ke Keranjang">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>Beli</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 8 -->
+        <div class="product-card group bg-neutral-50 rounded-2xl p-3 border border-neutral-100 hover:border-neutral-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-category="shorts">
+          <div class="relative bg-white rounded-xl overflow-hidden aspect-square mb-3">
+            <span class="absolute top-2.5 left-2.5 z-10 bg-neutral-900 text-white text-[10px] font-black uppercase px-2 py-0.5 rounded">VOLCOM</span>
+            <a href="product-detail.html?slug=volcom-billow-short-22-shorts-castlerock" class="block w-full h-full">
+              <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-short-22-shorts-castlerock3-1024x1024.webp" 
+                   alt="Volcom Billow Short 22″ Shorts Castlerock" 
+                   referrerpolicy="no-referrer"
+                   class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500">
+            </a>
+            <div class="absolute inset-0 bg-neutral-900/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 pointer-events-none group-hover:pointer-events-auto">
+              <button onclick="addToCart(8)" class="bg-brand-hotpink hover:bg-brand-darkpink text-white text-xs font-bold px-3 py-2 rounded-full shadow-md flex items-center gap-1.5 transition-transform hover:scale-105">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>+ Keranjang</span>
+              </button>
+              <a href="product-detail.html?slug=volcom-billow-short-22-shorts-castlerock" class="bg-white hover:bg-neutral-100 text-neutral-900 text-xs font-bold px-3 py-2 rounded-full shadow-md transition-transform hover:scale-105">
+                Detail
+              </a>
+            </div>
+          </div>
+          <div class="flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 mb-1 text-amber-400">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                <span class="text-[11px] text-neutral-400 font-semibold ml-1">(5.0)</span>
+              </div>
+              <a href="product-detail.html?slug=volcom-billow-short-22-shorts-castlerock" class="block font-bold text-sm text-neutral-900 line-clamp-2 leading-snug group-hover:text-brand-hotpink transition-colors">
+                Volcom Billow Short 22″ Shorts Castlerock
+              </a>
+            </div>
+            <div class="mt-3 pt-3 border-t border-neutral-200/60 flex items-center justify-between">
+              <span class="text-base font-black text-neutral-900">Rp 299.500</span>
+              <button onclick="addToCart(8)" class="px-3 py-1.5 rounded-xl bg-neutral-900 hover:bg-brand-hotpink text-white transition-all flex items-center gap-1.5 text-xs font-bold shadow-sm hover:scale-105" title="Tambah ke Keranjang">
+                <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                <span>Beli</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Button Explore All -->
+      <div class="mt-12 text-center">
+        <a href="shop.html" 
+           class="inline-flex items-center gap-2 border-2 border-neutral-900 hover:bg-neutral-900 hover:text-white text-neutral-900 font-black text-xs uppercase tracking-widest px-8 py-3.5 rounded-full transition-all hover:scale-105">
+          <span>Lihat Seluruh Katalog Produk</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 6. NEWS & EDITORIAL (SKATE ZINE & STREET CULTURE)        -->
+  <!-- ======================================================== -->
+  <section id="news" class="bg-neutral-950 text-white py-20 border-t border-neutral-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink block">SKATE ZINE & EDITORIAL</span>
+          <h2 class="text-4xl sm:text-5xl font-black uppercase font-urban">
+            <a href="blog.html" class="hover:text-brand-hotpink transition-colors">NEWS — SEIZA ACHIEVEMENT</a>
+          </h2>
+        </div>
+        <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+          <p class="text-neutral-400 text-sm max-w-md">
+            Dokumentasi rilis video skate internasional, wawasan kultur hip-hop, dan panduan memilih siluet streetwear autentik.
+          </p>
+          <a href="blog.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-hotpink hover:underline uppercase tracking-wider whitespace-nowrap">
+            <span>Arsip Zine Lengkap</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- 3 Skate Articles Grid (Baris Atas) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+        
+        <!-- News 1 -->
+        <article class="group bg-neutral-900 rounded-2xl overflow-hidden border border-neutral-800 hover:border-brand-hotpink/50 transition-all flex flex-col justify-between">
+          <a href="blog-post.html?slug=the-locut-andy-anderson-etnies" class="block relative aspect-video overflow-hidden">
+            <span class="absolute top-3 left-3 z-10 bg-brand-hotpink text-white text-[10px] font-black uppercase px-2 py-0.5 rounded">SKATE VIDEO</span>
+            <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/maxresdefault_1_0d899396-c3a1-4417-b4a5-ac86d8c77e23-1024x576.webp" 
+                 alt="The Locut by Andy Anderson" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </a>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs text-neutral-400 font-medium">Oktober 2026 • Andy Anderson x etnies</span>
+              <h3 class="text-lg font-bold mt-1.5 mb-2 leading-snug group-hover:text-brand-hotpink transition-colors">
+                <a href="blog-post.html?slug=the-locut-andy-anderson-etnies">The Locut colourway by Andy Anderson</a>
+              </h3>
+              <p class="text-xs text-neutral-400 line-clamp-3 leading-relaxed">
+                The Locut x Andy Anderson menghidupkan kembali siluet etnies klasik era '90-an melalui sudut pandang salah satu skater paling inovatif dalam sejarah kultur skate.
+              </p>
+            </div>
+            <div class="mt-4 pt-4 border-t border-neutral-800/80">
+              <a href="blog-post.html?slug=the-locut-andy-anderson-etnies" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-hotpink group-hover:underline">
+                READ MORE <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- News 2 -->
+        <article class="group bg-neutral-900 rounded-2xl overflow-hidden border border-neutral-800 hover:border-brand-hotpink/50 transition-all flex flex-col justify-between">
+          <a href="blog-post.html?slug=vans-temperatures-rising" class="block relative aspect-video overflow-hidden">
+            <span class="absolute top-3 left-3 z-10 bg-red-600 text-white text-[10px] font-black uppercase px-2 py-0.5 rounded">VANS TEAM</span>
+            <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/maxresdefault_f961c099-296a-4605-8132-c3277800039d-1024x576.jpg" 
+                 alt="Vans Temperature’s Rising" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </a>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs text-neutral-400 font-medium">Oktober 2026 • Vans Skateboarding</span>
+              <h3 class="text-lg font-bold mt-1.5 mb-2 leading-snug group-hover:text-brand-hotpink transition-colors">
+                <a href="blog-post.html?slug=vans-temperatures-rising">Vans – Temperature’s Rising</a>
+              </h3>
+              <p class="text-xs text-neutral-400 line-clamp-3 leading-relaxed">
+                Dibintangi oleh Lucien Gourdal, Antoine Laurent, Martino Cattaneo, dan Axel Cruysberghs dalam tour jalanan Eropa beroktan tinggi.
+              </p>
+            </div>
+            <div class="mt-4 pt-4 border-t border-neutral-800/80">
+              <a href="blog-post.html?slug=vans-temperatures-rising" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-hotpink group-hover:underline">
+                READ MORE <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- News 3 -->
+        <article class="group bg-neutral-900 rounded-2xl overflow-hidden border border-neutral-800 hover:border-brand-hotpink/50 transition-all flex flex-col justify-between">
+          <a href="blog-post.html?slug=lawrence-ravail-reunion-part" class="block relative aspect-video overflow-hidden">
+            <span class="absolute top-3 left-3 z-10 bg-amber-500 text-black text-[10px] font-black uppercase px-2 py-0.5 rounded">STREET CLIP</span>
+            <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/maxresdefault_1_62ec3c65-0d52-4153-9180-cb0f824e4a65-1024x576.webp" 
+                 alt="Lawrence Ravail’s Réunion Part" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </a>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs text-neutral-400 font-medium">Oktober 2026 • Thrasher Premiere</span>
+              <h3 class="text-lg font-bold mt-1.5 mb-2 leading-snug group-hover:text-brand-hotpink transition-colors">
+                <a href="blog-post.html?slug=lawrence-ravail-reunion-part">Lawrence Ravail’s “Réunion” Part!</a>
+              </h3>
+              <p class="text-xs text-neutral-400 line-clamp-3 leading-relaxed">
+                Bermodalkan pop dan power luar biasa, Lawrence mengguncang spot-spot legendaris mulai dari Perancis hingga San Francisco dengan trik penutup di Clipper.
+              </p>
+            </div>
+            <div class="mt-4 pt-4 border-t border-neutral-800/80">
+              <a href="blog-post.html?slug=lawrence-ravail-reunion-part" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-hotpink group-hover:underline">
+                READ MORE <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- 2 Educational Streetwear Articles Grid (Baris Bawah) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- Edu 1 -->
+        <div class="group bg-neutral-900/60 rounded-2xl p-6 border border-neutral-800 flex flex-col sm:flex-row gap-5 items-center">
+          <a href="blog-post.html?slug=hip-hop-clothing-urban-streetwear" class="w-full sm:w-44 h-32 rounded-xl overflow-hidden flex-shrink-0 block">
+            <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Hip_Hop_Clothing__Express_Your_Style_Through_Urban_Streetwear_1200x.webp" 
+                 alt="Hip Hop Clothing" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+          </a>
+          <div>
+            <span class="text-[10px] font-bold text-brand-hotpink uppercase tracking-wider">FASHION CULTURE</span>
+            <h4 class="font-bold text-base mt-1 mb-2 group-hover:text-brand-hotpink transition-colors">
+              <a href="blog-post.html?slug=hip-hop-clothing-urban-streetwear">Hip Hop Clothing: Express Your Style Through Urban Streetwear</a>
+            </h4>
+            <p class="text-xs text-neutral-400 line-clamp-2">
+              Sejak awal kelahirannya di Bronx, fashion hip hop dan streetwear telah menjadi satu kesatuan tak terpisahkan dalam mengekspresikan perlawanan dan estetika.
+            </p>
+          </div>
+        </div>
+
+        <!-- Edu 2 -->
+        <div class="group bg-neutral-900/60 rounded-2xl p-6 border border-neutral-800 flex flex-col sm:flex-row gap-5 items-center">
+          <a href="blog-post.html?slug=apa-itu-streetwear-panduan-lengkap" class="w-full sm:w-44 h-32 rounded-xl overflow-hidden flex-shrink-0 block">
+            <img src="https://seizanomerch.gt.tc/wp-content/uploads/2026/10/1792046983.png" 
+                 alt="Apa itu Streetwear" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+          </a>
+          <div>
+            <span class="text-[10px] font-bold text-brand-hotpink uppercase tracking-wider">LOCAL GUIDE</span>
+            <h4 class="font-bold text-base mt-1 mb-2 group-hover:text-brand-hotpink transition-colors">
+              <a href="blog-post.html?slug=apa-itu-streetwear-panduan-lengkap">Apa itu Streetwear? Pengertian, Karakteristik, dan Brand Lokal</a>
+            </h4>
+            <p class="text-xs text-neutral-400 line-clamp-2">
+              Pelajari anatomi dasar pakaian streetwear: mulai dari potongan boxy fit, heavy weight cotton, hingga bagaimana brand lokal membangun identitas komunitas.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 7. TESTIMONIAL ("APA KATA MEREKA" - SUDAH DIPERBAIKI)   -->
+  <!-- ======================================================== -->
+  <section id="testimonials" class="py-16 bg-white border-b border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-xl mx-auto mb-12">
+        <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink">VOICES FROM THE STREETS</span>
+        <h2 class="text-3xl sm:text-4xl font-black uppercase font-urban mt-1 mb-3">APA KATA MEREKA</h2>
+        <p class="text-neutral-500 text-sm">
+          Kualitas yang berbicara. Ini kata mereka yang sudah menjadikan koleksi Seiza no Merch sebagai amunisi andalan di jalanan.
+        </p>
+      </div>
+
+      <!-- 3 Testimonial Cards (Dibersihkan dari cacat draf nomor template) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Testimoni 1 (Robert Matt) -->
+        <div class="bg-neutral-50 rounded-2xl p-6 border border-neutral-100 flex flex-col justify-between relative shadow-sm">
+          <div>
+            <div class="flex items-center gap-1 text-amber-400 mb-4">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="text-neutral-700 text-sm leading-relaxed italic mb-6">
+              “Bahannya tangguh abis, dipake tempur atau main skate tiap hari tetep awet. Jahitannya rapi dan kuat, fitting-nya juga ngasih ruang gerak yang leluasa tapi tetep kelihatan proper buat nongkrong.”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-4 border-t border-neutral-200/60">
+            <div class="w-11 h-11 rounded-full bg-neutral-900 text-white font-black flex items-center justify-center font-urban text-sm">
+              RM
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-neutral-900 leading-none">Robert Matt</h4>
+              <span class="text-xs text-neutral-400 font-medium">Streetwear & Skate Enthusiast</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimoni 2 -->
+        <div class="bg-neutral-50 rounded-2xl p-6 border border-neutral-100 flex flex-col justify-between relative shadow-sm">
+          <div>
+            <div class="flex items-center gap-1 text-amber-400 mb-4">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="text-neutral-700 text-sm leading-relaxed italic mb-6">
+              “Desain grafiti monster pink-nya punya karakter khas yang beda dari brand lokal kebanyakan. Sablon plastisolnya tebel dan nggak gampang pecah walau sering dicuci.”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-4 border-t border-neutral-200/60">
+            <div class="w-11 h-11 rounded-full bg-brand-hotpink text-white font-black flex items-center justify-center font-urban text-sm">
+              DP
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-neutral-900 leading-none">Dion Prasetyo</h4>
+              <span class="text-xs text-neutral-400 font-medium">Graphic Designer, Surakarta</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimoni 3 -->
+        <div class="bg-neutral-50 rounded-2xl p-6 border border-neutral-100 flex flex-col justify-between relative shadow-sm">
+          <div>
+            <div class="flex items-center gap-1 text-amber-400 mb-4">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="text-neutral-700 text-sm leading-relaxed italic mb-6">
+              “Celana loose fit Volcom-nya legit! Admin WhatsApp juga fast response pas tanya rekomendasi ukuran pinggang. Pengiriman dari Banjarsari cepet nyampe.”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-4 border-t border-neutral-200/60">
+            <div class="w-11 h-11 rounded-full bg-neutral-800 text-white font-black flex items-center justify-center font-urban text-sm">
+              FA
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-neutral-900 leading-none">Farhan Alief</h4>
+              <span class="text-xs text-neutral-400 font-medium">Local Skater</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 8. VALUE PROPOSITION & BRAND TRUST                       -->
+  <!-- ======================================================== -->
+  <section class="bg-neutral-50 py-12 border-b border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <div class="flex items-center gap-4 p-4 rounded-xl bg-white border border-neutral-200/60 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-brand-hotpink/10 text-brand-hotpink flex items-center justify-center flex-shrink-0">
+            <i data-lucide="truck" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h4 class="font-black text-sm uppercase font-urban">Free Shipping</h4>
+            <p class="text-xs text-neutral-500 mt-0.5">Nikmati layanan gratis ongkos kirim ke seluruh Indonesia tanpa biaya tersembunyi.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 p-4 rounded-xl bg-white border border-neutral-200/60 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-green-500/10 text-green-600 flex items-center justify-center flex-shrink-0">
+            <i data-lucide="headphones" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h4 class="font-black text-sm uppercase font-urban">24/7 Support</h4>
+            <p class="text-xs text-neutral-500 mt-0.5">Tim dukungan CS kami siap membantu Anda kapan saja via WhatsApp.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 p-4 rounded-xl bg-white border border-neutral-200/60 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-600 flex items-center justify-center flex-shrink-0">
+            <i data-lucide="rotate-ccw" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h4 class="font-black text-sm uppercase font-urban">Refund Policy</h4>
+            <p class="text-xs text-neutral-500 mt-0.5">Garansi penukaran size atau uang kembali jika barang cacat atau tidak sesuai.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 9. MULTIMEDIA SECTION: SPOTIFY EMBED (SEIZA SOUND SYSTEM)-->
+  <!-- ======================================================== -->
+  <section class="bg-neutral-900 py-12 text-white border-b border-neutral-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+      <div class="inline-flex items-center gap-2 bg-neutral-800 text-brand-hotpink text-xs font-bold px-3 py-1 rounded-full mb-3">
+        <i data-lucide="music" class="w-3.5 h-3.5"></i>
+        <span>SEIZA SOUND SYSTEM</span>
+      </div>
+      <h3 class="text-2xl font-black uppercase font-urban mb-2">TUNES FOR THE STREETS</h3>
+      <p class="text-neutral-400 text-xs max-w-md mx-auto mb-6">
+        Dengarkan kurasi lagu pengiring sesi skating dan berkendara di malam hari.
+      </p>
+      
+      <!-- Spotify Embed Frame -->
+      <div class="rounded-2xl overflow-hidden shadow-2xl bg-neutral-950 p-2 border border-neutral-800 max-w-lg mx-auto">
+        <iframe style="border-radius:12px" 
+                src="https://open.spotify.com/embed/track/0RGxQocQrEo7hMEaGNSlSg?utm_source=generator&theme=0" 
+                width="100%" 
+                height="152" 
+                frameBorder="0" 
+                allowfullscreen="" 
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 10. INSTAGRAM FEED SECTION                               -->
+  <!-- ======================================================== -->
+  <section class="py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between mb-6">
+        <div class="flex items-center gap-2.5">
+          <i data-lucide="instagram" class="w-5 h-5 text-brand-hotpink"></i>
+          <h3 class="font-urban font-black text-lg uppercase tracking-tight">
+            FIND US ON INSTAGRAM <a href="https://www.instagram.com/seizanm" target="_blank" rel="noopener noreferrer" class="text-brand-hotpink hover:underline">@seizanm</a>
+          </h3>
+        </div>
+        <a href="https://www.instagram.com/seizanm" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-neutral-600 hover:text-brand-hotpink">
+          Follow Us →
+        </a>
+      </div>
+
+      <!-- 5 Photo Grid -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+        <a href="https://www.instagram.com/seizanm" target="_blank" class="group relative aspect-square rounded-xl overflow-hidden bg-neutral-900 block">
+          <img src="https://seizanomerch.gt.tc/wp-content/themes/shopmighty/assets/images/ig1.jpg" alt="Instagram Lookbook 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-brand-hotpink/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+            <i data-lucide="instagram" class="w-6 h-6"></i>
+          </div>
+        </a>
+        <a href="https://www.instagram.com/seizanm" target="_blank" class="group relative aspect-square rounded-xl overflow-hidden bg-neutral-900 block">
+          <img src="https://seizanomerch.gt.tc/wp-content/themes/shopmighty/assets/images/ig2.jpg" alt="Instagram Lookbook 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-brand-hotpink/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+            <i data-lucide="instagram" class="w-6 h-6"></i>
+          </div>
+        </a>
+        <a href="https://www.instagram.com/seizanm" target="_blank" class="group relative aspect-square rounded-xl overflow-hidden bg-neutral-900 block">
+          <img src="https://seizanomerch.gt.tc/wp-content/themes/shopmighty/assets/images/ig3.jpg" alt="Instagram Lookbook 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-brand-hotpink/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+            <i data-lucide="instagram" class="w-6 h-6"></i>
+          </div>
+        </a>
+        <a href="https://www.instagram.com/seizanm" target="_blank" class="group relative aspect-square rounded-xl overflow-hidden bg-neutral-900 block">
+          <img src="https://seizanomerch.gt.tc/wp-content/themes/shopmighty/assets/images/ig4.jpg" alt="Instagram Lookbook 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-brand-hotpink/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+            <i data-lucide="instagram" class="w-6 h-6"></i>
+          </div>
+        </a>
+        <a href="https://www.instagram.com/seizanm" target="_blank" class="group relative aspect-square rounded-xl overflow-hidden bg-neutral-900 block">
+          <img src="https://seizanomerch.gt.tc/wp-content/themes/shopmighty/assets/images/ig5.jpg" alt="Instagram Lookbook 5" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-brand-hotpink/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+            <i data-lucide="instagram" class="w-6 h-6"></i>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 11. FOOTER SECTION                                       -->
+  <!-- ======================================================== -->
+  <footer id="contact" class="bg-neutral-950 text-white pt-16 pb-12 border-t border-neutral-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-neutral-800">
+        
+        <!-- Kolom 1: Brand Bio (2 Kolom Lebar) -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-brand-hotpink flex items-center justify-center font-black text-white text-lg">
+              S
+            </div>
+            <span class="text-xl font-black uppercase font-urban tracking-tight">
+              SEIZA <span class="text-brand-hotpink">NO MERCH</span>
+            </span>
+          </div>
+          <p class="text-neutral-400 text-xs leading-relaxed max-w-sm">
+            Eksplorasi estetika streetwear independen dan kultur skateboard. Mengusung konsep “Wear Your Chaos” untuk mereka yang berani tampil otentik dan berbeda.
+          </p>
+          <div class="flex items-center gap-3 text-neutral-400 pt-2">
+            <a href="https://www.instagram.com/seizanm" target="_blank" class="w-8 h-8 rounded-full bg-neutral-900 hover:bg-brand-hotpink hover:text-white flex items-center justify-center transition-colors">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="https://wa.me/6289505972455" target="_blank" class="w-8 h-8 rounded-full bg-neutral-900 hover:bg-green-500 hover:text-white flex items-center justify-center transition-colors">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+            </a>
+            <a href="https://tiktok.com" target="_blank" class="w-8 h-8 rounded-full bg-neutral-900 hover:bg-white hover:text-black flex items-center justify-center transition-colors">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1z"/></svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" class="w-8 h-8 rounded-full bg-neutral-900 hover:bg-red-600 hover:text-white flex items-center justify-center transition-colors">
+              <i data-lucide="youtube" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Kolom 2: Company Links -->
+        <div>
+          <h4 class="font-urban font-black text-sm uppercase tracking-wider mb-4 text-neutral-200">COMPANY</h4>
+          <ul class="space-y-2 text-xs text-neutral-400">
+            <li><a href="#" class="hover:text-brand-hotpink transition-colors">About Us</a></li>
+            <li><a href="#news" class="hover:text-brand-hotpink transition-colors">Skate Zine / Blog</a></li>
+            <li><a href="#testimonials" class="hover:text-brand-hotpink transition-colors">Customer Reviews</a></li>
+            <li><a href="#" class="hover:text-brand-hotpink transition-colors">Kebijakan Privasi</a></li>
+            <li><a href="#" class="hover:text-brand-hotpink transition-colors">Syarat & Ketentuan</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom 3: Popular Categories -->
+        <div>
+          <h4 class="font-urban font-black text-sm uppercase tracking-wider mb-4 text-neutral-200">KATEGORI</h4>
+          <ul class="space-y-2 text-xs text-neutral-400">
+            <li><a href="#categories" class="hover:text-brand-hotpink transition-colors">CAPS (Topi & Beanie)</a></li>
+            <li><a href="#categories" class="hover:text-brand-hotpink transition-colors">JACKET & Outerwear</a></li>
+            <li><a href="#categories" class="hover:text-brand-hotpink transition-colors">PANTS & Baggy Denim</a></li>
+            <li><a href="#categories" class="hover:text-brand-hotpink transition-colors">SHOES (Skatewear)</a></li>
+            <li><a href="#popular-products" class="hover:text-brand-hotpink transition-colors">T-Shirts & Apparel</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom 4: Contact & Studio Info -->
+        <div>
+          <h4 class="font-urban font-black text-sm uppercase tracking-wider mb-4 text-neutral-200">HUBUNGI KAMI</h4>
+          <ul class="space-y-3 text-xs text-neutral-400">
+            <li class="flex items-start gap-2">
+              <i data-lucide="map-pin" class="w-4 h-4 text-brand-hotpink flex-shrink-0 mt-0.5"></i>
+              <span>Banjarsari, Surakarta, Jawa Tengah (Area USH)</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="phone" class="w-4 h-4 text-green-400 flex-shrink-0"></i>
+              <a href="tel:6289505972455" class="hover:text-white font-medium">+62 895-0597-2455</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4 text-amber-400 flex-shrink-0"></i>
+              <a href="mailto:062502047@ush.ac.id" class="hover:text-white">062502047@ush.ac.id</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar: Copyright & Local Payment Badges -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+        <div>
+          <p>© 2026 <span class="text-white font-bold">Seiza no Merch</span>. All Rights Reserved. Crafted for Urban Chaos.</p>
+        </div>
+        <!-- Local Payment Method Badges (Bukan PayPal/Amex Luar) -->
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="text-[10px] uppercase font-bold text-neutral-400 mr-1">Pembayaran:</span>
+          <span class="px-2 py-0.5 bg-neutral-900 border border-neutral-800 rounded text-[10px] font-bold text-white">QRIS</span>
+          <span class="px-2 py-0.5 bg-neutral-900 border border-neutral-800 rounded text-[10px] font-bold text-blue-400">BCA</span>
+          <span class="px-2 py-0.5 bg-neutral-900 border border-neutral-800 rounded text-[10px] font-bold text-yellow-500">Mandiri</span>
+          <span class="px-2 py-0.5 bg-neutral-900 border border-neutral-800 rounded text-[10px] font-bold text-cyan-400">GoPay</span>
+          <span class="px-2 py-0.5 bg-neutral-900 border border-neutral-800 rounded text-[10px] font-bold text-purple-400">OVO</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ======================================================== -->
+  <!-- 12. FLOATING BUTTONS (WHATSAPP + SCROLL TO TOP)          -->
+  <!-- Posisi dipisah vertikal agar tidak tumpang tindih!       -->
+  <!-- ======================================================== -->
+  
+  <!-- Floating Scroll To Top Button -->
+  <button id="btn-scroll-top" 
+          class="fixed bottom-6 right-6 z-40 w-11 h-11 bg-neutral-900/80 hover:bg-brand-hotpink text-white rounded-full shadow-lg backdrop-blur-md flex items-center justify-center transition-all opacity-0 pointer-events-none" 
+          aria-label="Kembali ke atas">
+    <i data-lucide="arrow-up" class="w-5 h-5"></i>
+  </button>
+
+  <!-- ======================================================== -->
+  <!-- 13. SHOPPING CART DRAWER (SLIDE OVER)                    -->
+  <!-- ======================================================== -->
+  <div id="cart-drawer-overlay" class="fixed inset-0 bg-neutral-950/60 z-50 opacity-0 pointer-events-none transition-opacity duration-300 backdrop-blur-sm"></div>
+  <aside id="cart-drawer" class="fixed top-0 right-0 bottom-0 w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col justify-between">
+    <!-- Header Drawer -->
+    <div class="p-5 border-b border-neutral-200 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <i data-lucide="shopping-bag" class="w-5 h-5 text-brand-hotpink"></i>
+        <h3 class="font-urban font-black text-lg uppercase tracking-tight">Keranjang Belanja</h3>
+        <span id="cart-item-count" class="text-xs bg-neutral-100 text-neutral-700 px-2 py-0.5 rounded-full font-bold">0 item</span>
+      </div>
+      <button id="btn-close-cart" class="p-2 rounded-full hover:bg-neutral-100 text-neutral-500 hover:text-neutral-900">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Items List Container -->
+    <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-4">
+      <!-- Empty State -->
+      <div id="cart-empty-state" class="h-full flex flex-col items-center justify-center text-center py-12 text-neutral-400">
+        <i data-lucide="shopping-bag" class="w-16 h-16 stroke-1 mb-3 text-neutral-300"></i>
+        <p class="font-bold text-neutral-700 text-sm">Keranjang Anda masih kosong</p>
+        <p class="text-xs text-neutral-400 max-w-xs mt-1">Pilih produk streetwear favorit Anda di katalog untuk mulai berbelanja.</p>
+        <button onclick="closeCart(); location.href='#popular-products'" class="mt-4 text-xs font-bold text-brand-hotpink hover:underline">
+          Lihat Produk Populer →
+        </button>
+      </div>
+
+      <!-- Cart Item Template (Dynamic via JS) -->
+      <div id="cart-items-list" class="space-y-3"></div>
+    </div>
+
+    <!-- Cart Footer & Checkout Button -->
+    <div id="cart-footer" class="p-5 border-t border-neutral-200 bg-neutral-50 space-y-3">
+      <div class="flex items-center justify-between text-sm">
+        <span class="text-neutral-500 font-medium">Total Perkiraan:</span>
+        <span id="cart-total-price" class="text-xl font-black text-neutral-900 font-urban">Rp 0</span>
+      </div>
+      <p class="text-[11px] text-neutral-400 leading-tight">
+        *Pengiriman dari Banjarsari, Surakarta. Bebas ongkir berlaku untuk seluruh Indonesia.
+      </p>
+      <a href="checkout.html" 
+         class="w-full py-3.5 bg-neutral-900 hover:bg-brand-hotpink text-white font-black text-xs uppercase tracking-wider rounded-xl shadow-lg flex items-center justify-center gap-2 transition-transform hover:scale-[1.02]">
+        <i data-lucide="credit-card" class="w-4 h-4"></i>
+        <span>Lanjut ke Checkout</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ======================================================== -->
+  <!-- 14. TOAST NOTIFICATION                                   -->
+  <!-- ======================================================== -->
+  <div id="toast" class="fixed bottom-6 left-6 z-50 bg-neutral-950 text-white px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 transform -translate-y-10 opacity-0 pointer-events-none transition-all duration-300 border border-neutral-800">
+    <div class="w-2 h-2 rounded-full bg-brand-hotpink animate-ping"></div>
+    <span id="toast-message" class="text-xs font-semibold">Produk ditambahkan ke keranjang!</span>
+  </div>
+
+  <!-- Script Modul Keranjang & App -->
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  
+  <script>
+    // Inisialisasi Lucide Icons
+    lucide.createIcons();
+
+    // Data Produk Asli
+    const PRODUCTS = [
+      {
+        id: 1,
+        name: "Volcom Fern Ins Gore-Tex Pullover Jacket Crystal Blue",
+        brand: "Volcom",
+        price: 569999,
+        category: "outerwear",
+        image: "https://cdn.shopify.com/s/files/1/1503/7616/files/volcom-fern-ins-gore-tex-pullover-snow-jacket-crystal-blue-womens-1L_ad58f42f-5ab1-4db7-9560-95dd19a8cf55.jpg?v=1791903270"
+      },
+      {
+        id: 2,
+        name: "Quiksilver Glenbrook Longsleeve Shirt Forest",
+        brand: "Quiksilver",
+        price: 459999,
+        category: "outerwear",
+        image: "https://cdn.shopify.com/s/files/1/1503/7616/files/quiksilver-glenbrook-longsleeve-shirt-forest-01L.jpg?v=1792655445"
+      },
+      {
+        id: 3,
+        name: "Volcom Vital Hydro Pullover Hoodie Black",
+        brand: "Volcom",
+        price: 599000,
+        category: "outerwear",
+        image: "https://cdn.shopify.com/s/files/1/1503/7616/files/volcom-vital-hydro-pullover-hoodie-black3.jpg?v=1792158366"
+      },
+      {
+        id: 4,
+        name: "Volcom Essential Pullover Hoodie Deep Blue",
+        brand: "Volcom",
+        price: 499000,
+        category: "outerwear",
+        image: "https://cdn.shopify.com/s/files/1/1503/7616/files/volcom-essential-pullover-hoodie-deep-blue2.jpg?v=1791988881"
+      },
+      {
+        id: 5,
+        name: "Volcom Billow Loose Fit Jeans Rinse Morre",
+        brand: "Volcom",
+        price: 650000,
+        category: "pants",
+        image: "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-loose-fit-jeans-rinse3-1024x1024.webp"
+      },
+      {
+        id: 6,
+        name: "Volcom Billow Loose Fit Jeans Broken Blue",
+        brand: "Volcom",
+        price: 500000,
+        category: "pants",
+        image: "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-loose-fit-jeans-broken-blue-01-1024x1024.webp"
+      },
+      {
+        id: 7,
+        name: "Volcom Billow 22″ Denim Shorts Desert Dirt Indigo",
+        brand: "Volcom",
+        price: 300000,
+        category: "shorts",
+        image: "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-22-denim-shorts-desert-dirt-indigo-01-1024x1024.webp"
+      },
+      {
+        id: 8,
+        name: "Volcom Billow Short 22″ Shorts Castlerock",
+        brand: "Volcom",
+        price: 299500,
+        category: "shorts",
+        image: "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-short-22-shorts-castlerock3-1024x1024.webp"
+      }
+    ];
+
+    // Sinkronisasi dengan Modul Global SeizaCart
+    function updateCartUI() {
+      const cart = window.SeizaCart ? window.SeizaCart.getItems() : [];
+      const totalQty = window.SeizaCart ? window.SeizaCart.getCount() : 0;
+      const totalPrice = window.SeizaCart ? window.SeizaCart.getTotal() : 0;
+
+      const countEl = document.getElementById('cart-badge');
+      const drawerCount = document.getElementById('cart-item-count');
+      const listEl = document.getElementById('cart-items-list');
+      const emptyState = document.getElementById('cart-empty-state');
+      const totalEl = document.getElementById('cart-total-price');
+
+      if (countEl) countEl.innerText = totalQty;
+      if (drawerCount) drawerCount.innerText = `${totalQty} item`;
+      if (totalEl) totalEl.innerText = formatRupiah(totalPrice);
+
+      if (cart.length === 0) {
+        if (emptyState) emptyState.classList.remove('hidden');
+        if (listEl) listEl.innerHTML = '';
+      } else {
+        if (emptyState) emptyState.classList.add('hidden');
+        if (listEl) {
+          listEl.innerHTML = cart.map(item => `
+            <div class="flex items-center gap-3 p-3 bg-neutral-50 rounded-xl border border-neutral-100">
+              <img src="${item.image}" alt="${item.name}" class="w-14 h-14 object-contain rounded-lg bg-white p-1">
+              <div class="flex-1 min-w-0">
+                <h5 class="text-xs font-bold text-neutral-900 truncate">${item.name}</h5>
+                <span class="text-xs font-black text-brand-hotpink">${formatRupiah(item.price)}</span>
+                <div class="flex items-center gap-2 mt-1.5">
+                  <button onclick="window.SeizaCart.updateQty('${item.itemKey}', -1)" class="w-5 h-5 rounded bg-neutral-200 hover:bg-neutral-300 text-xs font-bold flex items-center justify-center">-</button>
+                  <span class="text-xs font-bold px-1">${item.qty}</span>
+                  <button onclick="window.SeizaCart.updateQty('${item.itemKey}', 1)" class="w-5 h-5 rounded bg-neutral-200 hover:bg-neutral-300 text-xs font-bold flex items-center justify-center">+</button>
+                </div>
+              </div>
+              <button onclick="window.SeizaCart.removeItem('${item.itemKey}')" class="text-neutral-400 hover:text-red-500 p-1">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" /></svg>
+              </button>
+            </div>
+          `).join('');
+        }
+      }
+    }
+
+    // Tambah ke Keranjang
+    function addToCart(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      if (window.SeizaCart) {
+        window.SeizaCart.addItem(product, 'L', '', 1);
+      }
+      showToast(`${product.name.substring(0, 30)}... ditambahkan!`);
+      openCart();
+    }
+
+    window.addEventListener('seiza:cart-updated', updateCartUI);
+    updateCartUI();
+
+    // Buka / Tutup Drawer Keranjang
+    function openCart() {
+      document.getElementById('cart-drawer-overlay').classList.remove('opacity-0', 'pointer-events-none');
+      document.getElementById('cart-drawer-overlay').classList.add('opacity-100');
+      document.getElementById('cart-drawer').classList.remove('translate-x-full');
+    }
+
+    function closeCart() {
+      document.getElementById('cart-drawer-overlay').classList.remove('opacity-100');
+      document.getElementById('cart-drawer-overlay').classList.add('opacity-0', 'pointer-events-none');
+      document.getElementById('cart-drawer').classList.add('translate-x-full');
+    }
+
+    document.getElementById('btn-cart').addEventListener('click', openCart);
+    document.getElementById('btn-close-cart').addEventListener('click', closeCart);
+    document.getElementById('cart-drawer-overlay').addEventListener('click', closeCart);
+
+    // Checkout Langsung via WhatsApp
+    function checkoutViaWhatsApp() {
+      if (cart.length === 0) {
+        alert("Keranjang belanja Anda masih kosong!");
+        return;
+      }
+      let message = "Halo Seiza no Merch, saya ingin melakukan pemesanan:%0A";
+      let total = 0;
+      cart.forEach((item, idx) => {
+        const subtotal = item.price * item.qty;
+        total += subtotal;
+        message += `%0A${idx + 1}. *${item.name}* (x${item.qty}) - ${formatRupiah(subtotal)}`;
+      });
+      message += `%0A%0A*Total Pesanan:* ${formatRupiah(total)}%0A*Alamat Kirim:* (Mohon masukkan alamat)`;
+      window.open(`https://wa.me/6289505972455?text=${message}`, '_blank');
+    }
+
+    // Carousel Slider Logic
+    const slides = document.querySelectorAll('.carousel-slide');
+    const dots = document.querySelectorAll('.slider-dot');
+    let currentSlide = 0;
+    let slideInterval;
+
+    function goToSlide(n) {
+      slides[currentSlide].classList.remove('opacity-100', 'z-10');
+      slides[currentSlide].classList.add('opacity-0', 'z-0');
+      dots[currentSlide].classList.remove('w-8', 'bg-brand-hotpink');
+      dots[currentSlide].classList.add('w-2.5', 'bg-white/40');
+
+      currentSlide = (n + slides.length) % slides.length;
+
+      slides[currentSlide].classList.remove('opacity-0', 'z-0');
+      slides[currentSlide].classList.add('opacity-100', 'z-10');
+      dots[currentSlide].classList.remove('w-2.5', 'bg-white/40');
+      dots[currentSlide].classList.add('w-8', 'bg-brand-hotpink');
+    }
+
+    function nextSlide() { goToSlide(currentSlide + 1); }
+    function prevSlide() { goToSlide(currentSlide - 1); }
+
+    document.getElementById('slider-next').addEventListener('click', () => { nextSlide(); resetInterval(); });
+    document.getElementById('slider-prev').addEventListener('click', () => { prevSlide(); resetInterval(); });
+
+    dots.forEach((dot, idx) => {
+      dot.addEventListener('click', () => { goToSlide(idx); resetInterval(); });
+    });
+
+    function startInterval() {
+      slideInterval = setInterval(nextSlide, 5000);
+    }
+    function resetInterval() {
+      clearInterval(slideInterval);
+      startInterval();
+    }
+    startInterval();
+
+    // Filter Kategori
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const productCards = document.querySelectorAll('.product-card');
+
+    function filterCategory(cat) {
+      filterButtons.forEach(btn => {
+        if (btn.getAttribute('data-category') === cat) {
+          btn.classList.add('bg-neutral-900', 'text-white');
+          btn.classList.remove('bg-neutral-100', 'text-neutral-600');
+        } else {
+          btn.classList.remove('bg-neutral-900', 'text-white');
+          btn.classList.add('bg-neutral-100', 'text-neutral-600');
+        }
+      });
+
+      productCards.forEach(card => {
+        if (cat === 'all' || card.getAttribute('data-category') === cat) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const cat = btn.getAttribute('data-category');
+        filterCategory(cat);
+      });
+    });
+
+    // Real-time Search Filter
+    const searchInput = document.getElementById('search-input');
+    const mobileSearchInput = document.getElementById('mobile-search-input');
+
+    function handleSearch(query) {
+      const q = query.toLowerCase();
+      productCards.forEach(card => {
+        const title = card.querySelector('h4').innerText.toLowerCase();
+        if (title.includes(q)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    if (searchInput) searchInput.addEventListener('input', (e) => handleSearch(e.target.value));
+    if (mobileSearchInput) mobileSearchInput.addEventListener('input', (e) => handleSearch(e.target.value));
+
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('btn-mobile-menu');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Scroll to Top Button Logic
+    const btnScrollTop = document.getElementById('btn-scroll-top');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        btnScrollTop.classList.remove('opacity-0', 'pointer-events-none');
+        btnScrollTop.classList.add('opacity-100');
+      } else {
+        btnScrollTop.classList.remove('opacity-100');
+        btnScrollTop.classList.add('opacity-0', 'pointer-events-none');
+      }
+    });
+
+    btnScrollTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hubungi Kami — Seiza no Merch | Studio & CS</title>
+  <meta name="description" content="Hubungi studio Seiza no Merch di Banjarsari, Surakarta. Layanan pelanggan WhatsApp 24/7, email, dan konsultasi fitting streetwear.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff007f'/><text x='50%' y='68%' font-size='60' font-weight='900' fill='white' text-anchor='middle'>S</text></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              pink: '#ff1493',
+              hotpink: '#ff007f',
+              darkpink: '#d6006c',
+              dark: '#0f0f11',
+              charcoal: '#18181b',
+              accent: '#facc15'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Impact', 'Haettenschweiler', 'Arial Narrow Bold', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .font-urban { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.03em; }
+  </style>
+</head>
+<body class="bg-[#fafafa] text-neutral-900 antialiased selection:bg-brand-hotpink selection:text-white flex flex-col min-h-screen">
+
+  <!-- Header Komponen Reusable -->
+  <div id="seiza-header"></div>
+
+  <!-- Breadcrumbs & Hero Banner -->
+  <section class="bg-neutral-950 text-white py-12 border-b border-neutral-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <nav class="flex items-center gap-2 text-xs text-neutral-400 mb-3">
+        <a href="index.html" class="hover:text-white transition-colors">Home</a>
+        <span>/</span>
+        <span class="text-brand-hotpink font-semibold">Kontak & Studio</span>
+      </nav>
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink block">GET IN TOUCH</span>
+          <h1 class="text-3xl sm:text-5xl font-black uppercase font-urban tracking-tight mt-1">
+            HUBUNGI STUDIO KAMI
+          </h1>
+        </div>
+        <p class="text-neutral-400 text-xs sm:text-sm max-w-md">
+          Konsultasikan rekomendasi ukuran baju, cek ketersediaan stok, info pengiriman, atau ajukan kolaborasi skena streetwear.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Contact Content -->
+  <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-12 w-full">
+    
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      
+      <!-- ============================================== -->
+      <!-- LEFT: CONTACT INFO CHANNELS & MAP              -->
+      <!-- ============================================== -->
+      <div class="lg:col-span-5 space-y-6">
+        
+        <!-- Contact Cards List -->
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-neutral-200/80 shadow-sm space-y-6">
+          <h3 class="font-urban font-black text-xl uppercase tracking-tight pb-3 border-b border-neutral-100">
+            Saluran Resmi
+          </h3>
+
+          <!-- WhatsApp CS -->
+          <a href="https://wa.me/6289505972455?text=Halo%20Seiza%20no%20Merch,%20saya%20ingin%20bertanya" 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="flex items-start gap-4 p-4 rounded-2xl bg-green-50/50 border border-green-200/60 hover:bg-green-100/50 transition-colors group">
+            <div class="w-12 h-12 rounded-xl bg-green-500 text-white flex items-center justify-center flex-shrink-0 shadow-md shadow-green-500/20 group-hover:scale-105 transition-transform">
+              <i data-lucide="message-circle" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-black uppercase text-green-700 tracking-wider">Fast Response (24/7)</span>
+              <h4 class="font-bold text-sm text-neutral-900">+62 895-0597-2455</h4>
+              <p class="text-xs text-neutral-500 mt-0.5">Chat langsung dengan customer service kami untuk order instan.</p>
+            </div>
+          </a>
+
+          <!-- Email -->
+          <a href="mailto:062502047@ush.ac.id" 
+             class="flex items-start gap-4 p-4 rounded-2xl bg-neutral-50 border border-neutral-100 hover:bg-neutral-100/80 transition-colors group">
+            <div class="w-12 h-12 rounded-xl bg-neutral-900 text-white flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+              <i data-lucide="mail" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-black uppercase text-neutral-400 tracking-wider">Email Resmi</span>
+              <h4 class="font-bold text-sm text-neutral-900">062502047@ush.ac.id</h4>
+              <p class="text-xs text-neutral-500 mt-0.5">Untuk pertanyaan formal, proposal kolaborasi, dan kemitraan.</p>
+            </div>
+          </a>
+
+          <!-- Studio Location -->
+          <div class="flex items-start gap-4 p-4 rounded-2xl bg-neutral-50 border border-neutral-100">
+            <div class="w-12 h-12 rounded-xl bg-brand-hotpink/10 text-brand-hotpink flex items-center justify-center flex-shrink-0">
+              <i data-lucide="map-pin" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-black uppercase text-brand-hotpink tracking-wider">Lokasi Studio & Gudang</span>
+              <h4 class="font-bold text-sm text-neutral-900">Banjarsari, Surakarta</h4>
+              <p class="text-xs text-neutral-500 mt-0.5">Area Universitas Sahid Surakarta (USH), Jawa Tengah, Indonesia.</p>
+            </div>
+          </div>
+
+          <!-- Operating Hours -->
+          <div class="pt-4 border-t border-neutral-100 space-y-2">
+            <span class="text-xs font-black uppercase tracking-wider text-neutral-700 block">Jam Operasional CS:</span>
+            <div class="flex justify-between text-xs text-neutral-600">
+              <span>Senin – Sabtu:</span>
+              <span class="font-bold text-neutral-900">09.00 – 21.00 WIB</span>
+            </div>
+            <div class="flex justify-between text-xs text-neutral-600">
+              <span>Minggu & Hari Libur:</span>
+              <span class="font-bold text-neutral-900">10.00 – 18.00 WIB</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed Card -->
+        <div class="bg-white rounded-3xl p-4 border border-neutral-200/80 shadow-sm overflow-hidden">
+          <div class="rounded-2xl overflow-hidden aspect-[16/10] bg-neutral-100 relative">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15818.847585507204!2d110.8123!3d-7.5502!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a168a25c1b691%3A0xc3fa5954627447d2!2sUniversitas%20Sahid%20Surakarta!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <div class="p-3 text-center">
+            <a href="https://maps.google.com/?q=Universitas+Sahid+Surakarta" target="_blank" class="text-xs font-bold text-brand-hotpink hover:underline inline-flex items-center gap-1">
+              <span>Buka di Google Maps</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ============================================== -->
+      <!-- RIGHT: INTERACTIVE CONTACT INQUIRY FORM        -->
+      <!-- ============================================== -->
+      <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 border border-neutral-200/80 shadow-sm space-y-6">
+        <div>
+          <span class="text-xs font-black uppercase tracking-widest text-brand-hotpink block">PESAN LANGSUNG</span>
+          <h3 class="text-2xl sm:text-3xl font-black uppercase font-urban text-neutral-900 mt-1">
+            KIRIMKAN PESAN KE ADMIN
+          </h3>
+          <p class="text-xs sm:text-sm text-neutral-500 mt-1.5 leading-relaxed">
+            Isi formulir di bawah ini untuk mengirim pesan langsung yang terangkum rapi ke WhatsApp atau email kami.
+          </p>
+        </div>
+
+        <form id="contact-inquiry-form" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-neutral-700 mb-1.5">Nama Anda <span class="text-brand-hotpink">*</span></label>
+              <input type="text" 
+                     id="contact-name" 
+                     required 
+                     placeholder="Contoh: Robert Matt" 
+                     class="w-full px-4 py-2.5 bg-neutral-50 focus:bg-white text-xs rounded-xl border border-neutral-200 focus:border-brand-hotpink focus:outline-none transition-colors">
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-neutral-700 mb-1.5">Nomor WhatsApp Aktif <span class="text-brand-hotpink">*</span></label>
+              <input type="tel" 
+                     id="contact-phone" 
+                     required 
+                     placeholder="Contoh: 081234567890" 
+                     class="w-full px-4 py-2.5 bg-neutral-50 focus:bg-white text-xs rounded-xl border border-neutral-200 focus:border-brand-hotpink focus:outline-none transition-colors">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-neutral-700 mb-1.5">Email Anda (Opsional)</label>
+            <input type="email" 
+                   id="contact-email" 
+                   placeholder="Contoh: nama@domain.com" 
+                   class="w-full px-4 py-2.5 bg-neutral-50 focus:bg-white text-xs rounded-xl border border-neutral-200 focus:border-brand-hotpink focus:outline-none transition-colors">
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-neutral-700 mb-1.5">Topik Pertanyaan <span class="text-brand-hotpink">*</span></label>
+            <select id="contact-topic" class="w-full px-4 py-2.5 bg-neutral-50 focus:bg-white text-xs rounded-xl border border-neutral-200 focus:border-brand-hotpink focus:outline-none transition-colors cursor-pointer">
+              <option value="Pemesanan Produk & Stok">Pemesanan Produk & Tanya Stok</option>
+              <option value="Konsultasi Ukuran & Fitting">Konsultasi Ukuran & Rekomendasi Fitting</option>
+              <option value="Info Pengiriman & Resi">Info Pengiriman & Nomor Resi</option>
+              <option value="Kolaborasi Skena & Media">Kolaborasi Skena Skate / Proposal Event</option>
+              <option value="Kritik & Saran">Kritik, Saran & Masukan Lainnya</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-neutral-700 mb-1.5">Pesan atau Pertanyaan Anda <span class="text-brand-hotpink">*</span></label>
+            <textarea id="contact-message" 
+                      required 
+                      rows="4" 
+                      placeholder="Tuliskan pertanyaan atau hal yang ingin Anda sampaikan secara jelas..." 
+                      class="w-full px-4 py-2.5 bg-neutral-50 focus:bg-white text-xs rounded-xl border border-neutral-200 focus:border-brand-hotpink focus:outline-none transition-colors"></textarea>
+          </div>
+
+          <div class="pt-2 flex flex-col sm:flex-row gap-3">
+            <button type="submit" 
+                    class="flex-1 py-3.5 bg-green-500 hover:bg-green-600 text-white font-black text-xs uppercase tracking-wider rounded-xl shadow-lg shadow-green-500/20 flex items-center justify-center gap-2 transition-transform hover:scale-[1.01]">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Kirim Pesan via WhatsApp</span>
+            </button>
+
+            <button type="button" 
+                    onclick="sendViaEmail()" 
+                    class="px-6 py-3.5 bg-neutral-900 hover:bg-neutral-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-colors">
+              Kirim via Email
+            </button>
+          </div>
+        </form>
+
+        <!-- FAQ Helper Notice -->
+        <div class="p-4 rounded-2xl bg-neutral-50 border border-neutral-100 flex items-center justify-between gap-4 text-xs">
+          <div class="flex items-center gap-2 text-neutral-600">
+            <i data-lucide="help-circle" class="w-4 h-4 text-brand-hotpink flex-shrink-0"></i>
+            <span>Butuh jawaban instan seputar ongkir dan garansi tukar ukuran?</span>
+          </div>
+          <a href="faq.html" class="font-bold text-brand-hotpink hover:underline whitespace-nowrap">
+            Buka FAQ →
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Reusable Footer & Drawer & Floating Elements -->
+  <div id="seiza-cart-drawer"></div>
+  <div id="seiza-floating-actions"></div>
+  <div id="seiza-footer"></div>
+
+  <!-- Scripts -->
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/components.js"></script>
+
+  <script>
+    // Form submission handler
+    const form = document.getElementById('contact-inquiry-form');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('contact-name').value.trim();
+        const phone = document.getElementById('contact-phone').value.trim();
+        const topic = document.getElementById('contact-topic').value;
+        const message = document.getElementById('contact-message').value.trim();
+
+        if (!name || !phone || !message) {
+          alert('Mohon isi semua data yang bertanda bintang (*).');
+          return;
+        }
+
+        const waText = `*PESAN KONTAK DARI WEBSITE*%0A--------------------------------%0A• *Nama:* ${name}%0A• *No. WA:* ${phone}%0A• *Topik:* ${topic}%0A%0A*Pesan:*%0A${message}`;
+        window.open(`https://wa.me/6289505972455?text=${waText}`, '_blank');
+      });
+    }
+
+    function sendViaEmail() {
+      const name = document.getElementById('contact-name').value.trim();
+      const topic = document.getElementById('contact-topic').value;
+      const message = document.getElementById('contact-message').value.trim();
+
+      const subject = encodeURIComponent(`[Inquiry Website] ${topic} - ${name}`);
+      const body = encodeURIComponent(`Nama: ${name}\nTopik: ${topic}\n\nPesan:\n${message}`);
+      window.location.href = `mailto:062502047@ush.ac.id?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
