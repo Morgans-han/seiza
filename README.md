@@ -1,1 +1,1 @@
-# seiza
+# seizanomerch
