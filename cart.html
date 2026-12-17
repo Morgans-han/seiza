@@ -228,7 +228,7 @@
               <!-- Info Produk -->
               <div class="sm:col-span-6 flex items-center gap-4">
                 <a href="product-detail.html?slug=${item.slug}" class="w-20 h-20 rounded-xl bg-neutral-50 p-2 border border-neutral-100 flex-shrink-0 block">
-                  <img src="${item.image}" alt="${item.name}" class="w-full h-full object-contain">
+                  <img src="${item.image}" alt="${item.name}" referrerpolicy="no-referrer" onerror="SeizaApp.handleImageError(this, '${item.category || ''}', '${item.brand || ''}')" class="w-full h-full object-contain">
                 </a>
                 <div class="min-w-0">
                   <span class="text-[10px] font-black uppercase text-neutral-400 block">${item.brand}</span>

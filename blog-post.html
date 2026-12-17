@@ -44,11 +44,32 @@
     .font-urban { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.03em; }
     
     /* Typography Style untuk Isi Konten Artikel */
+    .prose-editorial h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #111827;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+    }
     .prose-editorial p {
       font-size: 1.0625rem;
       line-height: 1.85;
       color: #374151;
+      margin-bottom: 1.25rem;
+    }
+    .prose-editorial ul {
+      list-style-type: disc;
+      padding-left: 1.5rem;
       margin-bottom: 1.5rem;
+      color: #374151;
+    }
+    .prose-editorial li {
+      font-size: 1rem;
+      line-height: 1.75;
+      margin-bottom: 0.4rem;
     }
     .prose-editorial strong {
       color: #111827;
@@ -121,13 +142,9 @@
       <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
         <span class="text-xs font-black uppercase tracking-wider text-neutral-500">Bagikan Cerita Ini:</span>
         <div class="flex items-center gap-2">
-          <a id="share-wa-btn" href="#" target="_blank" class="px-4 py-2 bg-green-500 hover:bg-green-600 text-white rounded-xl text-xs font-bold flex items-center gap-1.5 transition-colors">
-            <i data-lucide="message-circle" class="w-4 h-4"></i>
-            <span>WhatsApp</span>
-          </a>
-          <a id="share-x-btn" href="#" target="_blank" class="px-4 py-2 bg-neutral-900 hover:bg-neutral-800 text-white rounded-xl text-xs font-bold flex items-center gap-1.5 transition-colors">
+          <a id="share-x-btn" href="https://twitter.com/intent/tweet" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-neutral-900 hover:bg-neutral-800 text-white rounded-xl text-xs font-bold flex items-center gap-1.5 transition-colors">
             <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            <span>Twitter / X</span>
+            <span>Bagikan ke X</span>
           </a>
           <button id="copy-link-btn" class="px-4 py-2 bg-neutral-100 hover:bg-neutral-200 text-neutral-700 rounded-xl text-xs font-bold flex items-center gap-1.5 transition-colors">
             <i data-lucide="link" class="w-4 h-4"></i>

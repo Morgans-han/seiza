@@ -182,58 +182,6 @@ window.SEIZA_PRODUCTS = [
     "isBestSeller": false
   },
   {
-    "id": 7,
-    "slug": "volcom-billow-22-denim-shorts-desert-dirt-indigo",
-    "name": "Volcom Billow 22″ Denim Shorts Desert Dirt Indigo",
-    "brand": "Volcom",
-    "category": "shorts",
-    "price": 300000,
-    "originalPrice": 450000,
-    "images": [
-      "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-22-denim-shorts-desert-dirt-indigo-01-1024x1024.webp"
-    ],
-    "sizes": ["30", "32", "34", "36"],
-    "colors": ["Desert Dirt Indigo"],
-    "description": "Celana pendek denim berpotongan longgar dengan outseam 22 inci yang jatuh di bawah lutut.",
-    "features": [
-      "Outseam panjang 22 inci (di bawah lutut)",
-      "Efek pewarnaan dirty wash vintage",
-      "Material denim 100% katun kokoh",
-      "Label tenun signature di saku belakang"
-    ],
-    "stock": 13,
-    "rating": 5.0,
-    "reviewCount": 27,
-    "isNew": true,
-    "isBestSeller": true
-  },
-  {
-    "id": 8,
-    "slug": "volcom-billow-short-22-shorts-castlerock",
-    "name": "Volcom Billow Short 22″ Shorts Castlerock",
-    "brand": "Volcom",
-    "category": "shorts",
-    "price": 299500,
-    "originalPrice": 420000,
-    "images": [
-      "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-short-22-shorts-castlerock3-1024x1024.webp"
-    ],
-    "sizes": ["30", "32", "34"],
-    "colors": ["Castlerock Grey"],
-    "description": "Pilihan warna abu-abu batu kusam (castlerock) untuk tampilan monokrom grunge.",
-    "features": [
-      "Warna abu-abu fade vintage",
-      "Potongan baggy relaxed",
-      "Kantung saku dalam",
-      "Jahitan bartack penguat"
-    ],
-    "stock": 17,
-    "rating": 5.0,
-    "reviewCount": 11,
-    "isNew": false,
-    "isBestSeller": false
-  },
-  {
     "id": 9,
     "slug": "dc-court-graffik-shoes-black-lime-beveled-lime",
     "name": "DC Court Graffik Shoes – Black/Lime Beveled/Lime",
@@ -980,7 +928,7 @@ window.SEIZA_CATEGORIES = [
     "name": "JACKET & HOODIE",
     "slug": "outerwear",
     "description": "Pullover jacket, heavyweight hoodie, chore coat, dan flannel overshirt.",
-    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Picsart_26-10-28_20-17-48-2891.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/1503/7616/files/carhartt-wip-og-chore-coat-deep-night-black-rinsed-01.jpg?v=1771924638",
     "productCount": 7
   },
   {
@@ -988,23 +936,15 @@ window.SEIZA_CATEGORIES = [
     "name": "PANTS & DENIM",
     "slug": "pants",
     "description": "Baggy jeans, loose chinos, dan cargo pants dengan fleksibilitas tinggi.",
-    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-loose-fit-jeans-bone-01L.webp",
+    "image": "https://cdn.shopify.com/s/files/1/1503/7616/files/dc-baggy-carpenter-jeans-indigo-light-01.jpg?v=1770218563",
     "productCount": 9
-  },
-  {
-    "id": "shorts",
-    "name": "DENIM SHORTS",
-    "slug": "shorts",
-    "description": "Celana pendek denim baggy 22 inci untuk kebebasan gerak maksimal.",
-    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-22-denim-shorts-desert-dirt-indigo-01-1024x1024.webp",
-    "productCount": 2
   },
   {
     "id": "caps",
     "name": "CAPS & HEADWEAR",
     "slug": "caps",
     "description": "Snapback, 5-panel camp hat, trucker mesh, dan beanie skateboard.",
-    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Picsart_26-10-28_20-32-33-2451.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/1503/7616/files/4a692b0d-6a5a-4553-8ed3-7d3b1a183987.jpg?v=1741783744",
     "productCount": 6
   },
   {
@@ -1012,7 +952,7 @@ window.SEIZA_CATEGORIES = [
     "name": "SKATE SHOES",
     "slug": "shoes",
     "description": "Sepatu skate performa tinggi dengan sol karet vulkanisir cengkeram kuat.",
-    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Sepatu-Running-Nb-Rebel-V5-Urgent-Red_White-Mens.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/1503/7616/files/vans-skate-old-skool-36-shoes-classic-blue-01L.jpg?v=1788871875",
     "productCount": 8
   }
 ];
@@ -1023,32 +963,59 @@ window.SEIZA_ARTICLES = [
     "slug": "the-locut-andy-anderson-etnies",
     "title": "The Locut colourway by Andy Anderson",
     "category": "SKATE VIDEO",
-    "date": "28 Oktober 2026",
-    "author": "Seiza Editorial Team",
-    "excerpt": "The Locut x Andy Anderson menghidupkan kembali siluet etnies klasik era '90-an melalui sudut pandang salah satu skater paling inovatif dalam sejarah kultur skate.",
+    "date": "Oktober 2026",
+    "author": "SeizAcievment • Andy Anderson x etnies",
+    "excerpt": "The Locut x Andy Anderson reimagines a classic ’90s etnies silhouette through the lens of one of the most innovative skaters in our culture.",
     "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/maxresdefault_1_0d899396-c3a1-4417-b4a5-ac86d8c77e23-1024x576.webp",
-    "readTime": "4 menit baca"
+    "readTime": "4 menit baca",
+    "content": "<div class=\"aspect-video rounded-2xl overflow-hidden bg-neutral-950 mb-8 shadow-lg\"><iframe class=\"w-full h-full\" src=\"https://www.youtube.com/embed/jdSUOATXqhg\" title=\"The Locut colorway by Andy Anderson\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><em>The Locut x Andy Anderson reimagines a classic ’90s etnies silhouette through the lens of one of the most innovative skaters in our culture.</em></p><p>Andy Anderson is a Canadian professional skateboarder originally from White Rock, British Columbia, and now based in Venice Beach, California, celebrated as one of the most original riders of his generation. He blends the freestyle tricks of skateboarding’s early decades with modern street, park, and vert skating.</p><h3>Penampilan Khas Andy Anderson</h3><p>Sepanjang video, Andy mengenakan gaya ikoniknya: helm pelindung kepala berwarna hitam, kaus putih polos, celana kargo berwarna zaitun (olive), dan sepatu Etnies Locut putih/abu-abu. Ia juga menggunakan papan skate dengan bentuk ujung (nose dan tail) yang unik dan asimetris, yang sangat mendukung gaya seluncurnya yang menggabungkan freestyle klasik dan street skating modern.</p><h3>Rangkaian Aksi dan Lokasi (Berdasarkan Kronologi)</h3><p><strong>Persiapan Santai [00:00 – 00:05]</strong> Video dibuka dengan suasana kasual saat Andy keluar dari teras sebuah rumah. Ia tampak menyapa beberapa ekor anjing peliharaan dan mengobrol singkat dengan rekannya sebelum mulai berseluncur.</p><p><strong>Sesi Tepi Pantai [00:06 – 00:27 &amp; 01:25 – 01:45]</strong> Berlatar belakang pohon palem, pasir, dan jalur pejalan kaki tepi pantai, Andy memamerkan kontrol papannya yang sangat teknis. Kamera menyorot tajam ke arah kakinya untuk memperlihatkan detail sepatu Etnies Locut saat ia melakukan trik manual (menyeimbangkan papan hanya dengan dua roda), kickflip, serta putaran rotasi tubuh dan papan yang sangat mulus di permukaan datar maupun di atas ledge (beton pembatas).</p><p><strong>Kreativitas di Rintangan Kota [00:28 – 01:24]</strong> Fokus berpindah ke area perumahan dan jalanan kota biasa, di mana Andy mengubah fasilitas umum menjadi arena skate. Beberapa trik menonjol di bagian ini meliputi:</p><ul><li>Melakukan ollie (lompatan) presisi melewati jejeran tempat sampah biru.</li><li>Meluncur dan melakukan grind (menggesek bagian bawah papan) pada pinggiran trotoar, termasuk di sudut sempit dekat sebuah hidran kuning.</li><li>Menuruni anak tangga beton dan meluncur cepat di celah-celah trotoar perumahan sembari sesekali berpapasan dengan warga sekitar, seperti seorang wanita yang sedang mengajak jalan anjingnya.</li></ul><p><strong>Klimaks Lompatan Mobil [01:59 – 02:12]</strong> Puncak dari video ini terjadi di sebuah area parkir terbuka. Terdapat sebuah mobil convertible (atap terbuka) berwarna merah yang diparkir, dengan sebuah tanjakan kayu (ramp) kecil diletakkan tepat di belakangnya. Andy meluncur dengan kecepatan tinggi, menghantam tanjakan tersebut, lalu terbang melompati bagian belakang mobil merah itu, dan berhasil mendarat dengan bersih di atas aspal tanpa terjatuh.</p><p><strong>Penutup [02:13 – 02:17]</strong> Setelah pendaratan epik tersebut, layar menggelap dan menampilkan logo khusus Andy Anderson (desain dua cincin yang saling terkait membentuk huruf ‘A’) yang kemudian bertransisi menjadi logo merek Etnies.</p><p>Secara keseluruhan, video ini dirancang sebagai “katalog berjalan” yang membuktikan bahwa sepatu tersebut memiliki daya cengkeram (grip) dan ketahanan yang mumpuni untuk mengeksekusi trik-trik yang sangat teknis maupun benturan keras di jalanan.</p>"
   },
   {
     "id": 2,
     "slug": "vans-temperatures-rising",
     "title": "Vans – Temperature’s Rising",
     "category": "VANS TEAM",
-    "date": "25 Oktober 2026",
-    "author": "Skate Correspondent",
-    "excerpt": "Dibintangi oleh Lucien Gourdal, Antoine Laurent, Martino Cattaneo, dan Axel Cruysberghs dalam tour jalanan Eropa beroktan tinggi.",
+    "date": "Oktober 2026",
+    "author": "SeizAcievment • Vans Europe",
+    "excerpt": "Starring: Lucien Gourdal, Antoine Laurent, Matteo Vandeputte. Featuring: Martino Cattaneo, Alexey Krasniy, Axel Cruysberghs, dan 12 lainnya.",
     "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/maxresdefault_f961c099-296a-4605-8132-c3277800039d-1024x576.jpg",
-    "readTime": "3 menit baca"
+    "readTime": "5 menit baca",
+    "content": "<div class=\"aspect-video rounded-2xl overflow-hidden bg-neutral-950 mb-8 shadow-lg\"><iframe class=\"w-full h-full\" src=\"https://www.youtube.com/embed/rDzuEbZMqx0\" title=\"Vans – Temperature's Rising\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>Starring:</strong> Lucien Gourdal, Antoine Laurent and Matteo Vandeputte.</p><p><strong>Featuring:</strong> Martino Cattaneo, Alexey Krasniy, Axel Cruysberghs, Notis Aggelis, Simon Hallberg, Vanessa Konte, Helena Long, Victor “Doobie” Pellegrin, Daniel “Schianta” Lepori, Willow Voges Fernandes, Jordan Thackeray, Moa Zander, Rob Maatman, Bjarne Tjøtta, Chris Pfanner.</p><p><strong>Filmed by:</strong> Mike Hristov, Max Pack, Jack Thompson, Jon Wolf, Elliot Bonnabel, Arthur Le Duc, Nico Uhler, Harry Billiet, Luc Mazieres, Achille Isnard, Etienne Turnbull, Daniel Bexten, Moritz Ueberall.</p><h3>1. Sinematografi dan Vibe (Gaya Visual)</h3><p>Video ini memiliki gaya penyuntingan (editing) yang sangat mentah dan otentik. Pembuat video secara apik menggabungkan rekaman beresolusi tinggi menggunakan lensa fisheye (untuk menangkap aksi sedekat mungkin) dengan selingan potongan video bergaya kamera film seluloid jadul (efek vintage 8mm atau 16mm). Potongan bergaya retro ini banyak digunakan untuk menyorot “di balik layar”, seperti saat tim sedang bersantai, tertawa bersama, bepergian di jalanan Eropa, atau sekadar melakukan hal-hal konyol di luar papan skate.</p><h3>2. Aksi Skateboard yang Ekstrem dan Beragam</h3><p>Alih-alih bermain di skatepark buatan, para skater di video ini benar-benar memanfaatkan fasilitas kota atau street spots. Mereka “menghajar” berbagai rintangan ekstrem seperti:</p><ul><li>Melompati belasan anak tangga beton (stair sets) yang tinggi.</li><li>Meluncur (grinding &amp; sliding) di atas pegangan tangga besi (handrails) yang panjang dan curam.</li><li>Melakukan trik di atas dinding beton miring (banks), rintangan trotoar, hingga berseluncur di sebuah kolam renang kering yang terbengkalai.</li></ul><p>Beberapa skater yang mendapatkan sorotan khusus dan namanya dimunculkan di layar antara lain Lucien Gourdal, Antoine Laurent, hingga bagian penutup (ender) yang diisi oleh Matteo Vandeputte. Setiap skater membawa gaya yang berbeda, ada yang mengandalkan kecepatan, ada pula yang berfokus pada trik teknis yang rumit.</p><h3>3. Realita Street Skating: Jatuh dan Bangkit (Bails)</h3><p>Salah satu elemen terbaik dari video ini adalah kejujurannya. Video ini tidak hanya memamerkan momen-momen sempurna, tetapi juga memperlihatkan proses menyakitkannya. Anda akan melihat banyak adegan jatuh yang keras (bails), rasa frustrasi saat trik gagal berkali-kali, papan skate yang tak sengaja terlempar ke sungai, hingga cedera ringan.</p><p>Namun, penderitaan tersebut membuat momen keberhasilannya terasa jauh lebih memuaskan. Setiap kali seorang skater berhasil mendaratkan trik yang sangat sulit setelah jatuh berkali-kali, seluruh kru Vans yang menonton langsung berlarian, bersorak, dan berpelukan merayakannya. Ini menunjukkan solidaritas dan persahabatan yang kental di komunitas skate.</p><h3>4. Soundtrack yang Emosional</h3><p>Musik yang digunakan memberikan transisi emosi yang dinamis sepanjang video. Mulai dari lagu rock/punk yang membakar semangat untuk trik-trik cepat, lagu berbahasa Jerman (Halt Dich An Deiner Liebe Fest), hingga beralih ke lagu country/folk yang melankolis dan santai di pertengahan hingga akhir video (salah satunya lagu “Angel from Montgomery”). Pilihan musik ini memberikan nuansa nostalgia yang emosional.</p><p><strong>Kesimpulan:</strong> Jika video Andy Anderson sebelumnya adalah “katalog berjalan” untuk memamerkan spesifikasi sepatu, video “Vans – Temperature’s Rising” ini adalah sebuah surat cinta untuk gaya hidup street skateboarding. Video ini menceritakan tentang perjalanan, persahabatan, rasa sakit, dan kepuasan menaklukkan rintangan jalanan bersama teman-teman.</p>"
   },
   {
     "id": 3,
     "slug": "lawrence-ravail-reunion-part",
     "title": "Lawrence Ravail’s “Réunion” Part!",
     "category": "STREET CLIP",
-    "date": "20 Oktober 2026",
-    "author": "Seiza Editorial Team",
-    "excerpt": "Bermodalkan pop dan power luar biasa, Lawrence mengguncang spot-spot legendaris mulai dari Perancis hingga San Francisco dengan trik penutup di Clipper.",
+    "date": "Oktober 2026",
+    "author": "SeizAcievment • Thrasher Feature",
+    "excerpt": "Armed with pop and power, Lawrence sends shockwaves from France to San Francisco and stomps an absolute bombshell at Clipper.",
     "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/maxresdefault_1_62ec3c65-0d52-4153-9180-cb0f824e4a65-1024x576.webp",
-    "readTime": "5 menit baca"
+    "readTime": "4 menit baca",
+    "content": "<div class=\"aspect-video rounded-2xl overflow-hidden bg-neutral-950 mb-8 shadow-lg\"><iframe class=\"w-full h-full\" src=\"https://www.youtube.com/embed/p6H-Q_pXUec\" title=\"Lawrence Ravail's Réunion Part\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><h3>1. Penjelajahan Spot Ikonik Dunia</h3><p>Video ini memperlihatkan Lawrence berseluncur di berbagai kota besar lintas negara. Dua lokasi yang paling mencolok dari cuplikan videonya adalah:</p><ul><li><strong>San Francisco, AS:</strong> Terlihat dari kilasan Jembatan Golden Gate di awal video, serta jalanan perumahan yang sangat menurun dan berbukit yang menjadi ciri khas kota tersebut.</li><li><strong>Paris, Prancis:</strong> Di pertengahan video, Lawrence melakukan trik di area plaza terbuka yang luas dengan latar belakang Menara Eiffel yang sangat jelas, disaksikan oleh banyak pejalan kaki dan turis.</li></ul><h3>2. Gaya Skateboard (Street Skating yang Agresif dan Cepat)</h3><p>Lawrence memiliki gaya skating yang sangat bertenaga, cepat, dan tidak ragu-ragu untuk menghadapi rintangan dengan risiko tinggi. Fokus utamanya di video ini adalah gap (lompatan jarak jauh) dan handrails (pegangan tangga). Beberapa aksi utamanya meliputi:</p><ul><li>Melompati tempat sampah logam tinggi yang ada di tengah trotoar jalanan Eropa.</li><li>Meluncur cepat menuruni anak tangga beton (stair sets) panjang.</li><li>Melakukan berbagai variasi grind dan slide di atas pegangan tangga besi yang sangat curam, baik di area perumahan maupun fasilitas umum.</li><li>Melakukan trik di atas ledge (beton pembatas) di area perkotaan yang padat aktivitas warga.</li></ul><h3>3. Gaya Pakaian (Skate Fashion)</h3><p>Sesuai dengan tren streetwear skate modern, Lawrence tampil dengan pakaian serba longgar (baggy). Sepanjang video ia sering berganti pakaian, mulai dari celana jeans baggy yang dipadukan dengan hoodie gelap, jaket tracksuit hijau-putih retro, jersey olahraga bermotif biru hitam, hingga kaus oranye terang di rintangan tangga terakhirnya (ender).</p><h3>4. Vibe dan Pengambilan Gambar</h3><p>Khas rilisan Thrasher, sinematografi dalam video ini sangat intens dan profesional. Pengambilan gambar terus berganti antara lensa fisheye—untuk memberi kesan cepat dan dekat dengan putaran roda papannya—serta sudut pandang kamera jauh (long lens) yang diposisikan sedemikian rupa untuk memperlihatkan seberapa tinggi dan jauh rintangan yang sedang ia lompati.</p><p>Secara keseluruhan, “Réunion” adalah portofolio video skateboard tingkat profesional yang sangat padat, memamerkan dedikasi Lawrence Ravail dalam bepergian ke berbagai negara hanya untuk mencari dan menaklukkan rintangan jalanan yang paling ekstrem.</p>"
+  },
+  {
+    "id": 4,
+    "slug": "hip-hop-clothing-urban-streetwear",
+    "title": "Hip Hop Clothing: Express Your Style Through Urban Streetwear",
+    "category": "FASHION CULTURE",
+    "date": "November 2026",
+    "author": "SeizAcievment • Caliroots Inspiration",
+    "excerpt": "Hip hop clothing has been a central part of streetwear culture since its inception.",
+    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Hip_Hop_Clothing__Express_Your_Style_Through_Urban_Streetwear_1200x.webp",
+    "readTime": "5 menit baca",
+    "content": "<h3>Menggali Akar Streetwear: Pengaruh Kultur Hip-Hop dan Cara Berekspresi Lewat Pakaian</h3><p>Bicara soal streetwear, kita nggak bisa lepas dari sejarah panjang yang membentuknya. Gaya berpakaian ini bukan tiba-tiba muncul di panggung runway atau etalase toko mewah. Streetwear lahir dan bernapas di jalanan, digerakkan oleh kultur hip-hop, skateboard, dan seni urban yang meledak di akhir era 1970-an hingga 1980-an.</p><p>Bagi para pionir di masa itu, pakaian bukan sekadar penutup tubuh. Pakaian adalah kanvas untuk menunjukkan attitude, energi, dan identitas diri tanpa harus banyak bicara.</p><h3>Kultur Hip-Hop sebagai Fondasi Utama</h3><p>Musisi hip-hop dan b-boys di New York adalah salah satu ikon gaya pertama yang mempopulerkan gaya santai namun punya karakter kuat. Mereka mulai bereksperimen dengan pakaian berpotongan oversized, memadukan pakaian olahraga dengan elemen fashion yang mencolok.</p><p>Masuk ke era 90-an, artis-artis legendaris membawa gaya ini ke panggung mainstream. Penggemar mulai meniru gaya idola mereka, mengubah streetwear yang dulunya bergaya underground menjadi kultur pop global. Hingga kini, semangat awal dari gaya jalanan ini tetap dipertahankan: keaslian dan keberanian untuk tampil beda.</p><h3>Item Kunci dalam Gaya Hip-Hop x Streetwear</h3><p>Untuk membangun tampilan streetwear yang otentik, ada beberapa fashion item yang sejarahnya sangat lekat dengan kultur ini:</p><ul><li><strong>Hoodie &amp; Kaos Oversized:</strong> Selain nyaman, ukurannya yang longgar memberikan kebebasan bergerak. Desain grafis yang berani di atas kaos atau hoodie sering kali menjadi pusat perhatian (statement piece).</li><li><strong>Celana Baggy:</strong> Siluet lebar pada celana adalah ciri khas gaya 90-an yang kini kembali mendominasi tren.</li><li><strong>Sneakers Klasik:</strong> Sepatu sneakers selalu menjadi pondasi dari keseluruhan look. Tampilan outfit dari atas sampai bawah baru terasa lengkap dengan pilihan sneakers yang tepat.</li><li><strong>Aksesori Pelengkap:</strong> Mulai dari snapback, beanie, hingga kalung, aksesori memberi sentuhan personal yang membedakan gayamu dengan orang lain.</li></ul><h3>Membangun Gaya dengan Sentuhan SEIZA NO MERCH</h3><p>Mengadaptasi gaya streetwear ke dalam lemari pakaian harian sebenarnya tentang menemukan keseimbangan antara kenyamanan dan niat untuk tampil stand out. Kamu nggak perlu memakai brand mewah dari ujung kepala sampai ujung kaki. Kuncinya ada di mix-and-match.</p><p>Di <strong>SEIZA NO MERCH</strong>, kami membawa semangat kebebasan berekspresi itu ke dalam setiap katalog produk kami. Kombinasi warna ikonik hitam, putih, dan merah pada desain kami bukan sekadar pilihan palet; warna-warna ini melambangkan keberanian, ketegasan, dan jiwa urban yang kuat.</p><p>Kamu bisa memadukan kaos oversized dari SEIZA NO MERCH dengan celana cargo lebar dan sneakers favoritmu. Tambahkan luaran atau layering kalau kamu butuh dimensi lebih pada outfit saat nongkrong atau jalan di malam hari.</p><p>Seperti kata legenda streetwear Dapper Dan, <em>“Fashion hip-hop (dan streetwear) bukan cuma soal pakaian, ini soal gaya hidup. Ini adalah cara mengekspresikan siapa dirimu tanpa mengucapkan sepatah kata pun.”</em></p><p class=\"text-xs text-neutral-400\">Sumber inspirasi: caliroots.com/pages/inspiration/hip-hop-clothing-express-your-style-through-urban-streetwear</p>"
+  },
+  {
+    "id": 5,
+    "slug": "apa-itu-streetwear-panduan-lengkap",
+    "title": "Apa itu Streetwear? Pengertian, Karakteristik, dan Contoh Brand Lokal",
+    "category": "LOCAL GUIDE",
+    "date": "November 2026",
+    "author": "SeizAcievment • Editorial",
+    "excerpt": "streetwear yang sangat populer di kalangan penggemar fashion beberapa tahun belakangan. Apa itu streetwear?",
+    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/1792046983.png",
+    "readTime": "6 menit baca",
+    "content": "<h3>Apa Itu Streetwear? Mengenal Gaya Fashion yang Menjadi Identitas Anak Muda</h3><p>Streetwear bukan sekadar gaya berpakaian, tetapi telah berkembang menjadi bagian dari budaya dan identitas anak muda di seluruh dunia. Berawal dari budaya jalanan seperti skateboard, hip-hop, graffiti, hingga komunitas urban pada era 1980-an, streetwear kini menjadi salah satu aliran fashion paling berpengaruh. Banyak brand ternama menggabungkan unsur seni, musik, dan gaya hidup ke dalam setiap koleksi mereka sehingga pakaian tidak hanya berfungsi sebagai penutup tubuh, tetapi juga sebagai media untuk mengekspresikan diri.</p><p>Saat ini, streetwear semakin populer karena menawarkan kebebasan dalam memadukan berbagai outfit tanpa terikat aturan fashion yang kaku. Kaos oversized, hoodie, celana baggy, cargo pants, sneakers, dan aksesori seperti topi atau tas menjadi item yang sering digunakan untuk menciptakan tampilan yang santai namun tetap stylish.</p><h3>Sejarah Singkat Streetwear</h3><p>Streetwear lahir dari komunitas skateboard dan peselancar di California, Amerika Serikat. Pada awalnya, pakaian yang digunakan lebih mengutamakan kenyamanan untuk menunjang aktivitas sehari-hari. Seiring berkembangnya budaya hip-hop di New York, gaya ini mulai dipadukan dengan pakaian longgar, sepatu sneakers, serta grafis yang mencolok.</p><p>Memasuki tahun 1990-an hingga 2000-an, berbagai brand streetwear mulai dikenal secara global melalui kolaborasi dengan musisi, atlet, dan seniman. Hingga sekarang, streetwear telah menjadi bagian dari industri fashion dunia tanpa kehilangan ciri khasnya sebagai simbol kreativitas dan kebebasan berekspresi.</p><h3>Ciri-Ciri Fashion Streetwear</h3><p>Streetwear memiliki beberapa karakteristik yang membuatnya mudah dikenali, antara lain:</p><ul><li>Menggunakan potongan pakaian yang longgar atau oversized.</li><li>Memadukan kenyamanan dengan tampilan yang keren.</li><li>Menggunakan desain grafis, logo, atau ilustrasi sebagai daya tarik utama.</li><li>Didominasi warna netral seperti hitam, putih, abu-abu, serta warna-warna berani seperti merah atau hijau.</li><li>Mengandalkan sneakers sebagai pelengkap outfit.</li></ul><p>Gaya ini tidak memiliki aturan baku sehingga setiap orang bebas menciptakan kombinasi yang sesuai dengan karakter masing-masing.</p><h3>Item Fashion yang Wajib Dimiliki</h3><p><strong>Kaos Oversized:</strong> Kaos oversized merupakan ikon utama streetwear karena memberikan kesan santai sekaligus modern. Desain grafis pada bagian depan atau belakang sering menjadi nilai tambah yang membuat outfit lebih menarik.</p><p><strong>Hoodie dan Sweatshirt:</strong> Hoodie menjadi pilihan favorit karena nyaman digunakan di berbagai suasana. Selain cocok dipakai sendiri, hoodie juga mudah dipadukan dengan jaket atau outer lainnya.</p><p><strong>Cargo Pants dan Baggy Pants:</strong> Celana dengan potongan longgar memberikan kenyamanan sekaligus memperkuat nuansa streetwear. Cargo pants dengan kantong besar juga menambah kesan utilitas yang sedang menjadi tren.</p><p><strong>Sneakers:</strong> Sepatu sneakers menjadi elemen yang hampir selalu hadir dalam outfit streetwear. Model klasik hingga modern sama-sama dapat digunakan selama sesuai dengan keseluruhan tampilan.</p><p><strong>Aksesori:</strong> Topi, tote bag, sling bag, hingga kalung sederhana dapat menjadi pelengkap yang membuat outfit terlihat lebih hidup tanpa berlebihan.</p><h3>Cara Memadukan Outfit Streetwear</h3><ul><li>Gunakan kaos oversized dengan cargo pants dan sneakers putih untuk tampilan kasual.</li><li>Padukan hoodie hitam dengan celana baggy serta topi agar terlihat lebih edgy.</li><li>Pilih warna monokrom seperti hitam, putih, dan abu-abu untuk menciptakan kesan minimalis.</li><li>Tambahkan satu item yang mencolok, seperti jaket grafis atau sneakers berwarna cerah, sebagai fokus utama penampilan.</li></ul><p>Yang terpenting adalah tetap mengutamakan kenyamanan karena streetwear lahir dari budaya yang mengedepankan kebebasan bergerak.</p><h3>Mengapa Streetwear Digemari Anak Muda?</h3><p>Popularitas streetwear tidak lepas dari pengaruh media sosial, musisi, atlet, dan kreator konten yang sering mengenakan gaya ini. Selain itu, streetwear memberikan ruang bagi setiap orang untuk menunjukkan kepribadian tanpa harus mengikuti standar fashion tertentu.</p><p>Banyak orang memilih streetwear karena mudah digunakan dalam berbagai aktivitas, mulai dari nongkrong bersama teman, menghadiri konser, hingga sekadar beraktivitas sehari-hari. Fleksibilitas inilah yang membuat gaya ini terus bertahan dan berkembang mengikuti tren zaman.</p>"
   }
 ];

@@ -61,6 +61,7 @@
 
     const mainImg = document.getElementById('main-product-image');
     if (mainImg) {
+      mainImg.onerror = () => SeizaApp.handleImageError(mainImg, currentProduct.category, currentProduct.brand);
       mainImg.src = images[0];
       mainImg.alt = currentProduct.name;
     }

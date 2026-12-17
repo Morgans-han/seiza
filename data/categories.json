@@ -4,7 +4,7 @@
     "name": "JACKET & HOODIE",
     "slug": "outerwear",
     "description": "Pullover jacket, heavyweight hoodie, chore coat, dan flannel overshirt.",
-    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Picsart_26-10-28_20-17-48-2891.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/1503/7616/files/carhartt-wip-og-chore-coat-deep-night-black-rinsed-01.jpg?v=1771924638",
     "productCount": 7
   },
   {
@@ -12,23 +12,15 @@
     "name": "PANTS & DENIM",
     "slug": "pants",
     "description": "Baggy jeans, loose chinos, dan cargo pants dengan fleksibilitas tinggi.",
-    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-loose-fit-jeans-bone-01L.webp",
+    "image": "https://cdn.shopify.com/s/files/1/1503/7616/files/dc-baggy-carpenter-jeans-indigo-light-01.jpg?v=1770218563",
     "productCount": 9
-  },
-  {
-    "id": "shorts",
-    "name": "DENIM SHORTS",
-    "slug": "shorts",
-    "description": "Celana pendek denim baggy 22 inci untuk kebebasan gerak maksimal.",
-    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-22-denim-shorts-desert-dirt-indigo-01-1024x1024.webp",
-    "productCount": 2
   },
   {
     "id": "caps",
     "name": "CAPS & HEADWEAR",
     "slug": "caps",
     "description": "Snapback, 5-panel camp hat, trucker mesh, dan beanie skateboard.",
-    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Picsart_26-10-28_20-32-33-2451.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/1503/7616/files/4a692b0d-6a5a-4553-8ed3-7d3b1a183987.jpg?v=1741783744",
     "productCount": 6
   },
   {
@@ -36,7 +28,7 @@
     "name": "SKATE SHOES",
     "slug": "shoes",
     "description": "Sepatu skate performa tinggi dengan sol karet vulkanisir cengkeram kuat.",
-    "image": "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/Sepatu-Running-Nb-Rebel-V5-Urgent-Red_White-Mens.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/1503/7616/files/vans-skate-old-skool-36-shoes-classic-blue-01L.jpg?v=1788871875",
     "productCount": 8
   }
 ]

@@ -69,13 +69,9 @@
     const currentUrl = encodeURIComponent(window.location.href);
     const title = encodeURIComponent(currentArticle.title);
 
-    const shareWa = document.getElementById('share-wa-btn');
     const shareX = document.getElementById('share-x-btn');
     const copyLink = document.getElementById('copy-link-btn');
 
-    if (shareWa) {
-      shareWa.href = `https://wa.me/?text=${title}%20${currentUrl}`;
-    }
     if (shareX) {
       shareX.href = `https://twitter.com/intent/tweet?text=${title}&url=${currentUrl}`;
     }

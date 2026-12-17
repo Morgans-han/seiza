@@ -265,7 +265,7 @@
         if (listEl) {
           listEl.innerHTML = cart.map(item => `
             <div class="flex items-center gap-3 p-3 bg-neutral-50 rounded-xl border border-neutral-100">
-              <img src="${item.image}" alt="${item.name}" class="w-14 h-14 object-contain rounded-lg bg-white p-1">
+              <img src="${item.image}" alt="${item.name}" referrerpolicy="no-referrer" onerror="if(window.SeizaApp)SeizaApp.handleImageError(this,'${item.category || ''}','${item.brand || ''}')" class="w-14 h-14 object-contain rounded-lg bg-white p-1">
               <div class="flex-1 min-w-0">
                 <h5 class="text-xs font-bold text-neutral-900 truncate">${item.name}</h5>
                 <div class="text-[11px] text-neutral-500 font-medium">Size: ${item.size}</div>
@@ -344,26 +344,35 @@
                 <li><a href="jacket.html" class="hover:text-brand-hotpink transition-colors">JACKET & Outerwear</a></li>
                 <li><a href="caps.html" class="hover:text-brand-hotpink transition-colors">CAPS (Topi & Beanie)</a></li>
                 <li><a href="pants.html" class="hover:text-brand-hotpink transition-colors">PANTS & Baggy Denim</a></li>
-                <li><a href="shop.html?category=shorts" class="hover:text-brand-hotpink transition-colors">DENIM SHORTS</a></li>
                 <li><a href="shop.html" class="hover:text-brand-hotpink transition-colors">Semua Produk →</a></li>
               </ul>
             </div>
 
-            <!-- Hubungi Kami -->
+            <!-- Hubungi Kami (2 Divisi: Produk & Service) -->
             <div>
               <h4 class="font-urban font-black text-sm uppercase tracking-wider mb-4 text-neutral-200">HUBUNGI KAMI</h4>
               <ul class="space-y-3 text-xs text-neutral-400">
                 <li class="flex items-start gap-2">
-                  <i data-lucide="map-pin" class="w-4 h-4 text-brand-hotpink flex-shrink-0 mt-0.5"></i>
-                  <span>Banjarsari, Surakarta, Jawa Tengah (Area USH)</span>
+                  <i data-lucide="package" class="w-4 h-4 text-brand-hotpink flex-shrink-0 mt-0.5"></i>
+                  <a href="contact.html#kontak-produk" class="hover:text-white transition-colors">
+                    <span class="block text-neutral-200 font-semibold">01. Kontak Produk</span>
+                    <span>Tanya stok, sizing &amp; fitting</span>
+                  </a>
+                </li>
+                <li class="flex items-start gap-2">
+                  <i data-lucide="headphones" class="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5"></i>
+                  <a href="contact.html#kontak-service" class="hover:text-white transition-colors">
+                    <span class="block text-neutral-200 font-semibold">02. Kontak Service</span>
+                    <span>Resi, retur &amp; klaim garansi</span>
+                  </a>
                 </li>
                 <li class="flex items-center gap-2">
-                  <i data-lucide="phone" class="w-4 h-4 text-green-400 flex-shrink-0"></i>
-                  <a href="tel:6289505972455" class="hover:text-white font-medium">+62 895-0597-2455</a>
-                </li>
-                <li class="flex items-center gap-2">
-                  <i data-lucide="mail" class="w-4 h-4 text-amber-400 flex-shrink-0"></i>
+                  <i data-lucide="mail" class="w-4 h-4 text-neutral-400 flex-shrink-0"></i>
                   <a href="mailto:062502047@ush.ac.id" class="hover:text-white">062502047@ush.ac.id</a>
+                </li>
+                <li class="flex items-start gap-2">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-neutral-400 flex-shrink-0 mt-0.5"></i>
+                  <span>Banjarsari, Surakarta (Area USH)</span>
                 </li>
               </ul>
             </div>

@@ -175,58 +175,6 @@
     "isBestSeller": false
   },
   {
-    "id": 7,
-    "slug": "volcom-billow-22-denim-shorts-desert-dirt-indigo",
-    "name": "Volcom Billow 22″ Denim Shorts Desert Dirt Indigo",
-    "brand": "Volcom",
-    "category": "shorts",
-    "price": 300000,
-    "originalPrice": 450000,
-    "images": [
-      "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-22-denim-shorts-desert-dirt-indigo-01-1024x1024.webp"
-    ],
-    "sizes": ["30", "32", "34", "36"],
-    "colors": ["Desert Dirt Indigo"],
-    "description": "Celana pendek denim berpotongan longgar dengan outseam 22 inci yang jatuh di bawah lutut.",
-    "features": [
-      "Outseam panjang 22 inci (di bawah lutut)",
-      "Efek pewarnaan dirty wash vintage",
-      "Material denim 100% katun kokoh",
-      "Label tenun signature di saku belakang"
-    ],
-    "stock": 13,
-    "rating": 5.0,
-    "reviewCount": 27,
-    "isNew": true,
-    "isBestSeller": true
-  },
-  {
-    "id": 8,
-    "slug": "volcom-billow-short-22-shorts-castlerock",
-    "name": "Volcom Billow Short 22″ Shorts Castlerock",
-    "brand": "Volcom",
-    "category": "shorts",
-    "price": 299500,
-    "originalPrice": 420000,
-    "images": [
-      "https://seizanomerch.gt.tc/wp-content/uploads/2026/10/volcom-billow-short-22-shorts-castlerock3-1024x1024.webp"
-    ],
-    "sizes": ["30", "32", "34"],
-    "colors": ["Castlerock Grey"],
-    "description": "Pilihan warna abu-abu batu kusam (castlerock) untuk tampilan monokrom grunge.",
-    "features": [
-      "Warna abu-abu fade vintage",
-      "Potongan baggy relaxed",
-      "Kantung saku dalam",
-      "Jahitan bartack penguat"
-    ],
-    "stock": 17,
-    "rating": 5.0,
-    "reviewCount": 11,
-    "isNew": false,
-    "isBestSeller": false
-  },
-  {
     "id": 9,
     "slug": "dc-court-graffik-shoes-black-lime-beveled-lime",
     "name": "DC Court Graffik Shoes – Black/Lime Beveled/Lime",

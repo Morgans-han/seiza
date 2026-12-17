@@ -32,7 +32,7 @@
     list.innerHTML = items.map(item => `
       <div class="flex items-center gap-3 py-3 border-b border-neutral-100 last:border-0">
         <div class="relative w-14 h-14 rounded-xl bg-neutral-50 p-1.5 border border-neutral-100 flex-shrink-0">
-          <img src="${item.image}" alt="${item.name}" referrerpolicy="no-referrer" onerror="SeizaApp.handleImageError(this, item.category, item.brand)" class="w-full h-full object-contain">
+          <img src="${item.image}" alt="${item.name}" referrerpolicy="no-referrer" onerror="SeizaApp.handleImageError(this, '${item.category || ''}', '${item.brand || ''}')" class="w-full h-full object-contain">
           <span class="absolute -top-1.5 -right-1.5 bg-neutral-900 text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">
             ${item.qty}
           </span>

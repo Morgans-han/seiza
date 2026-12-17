@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Katalog Pants & Baggy Denim — Seiza no Merch</title>
-  <meta name="description" content="Koleksi celana baggy jeans 90s, cargo ripstop, carpenter jeans, chino stretch, dan denim shorts original dari Volcom, DC Shoes, Santa Cruz, dan Carhartt WIP di Seiza no Merch.">
+  <meta name="description" content="Koleksi celana baggy jeans 90s, cargo ripstop, carpenter jeans, dan chino stretch original dari Volcom, DC Shoes, Santa Cruz, dan Carhartt WIP di Seiza no Merch.">
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff007f'/><text x='50%' y='68%' font-size='60' font-weight='900' fill='white' text-anchor='middle'>S</text></svg>">
@@ -125,7 +125,7 @@
               </span>
             </h2>
             <p class="text-xs text-neutral-500 mt-0.5">
-              Filter berdasarkan brand atau potongan celana (Baggy Jeans, Cargo, Chino, dan Denim Shorts).
+              Filter berdasarkan brand atau potongan celana (Baggy Jeans, Cargo, dan Chino).
             </p>
           </div>
 
@@ -165,9 +165,6 @@
           </button>
           <button onclick="filterPants('cargo-chino', this)" class="pants-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
             Cargo & Chino
-          </button>
-          <button onclick="filterPants('shorts', this)" class="pants-pill px-4 py-2 rounded-xl text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 transition-all">
-            Denim Shorts (2)
           </button>
         </div>
 
@@ -356,27 +353,21 @@
         ? window.SEIZA_PRODUCTS
         : [];
 
-      let items = [];
+      let items = allProducts.filter(p => p.category === 'pants');
 
-      if (currentFilter === 'shorts') {
-        items = allProducts.filter(p => p.category === 'shorts');
-      } else {
-        items = allProducts.filter(p => p.category === 'pants');
-
-        if (currentFilter === 'jeans') {
-          items = items.filter(p =>
-            p.name.toLowerCase().includes('jeans') ||
-            p.slug.toLowerCase().includes('jeans')
-          );
-        } else if (currentFilter === 'cargo-chino') {
-          items = items.filter(p =>
-            p.name.toLowerCase().includes('cargo') ||
-            p.name.toLowerCase().includes('chino')
-          );
-        } else if (currentFilter !== 'all') {
-          const query = currentFilter.toLowerCase();
-          items = items.filter(p => p.brand.toLowerCase().includes(query));
-        }
+      if (currentFilter === 'jeans') {
+        items = items.filter(p =>
+          p.name.toLowerCase().includes('jeans') ||
+          p.slug.toLowerCase().includes('jeans')
+        );
+      } else if (currentFilter === 'cargo-chino') {
+        items = items.filter(p =>
+          p.name.toLowerCase().includes('cargo') ||
+          p.name.toLowerCase().includes('chino')
+        );
+      } else if (currentFilter !== 'all') {
+        const query = currentFilter.toLowerCase();
+        items = items.filter(p => p.brand.toLowerCase().includes(query));
       }
 
       // Sort

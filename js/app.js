@@ -111,7 +111,7 @@ const SeizaApp = {
                  loading="lazy"
                  referrerpolicy="no-referrer"
                  onerror="SeizaApp.handleImageError(this, '${product.category}', '${product.brand}')"
-                 class="w-full h-full object-contain group-hover:scale-108 transition-transform duration-500">
+                 class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
           </a>
 
           <!-- Hover Quick Overlay -->
